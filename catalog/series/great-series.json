@@ -5,6 +5,12 @@
    "type": "series",
    "name": "Fleabag",
    "releaseInfo": "2016",
+   "description": "A grieving, funny woman in London tells us everything but the truth. Phoebe Waller-Bridge.",
+   "runtime": "25 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
    "background": "https://images.metahub.space/background/medium/tt5687612/img",
    "logo": "https://images.metahub.space/logo/medium/tt5687612/img"
@@ -14,6 +20,13 @@
    "type": "series",
    "name": "The Wire",
    "releaseInfo": "2002",
+   "description": "Baltimore, from the corners to city hall, over five seasons. David Simon.",
+   "runtime": "59 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0306414/img",
    "background": "https://images.metahub.space/background/medium/tt0306414/img",
    "logo": "https://images.metahub.space/logo/medium/tt0306414/img"
@@ -23,6 +36,13 @@
    "type": "series",
    "name": "Tinker Tailor Soldier Spy",
    "releaseInfo": "1979",
+   "description": "George Smiley comes out of retirement to find the mole at the top. Alec Guinness.",
+   "runtime": "290 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0080297/img",
    "background": "https://images.metahub.space/background/medium/tt0080297/img",
    "logo": "https://images.metahub.space/logo/medium/tt0080297/img"
@@ -32,6 +52,11 @@
    "type": "series",
    "name": "Mad Men",
    "releaseInfo": "2007",
+   "description": "Advertising people in 1960s New York, and the lives behind the pitch.",
+   "runtime": "50 min",
+   "genres": [
+    "Drama"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0804503/img",
    "background": "https://images.metahub.space/background/medium/tt0804503/img",
    "logo": "https://images.metahub.space/logo/medium/tt0804503/img"
@@ -41,6 +66,13 @@
    "type": "series",
    "name": "I, Claudius",
    "releaseInfo": "1976",
+   "description": "The stammering outsider of Rome's first family outlives them all. Derek Jacobi.",
+   "runtime": "56 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0074006/img",
    "background": "https://images.metahub.space/background/medium/tt0074006/img",
    "logo": "https://images.metahub.space/logo/medium/tt0074006/img"
@@ -50,6 +82,12 @@
    "type": "series",
    "name": "The Sopranos",
    "releaseInfo": "1999",
+   "description": "A New Jersey mob boss starts seeing a psychiatrist. James Gandolfini.",
+   "runtime": "54 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0141842/img",
    "background": "https://images.metahub.space/background/medium/tt0141842/img",
    "logo": "https://images.metahub.space/logo/medium/tt0141842/img"
@@ -59,33 +97,29 @@
    "type": "series",
    "name": "Wolf Hall",
    "releaseInfo": "2015",
+   "description": "Thomas Cromwell rises at the court of Henry VIII. Mark Rylance.",
+   "runtime": "59 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
    "poster": "https://image.tmdb.org/t/p/w500/dGuiMtUQBGxM3ZWosphO2MdYw8o.jpg",
    "background": "https://images.metahub.space/background/medium/tt3556920/img",
    "logo": "https://images.metahub.space/logo/medium/tt3556920/img"
-  },
-  {
-   "id": "tt0098936",
-   "type": "series",
-   "name": "Twin Peaks",
-   "releaseInfo": "1990",
-   "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
-   "background": "https://images.metahub.space/background/medium/tt0098936/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0098936/img"
-  },
-  {
-   "id": "tt0090424",
-   "type": "series",
-   "name": "Edge of Darkness",
-   "releaseInfo": "1985",
-   "poster": "https://images.metahub.space/poster/medium/tt0090424/img",
-   "background": "https://images.metahub.space/background/medium/tt0090424/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0090424/img"
   },
   {
    "id": "tt7366338",
    "type": "series",
    "name": "Chernobyl",
    "releaseInfo": "2019",
+   "description": "The 1986 disaster, the people who contained it and the lies around it. Five episodes.",
+   "runtime": "65 min",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt7366338/img",
    "background": "https://images.metahub.space/background/medium/tt7366338/img",
    "logo": "https://images.metahub.space/logo/medium/tt7366338/img"
@@ -95,6 +129,12 @@
    "type": "series",
    "name": "Pride and Prejudice",
    "releaseInfo": "1995",
+   "description": "Elizabeth Bennet and Mr Darcy in six BBC episodes. Jennifer Ehle and Colin Firth.",
+   "runtime": "327 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0112130/img",
    "background": "https://images.metahub.space/background/medium/tt0112130/img",
    "logo": "https://images.metahub.space/logo/medium/tt0112130/img"
@@ -104,9 +144,483 @@
    "type": "series",
    "name": "Succession",
    "releaseInfo": "2018",
+   "description": "Four children circle their father's media empire.",
+   "runtime": "61 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt7660850/img",
    "background": "https://images.metahub.space/background/medium/tt7660850/img",
    "logo": "https://images.metahub.space/logo/medium/tt7660850/img"
+  },
+  {
+   "id": "tt0083390",
+   "type": "series",
+   "name": "Brideshead Revisited",
+   "releaseInfo": "1981",
+   "description": "Charles Ryder remembers a great house and the family in it. Jeremy Irons.",
+   "runtime": "659 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/cDhHCybl0hGQKifwJ4HwkJAKzpj.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0083390/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0083390/img"
+  },
+  {
+   "id": "tt0098936",
+   "type": "series",
+   "name": "Twin Peaks",
+   "releaseInfo": "1990",
+   "description": "Who killed Laura Palmer? An FBI man comes to a strange small town. David Lynch and Mark Frost.",
+   "runtime": "86 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
+   "background": "https://images.metahub.space/background/medium/tt0098936/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0098936/img"
+  },
+  {
+   "id": "tt0083480",
+   "type": "series",
+   "name": "Smiley's People",
+   "releaseInfo": "1982",
+   "description": "George Smiley goes after his old enemy one last time. Alec Guinness.",
+   "runtime": "1 min",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0083480/img",
+   "background": "https://images.metahub.space/background/medium/tt0083480/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0083480/img"
+  },
+  {
+   "id": "tt0903747",
+   "type": "series",
+   "name": "Breaking Bad",
+   "releaseInfo": "2008",
+   "description": "A dying chemistry teacher starts making drugs, and finds that he likes it.",
+   "runtime": "49 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
+   "background": "https://images.metahub.space/background/medium/tt0903747/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0903747/img"
+  },
+  {
+   "id": "tt0092462",
+   "type": "series",
+   "name": "Talking Heads",
+   "releaseInfo": "1988",
+   "description": "One person, one room, and what they do not know they are telling us. Alan Bennett.",
+   "runtime": "30 min",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0092462/img",
+   "background": "https://images.metahub.space/background/medium/tt0092462/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092462/img"
+  },
+  {
+   "id": "tt3032476",
+   "type": "series",
+   "name": "Better Call Saul",
+   "releaseInfo": "2015",
+   "description": "How a small-time lawyer becomes Saul Goodman.",
+   "runtime": "50 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3032476/img",
+   "background": "https://images.metahub.space/background/medium/tt3032476/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3032476/img"
+  },
+  {
+   "id": "tt0090424",
+   "type": "series",
+   "name": "Edge of Darkness",
+   "releaseInfo": "1985",
+   "description": "A policeman looks into his daughter's murder and finds the nuclear state.",
+   "runtime": "1 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0090424/img",
+   "background": "https://images.metahub.space/background/medium/tt0090424/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090424/img"
+  },
+  {
+   "id": "tt0108858",
+   "type": "series",
+   "name": "Middlemarch",
+   "releaseInfo": "1994",
+   "description": "George Eliot's town, its marriages and its disappointments. BBC, adapted by Andrew Davies.",
+   "runtime": "60 min",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0108858/img",
+   "background": "https://images.metahub.space/background/medium/tt0108858/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108858/img"
+  },
+  {
+   "id": "tt0248654",
+   "type": "series",
+   "name": "Six Feet Under",
+   "releaseInfo": "2001",
+   "description": "A family of undertakers in Los Angeles, and the living.",
+   "runtime": "55 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
+   "background": "https://images.metahub.space/background/medium/tt0248654/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0248654/img"
+  },
+  {
+   "id": "tt0080306",
+   "type": "series",
+   "name": "Yes Minister",
+   "releaseInfo": "1980",
+   "description": "A minister tries to govern. His civil servants see that he does not.",
+   "runtime": "60 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0080306/img",
+   "background": "https://images.metahub.space/background/medium/tt0080306/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080306/img"
+  },
+  {
+   "id": "tt0092337",
+   "type": "series",
+   "name": "Dekalog",
+   "releaseInfo": "1989",
+   "description": "Ten stories from one Warsaw housing block, after the commandments. Krzysztof Kieslowski.",
+   "runtime": "572 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0092337/img",
+   "background": "https://images.metahub.space/background/medium/tt0092337/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092337/img"
+  },
+  {
+   "id": "tt0090521",
+   "type": "series",
+   "name": "The Singing Detective",
+   "releaseInfo": "1986",
+   "description": "A writer in a hospital bed, his childhood and his detective, all at once. Dennis Potter.",
+   "runtime": "415 min",
+   "genres": [
+    "Drama",
+    "Musical",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0090521/img",
+   "background": "https://images.metahub.space/background/medium/tt0090521/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090521/img"
+  },
+  {
+   "id": "tt11204260",
+   "type": "series",
+   "name": "I May Destroy You",
+   "releaseInfo": "2020",
+   "description": "A London writer pieces together a night she cannot remember. Michaela Coel.",
+   "runtime": "29 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt11204260/img",
+   "background": "https://images.metahub.space/background/medium/tt11204260/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11204260/img"
+  },
+  {
+   "id": "tt0098825",
+   "type": "series",
+   "name": "House of Cards",
+   "releaseInfo": "1990",
+   "description": "A chief whip schemes his way to Number Ten and tells us all about it. Ian Richardson.",
+   "runtime": "226 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0098825/img",
+   "background": "https://image.tmdb.org/t/p/w1280/fn2wQKo2pfavlTGsFSxgimAx24Q.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0098825/img"
+  },
+  {
+   "id": "tt0459159",
+   "type": "series",
+   "name": "The Thick of It",
+   "releaseInfo": "2005",
+   "description": "British government as panic and swearing. Armando Iannucci, Peter Capaldi.",
+   "runtime": "29 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0459159/img",
+   "background": "https://images.metahub.space/background/medium/tt0459159/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0459159/img"
+  },
+  {
+   "id": "tt0185906",
+   "type": "series",
+   "name": "Band of Brothers",
+   "releaseInfo": "2001",
+   "description": "One company of American paratroopers, from training to the end of the war.",
+   "runtime": "63 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0185906/img",
+   "background": "https://images.metahub.space/background/medium/tt0185906/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0185906/img"
+  },
+  {
+   "id": "tt0442632",
+   "type": "series",
+   "name": "Bleak House",
+   "releaseInfo": "2005",
+   "description": "Dickens told in half-hour bites: a lawsuit that eats everyone near it. Gillian Anderson.",
+   "runtime": "510 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0442632/img",
+   "background": "https://images.metahub.space/background/medium/tt0442632/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0442632/img"
+  },
+  {
+   "id": "tt2699128",
+   "type": "series",
+   "name": "The Leftovers",
+   "releaseInfo": "2014",
+   "description": "Two per cent of the world vanished. These are the people still here.",
+   "runtime": "58 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2699128/img",
+   "background": "https://images.metahub.space/background/medium/tt2699128/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2699128/img"
+  },
+  {
+   "id": "tt3464896",
+   "type": "series",
+   "name": "Small Axe",
+   "releaseInfo": "2020",
+   "description": "Five films on London's West Indian community, from the 1960s to the 1980s. Steve McQueen.",
+   "runtime": "81 min",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3464896/img",
+   "background": "https://images.metahub.space/background/medium/tt3464896/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3464896/img"
+  },
+  {
+   "id": "tt0096548",
+   "type": "series",
+   "name": "Blackadder Goes Forth",
+   "releaseInfo": "1989",
+   "description": "Captain Blackadder tries to get out of the trenches. Rowan Atkinson.",
+   "runtime": "175 min",
+   "genres": [
+    "Comedy",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0096548/img",
+   "background": "https://image.tmdb.org/t/p/w1280/r0h4i7nJhWMsgVWJsxczrELBqNE.jpg"
+  },
+  {
+   "id": "tt0348914",
+   "type": "series",
+   "name": "Deadwood",
+   "releaseInfo": "2004",
+   "description": "A gold camp becomes a town, foully and beautifully spoken. David Milch.",
+   "runtime": "31S min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0348914/img",
+   "background": "https://images.metahub.space/background/medium/tt0348914/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0348914/img"
+  },
+  {
+   "id": "tt0083689",
+   "type": "series",
+   "name": "Boys from the Blackstuff",
+   "releaseInfo": "1982",
+   "description": "Liverpool men out of work in Thatcher's Britain. Alan Bleasdale.",
+   "runtime": "50 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/xhAwRMLs3R0kJoj530RNRE9Zu5s.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/gkya7OnWDoBBbeHTAOVB2homPTZ.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0083689/img"
+  },
+  {
+   "id": "tt0086739",
+   "type": "series",
+   "name": "The Jewel in the Crown",
+   "releaseInfo": "1984",
+   "description": "The last years of British India, from Paul Scott's novels.",
+   "runtime": "778 min",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0086739/img",
+   "background": "https://images.metahub.space/background/medium/tt0086739/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086739/img"
+  },
+  {
+   "id": "tt0290978",
+   "type": "series",
+   "name": "The Office",
+   "releaseInfo": "2001",
+   "description": "A paper merchant in Slough and its dreadful manager. Ricky Gervais and Stephen Merchant.",
+   "runtime": "30 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0290978/img",
+   "background": "https://images.metahub.space/background/medium/tt0290978/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0290978/img"
+  },
+  {
+   "id": "tt0115305",
+   "type": "series",
+   "name": "Our Friends in the North",
+   "releaseInfo": "1996",
+   "description": "Four friends from Newcastle over thirty years. Early Daniel Craig.",
+   "runtime": "70 min",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0115305/img",
+   "background": "https://images.metahub.space/background/medium/tt0115305/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0115305/img"
+  },
+  {
+   "id": "tt0362192",
+   "type": "series",
+   "name": "State of Play",
+   "releaseInfo": "2003",
+   "description": "Reporters follow two deaths into Westminster. Paul Abbott; John Simm, Bill Nighy.",
+   "runtime": "312 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/qjgtpbPdj0sfhiCa79M5pS1pydT.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0362192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0362192/img"
+  },
+  {
+   "id": "tt0436992",
+   "type": "series",
+   "name": "Doctor Who",
+   "releaseInfo": "2005",
+   "description": "A traveller in time and space, brought back to life in Cardiff. Russell T Davies.",
+   "runtime": "47 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
+   "background": "https://images.metahub.space/background/medium/tt0436992/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0436992/img"
+  },
+  {
+   "id": "tt0072500",
+   "type": "series",
+   "name": "Fawlty Towers",
+   "releaseInfo": "1975",
+   "description": "The worst hotel in Torquay. Twelve episodes. John Cleese and Connie Booth.",
+   "runtime": "1 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0072500/img",
+   "background": "https://images.metahub.space/background/medium/tt0072500/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072500/img"
+  },
+  {
+   "id": "tt0063929",
+   "type": "series",
+   "name": "Monty Python's Flying Circus",
+   "releaseInfo": "1969",
+   "description": "Six men, no punchlines, and comedy never the same again.",
+   "runtime": "31S min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0063929/img",
+   "background": "https://images.metahub.space/background/medium/tt0063929/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0063929/img"
+  },
+  {
+   "id": "tt2149175",
+   "type": "series",
+   "name": "The Americans",
+   "releaseInfo": "2013",
+   "description": "Two Soviet spies raise a family in 1980s Washington.",
+   "runtime": "47 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2149175/img",
+   "background": "https://images.metahub.space/background/medium/tt2149175/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2149175/img"
+  },
+  {
+   "id": "tt4288182",
+   "type": "series",
+   "name": "Atlanta",
+   "releaseInfo": "2016",
+   "description": "A rapper, his manager and a very strange city. Donald Glover.",
+   "runtime": "29 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4288182/img",
+   "background": "https://images.metahub.space/background/medium/tt4288182/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4288182/img"
   }
  ]
 }

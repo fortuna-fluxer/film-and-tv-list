@@ -1,0 +1,203 @@
+{
+ "metas": [
+  {
+   "id": "tt0110057",
+   "type": "movie",
+   "name": "Hoop Dreams",
+   "releaseInfo": "1994",
+   "description": "Two Chicago boys, five years and the hope of professional basketball.",
+   "runtime": "174 min",
+   "genres": [
+    "Documentary",
+    "Drama",
+    "Sport"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0110057/img",
+   "background": "https://images.metahub.space/background/medium/tt0110057/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0110057/img"
+  },
+  {
+   "id": "tt1155592",
+   "type": "movie",
+   "name": "Man on Wire",
+   "releaseInfo": "2008",
+   "description": "How Philippe Petit walked a wire between the Twin Towers in 1974.",
+   "runtime": "94 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Crime"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1155592/img",
+   "background": "https://images.metahub.space/background/medium/tt1155592/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1155592/img"
+  },
+  {
+   "id": "tt2375605",
+   "type": "movie",
+   "name": "The Act of Killing",
+   "releaseInfo": "2012",
+   "description": "Indonesian killers re-enact their crimes as the films they love. Joshua Oppenheimer.",
+   "runtime": "159 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Crime"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2375605/img",
+   "background": "https://images.metahub.space/background/medium/tt2375605/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2375605/img"
+  },
+  {
+   "id": "tt0427312",
+   "type": "movie",
+   "name": "Grizzly Man",
+   "releaseInfo": "2005",
+   "description": "A man lived among bears until they killed him. Werner Herzog.",
+   "runtime": "103 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0427312/img",
+   "background": "https://images.metahub.space/background/medium/tt0427312/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0427312/img"
+  },
+  {
+   "id": "tt0088650",
+   "type": "movie",
+   "name": "28 Up",
+   "releaseInfo": "1984",
+   "description": "The children first filmed at seven, now 28. Michael Apted.",
+   "runtime": "136 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0088650/img",
+   "background": "https://images.metahub.space/background/medium/tt0088650/img"
+  },
+  {
+   "id": "tt5275892",
+   "type": "movie",
+   "name": "O.J.: Made in America",
+   "releaseInfo": "2016",
+   "description": "One trial, and the half-century of race, fame and Los Angeles behind it. Ezra Edelman.",
+   "runtime": "2 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Crime"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5275892/img",
+   "background": "https://images.metahub.space/background/medium/tt5275892/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5275892/img"
+  },
+  {
+   "id": "tt0096257",
+   "type": "movie",
+   "name": "The Thin Blue Line",
+   "releaseInfo": "1988",
+   "description": "A murder in Dallas and the wrong man in prison. Errol Morris.",
+   "runtime": "103 min",
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0096257/img",
+   "background": "https://images.metahub.space/background/medium/tt0096257/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096257/img"
+  },
+  {
+   "id": "tt0073076",
+   "type": "movie",
+   "name": "Grey Gardens",
+   "releaseInfo": "1975",
+   "description": "A mother and daughter, once society people, in a falling-down mansion. The Maysles brothers.",
+   "runtime": "95 min",
+   "genres": [
+    "Documentary",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0073076/img",
+   "background": "https://images.metahub.space/background/medium/tt0073076/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0073076/img"
+  },
+  {
+   "id": "tt0247380",
+   "type": "movie",
+   "name": "The Gleaners & I",
+   "releaseInfo": "2000",
+   "description": "Agnès Varda meets people who live on what others leave.",
+   "runtime": "82 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0247380/img",
+   "background": "https://images.metahub.space/background/medium/tt0247380/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0247380/img"
+  },
+  {
+   "id": "tt0019760",
+   "type": "movie",
+   "name": "Man with a Movie Camera",
+   "releaseInfo": "1929",
+   "description": "A day in the Soviet city, and everything a camera can do. Dziga Vertov.",
+   "runtime": "68 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0019760/img",
+   "background": "https://images.metahub.space/background/medium/tt0019760/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0019760/img"
+  },
+  {
+   "id": "tt0084628",
+   "type": "movie",
+   "name": "Sans Soleil",
+   "releaseInfo": "1983",
+   "description": "A traveller's letters from Japan, Africa and memory. Chris Marker.",
+   "runtime": "100 min",
+   "genres": [
+    "Documentary",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0084628/img",
+   "background": "https://images.metahub.space/background/medium/tt0084628/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0084628/img"
+  },
+  {
+   "id": "tt0048434",
+   "type": "movie",
+   "name": "Night and Fog",
+   "releaseInfo": "1956",
+   "description": "Half an hour on the camps, ten years after. Alain Resnais.",
+   "runtime": "32 min",
+   "genres": [
+    "Documentary",
+    "Short",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0048434/img",
+   "background": "https://images.metahub.space/background/medium/tt0048434/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0048434/img"
+  },
+  {
+   "id": "tt0090015",
+   "type": "movie",
+   "name": "Shoah",
+   "releaseInfo": "1985",
+   "description": "The Holocaust in the words of those who were there. Over nine hours. Claude Lanzmann.",
+   "runtime": "566 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0090015/img",
+   "background": "https://images.metahub.space/background/medium/tt0090015/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090015/img"
+  }
+ ]
+}

@@ -5,6 +5,13 @@
    "type": "movie",
    "name": "Some Like It Hot",
    "releaseInfo": "1959",
+   "description": "Two musicians hide from the mob in an all-women band. Marilyn Monroe; Billy Wilder.",
+   "runtime": "123 min",
+   "genres": [
+    "Comedy",
+    "Music",
+    "Romance"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0053291/img",
    "background": "https://images.metahub.space/background/medium/tt0053291/img",
    "logo": "https://images.metahub.space/logo/medium/tt0053291/img"
@@ -14,6 +21,13 @@
    "type": "movie",
    "name": "The Third Man",
    "releaseInfo": "1949",
+   "description": "A writer arrives in ruined Vienna to find his friend dead, or so he is told. Carol Reed.",
+   "runtime": "105 min",
+   "genres": [
+    "Drama",
+    "Film-Noir",
+    "Mystery"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
    "background": "https://images.metahub.space/background/medium/tt0041959/img",
    "logo": "https://images.metahub.space/logo/medium/tt0041959/img"
@@ -23,15 +37,43 @@
    "type": "movie",
    "name": "Spirited Away",
    "releaseInfo": "2001",
+   "description": "A girl must work in a bathhouse for spirits to free her parents. Hayao Miyazaki.",
+   "runtime": "125 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
    "background": "https://images.metahub.space/background/medium/tt0245429/img",
    "logo": "https://images.metahub.space/logo/medium/tt0245429/img"
+  },
+  {
+   "id": "tt0068646",
+   "type": "movie",
+   "name": "The Godfather",
+   "releaseInfo": "1972",
+   "description": "The youngest son of a crime family is drawn into the business. Francis Ford Coppola.",
+   "runtime": "175 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0068646/img",
+   "background": "https://images.metahub.space/background/medium/tt0068646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0068646/img"
   },
   {
    "id": "tt6751668",
    "type": "movie",
    "name": "Parasite",
    "releaseInfo": "2019",
+   "description": "A poor family talks its way into a rich one's house, job by job. Bong Joon Ho.",
+   "runtime": "133 min",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt6751668/img",
    "background": "https://images.metahub.space/background/medium/tt6751668/img",
    "logo": "https://images.metahub.space/logo/medium/tt6751668/img"
@@ -41,6 +83,13 @@
    "type": "movie",
    "name": "A Matter of Life and Death",
    "releaseInfo": "1946",
+   "description": "An airman who should have died argues for his life in a heavenly court. Powell and Pressburger.",
+   "runtime": "104 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0038733/img",
    "background": "https://images.metahub.space/background/medium/tt0038733/img",
    "logo": "https://images.metahub.space/logo/medium/tt0038733/img"
@@ -50,15 +99,42 @@
    "type": "movie",
    "name": "In the Mood for Love",
    "releaseInfo": "2000",
+   "description": "Hong Kong, 1962: two neighbours find that their spouses are having an affair. Wong Kar-wai.",
+   "runtime": "99 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0118694/img",
    "background": "https://images.metahub.space/background/medium/tt0118694/img",
    "logo": "https://images.metahub.space/logo/medium/tt0118694/img"
+  },
+  {
+   "id": "tt0062622",
+   "type": "movie",
+   "name": "2001: A Space Odyssey",
+   "releaseInfo": "1968",
+   "description": "From the first tools to Jupiter and beyond. Stanley Kubrick.",
+   "runtime": "149 min",
+   "genres": [
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
+   "background": "https://images.metahub.space/background/medium/tt0062622/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0062622/img"
   },
   {
    "id": "tt0047478",
    "type": "movie",
    "name": "Seven Samurai",
    "releaseInfo": "1954",
+   "description": "Poor villagers hire seven swordsmen to face the bandits. Akira Kurosawa.",
+   "runtime": "207 min",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0047478/img",
    "background": "https://images.metahub.space/background/medium/tt0047478/img",
    "logo": "https://images.metahub.space/logo/medium/tt0047478/img"
@@ -68,33 +144,136 @@
    "type": "movie",
    "name": "Do the Right Thing",
    "releaseInfo": "1989",
+   "description": "The hottest day of the summer on one Brooklyn block. Spike Lee.",
+   "runtime": "120 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0097216/img",
    "background": "https://images.metahub.space/background/medium/tt0097216/img",
    "logo": "https://images.metahub.space/logo/medium/tt0097216/img"
+  },
+  {
+   "id": "tt0045152",
+   "type": "movie",
+   "name": "Singin' in the Rain",
+   "releaseInfo": "1952",
+   "description": "Hollywood learns to talk, sing and dance. Gene Kelly and Stanley Donen.",
+   "runtime": "103 min",
+   "genres": [
+    "Comedy",
+    "Musical",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0045152/img",
+   "background": "https://images.metahub.space/background/medium/tt0045152/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0045152/img"
+  },
+  {
+   "id": "tt0034583",
+   "type": "movie",
+   "name": "Casablanca",
+   "releaseInfo": "1942",
+   "description": "A bar owner in wartime Morocco meets the woman who left him. Bogart and Bergman.",
+   "runtime": "102 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0034583/img",
+   "background": "https://images.metahub.space/background/medium/tt0034583/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0034583/img"
   },
   {
    "id": "tt0040522",
    "type": "movie",
    "name": "Bicycle Thieves",
    "releaseInfo": "1948",
+   "description": "A father and son search Rome for the stolen bicycle his job depends on. Vittorio De Sica.",
+   "runtime": "89 min",
+   "genres": [
+    "Drama"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0040522/img",
    "background": "https://images.metahub.space/background/medium/tt0040522/img",
    "logo": "https://images.metahub.space/logo/medium/tt0040522/img"
+  },
+  {
+   "id": "tt0047396",
+   "type": "movie",
+   "name": "Rear Window",
+   "releaseInfo": "1954",
+   "description": "A photographer with a broken leg watches his neighbours, and sees too much. Alfred Hitchcock.",
+   "runtime": "113 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0047396/img",
+   "background": "https://images.metahub.space/background/medium/tt0047396/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0047396/img"
   },
   {
    "id": "tt8613070",
    "type": "movie",
    "name": "Portrait of a Lady on Fire",
    "releaseInfo": "2019",
+   "description": "Brittany, the 18th century: a painter must paint a bride-to-be in secret. Céline Sciamma.",
+   "runtime": "121 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt8613070/img",
    "background": "https://images.metahub.space/background/medium/tt8613070/img",
    "logo": "https://images.metahub.space/logo/medium/tt8613070/img"
+  },
+  {
+   "id": "tt0052357",
+   "type": "movie",
+   "name": "Vertigo",
+   "releaseInfo": "1958",
+   "description": "A detective with a fear of heights falls for the woman he is following. Alfred Hitchcock.",
+   "runtime": "128 min",
+   "genres": [
+    "Mystery",
+    "Romance",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0052357/img",
+   "background": "https://images.metahub.space/background/medium/tt0052357/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0052357/img"
+  },
+  {
+   "id": "tt0075314",
+   "type": "movie",
+   "name": "Taxi Driver",
+   "releaseInfo": "1976",
+   "description": "A sleepless veteran drives New York at night and starts to boil. Martin Scorsese.",
+   "runtime": "114 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0075314/img",
+   "background": "https://images.metahub.space/background/medium/tt0075314/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0075314/img"
   },
   {
    "id": "tt0040725",
    "type": "movie",
    "name": "The Red Shoes",
    "releaseInfo": "1948",
+   "description": "A young dancer is torn between love and her art. Powell and Pressburger.",
+   "runtime": "133 min",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0040725/img",
    "background": "https://images.metahub.space/background/medium/tt0040725/img",
    "logo": "https://images.metahub.space/logo/medium/tt0040725/img"
@@ -104,9 +283,476 @@
    "type": "movie",
    "name": "Mulholland Drive",
    "releaseInfo": "2001",
+   "description": "An actress new to Hollywood helps a woman who has lost her memory. David Lynch.",
+   "runtime": "147 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt0166924/img",
    "background": "https://images.metahub.space/background/medium/tt0166924/img",
    "logo": "https://images.metahub.space/logo/medium/tt0166924/img"
+  },
+  {
+   "id": "tt0053604",
+   "type": "movie",
+   "name": "The Apartment",
+   "releaseInfo": "1960",
+   "description": "An office clerk lends his flat to his bosses for their affairs. Billy Wilder.",
+   "runtime": "126 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0053604/img",
+   "background": "https://images.metahub.space/background/medium/tt0053604/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0053604/img"
+  },
+  {
+   "id": "tt0056172",
+   "type": "movie",
+   "name": "Lawrence of Arabia",
+   "releaseInfo": "1962",
+   "description": "A British officer leads the Arab revolt and loses himself in it. David Lean.",
+   "runtime": "228 min",
+   "genres": [
+    "Adventure",
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0056172/img",
+   "background": "https://images.metahub.space/background/medium/tt0056172/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0056172/img"
+  },
+  {
+   "id": "tt4975722",
+   "type": "movie",
+   "name": "Moonlight",
+   "releaseInfo": "2016",
+   "description": "Three ages of a boy growing up in Miami. Barry Jenkins.",
+   "runtime": "112 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4975722/img",
+   "background": "https://images.metahub.space/background/medium/tt4975722/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4975722/img"
+  },
+  {
+   "id": "tt0021749",
+   "type": "movie",
+   "name": "City Lights",
+   "releaseInfo": "1931",
+   "description": "The tramp falls for a blind flower seller. Charlie Chaplin.",
+   "runtime": "87 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0021749/img",
+   "background": "https://images.metahub.space/background/medium/tt0021749/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0021749/img"
+  },
+  {
+   "id": "tt0096283",
+   "type": "movie",
+   "name": "My Neighbor Totoro",
+   "releaseInfo": "1988",
+   "description": "Two sisters move to the country and meet the spirits next door. Hayao Miyazaki.",
+   "runtime": "86 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0096283/img",
+   "background": "https://images.metahub.space/background/medium/tt0096283/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096283/img"
+  },
+  {
+   "id": "tt0042876",
+   "type": "movie",
+   "name": "Rashomon",
+   "releaseInfo": "1950",
+   "description": "One crime, four accounts, none of them the same. Akira Kurosawa.",
+   "runtime": "88 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
+   "background": "https://images.metahub.space/background/medium/tt0042876/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0042876/img"
+  },
+  {
+   "id": "tt0054215",
+   "type": "movie",
+   "name": "Psycho",
+   "releaseInfo": "1960",
+   "description": "A woman on the run stops at the wrong motel. Alfred Hitchcock.",
+   "runtime": "109 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0054215/img",
+   "background": "https://images.metahub.space/background/medium/tt0054215/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0054215/img"
+  },
+  {
+   "id": "tt0053198",
+   "type": "movie",
+   "name": "The 400 Blows",
+   "releaseInfo": "1959",
+   "description": "A Paris schoolboy in trouble at home and everywhere else. François Truffaut.",
+   "runtime": "99 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0053198/img",
+   "background": "https://images.metahub.space/background/medium/tt0053198/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0053198/img"
+  },
+  {
+   "id": "tt0099685",
+   "type": "movie",
+   "name": "Goodfellas",
+   "releaseInfo": "1990",
+   "description": "Thirty years in the New York mob, from the thrill to the fall. Martin Scorsese.",
+   "runtime": "145 min",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0099685/img",
+   "background": "https://images.metahub.space/background/medium/tt0099685/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099685/img"
+  },
+  {
+   "id": "tt0056801",
+   "type": "movie",
+   "name": "8½",
+   "releaseInfo": "1963",
+   "description": "A film director who has run out of ideas retreats into memory and dream. Federico Fellini.",
+   "runtime": "139 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0056801/img",
+   "background": "https://images.metahub.space/background/medium/tt0056801/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0056801/img"
+  },
+  {
+   "id": "tt0109424",
+   "type": "movie",
+   "name": "Chungking Express",
+   "releaseInfo": "1994",
+   "description": "Two lovelorn Hong Kong policemen and a snack bar. Wong Kar-wai.",
+   "runtime": "102 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0109424/img",
+   "background": "https://images.metahub.space/background/medium/tt0109424/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0109424/img"
+  },
+  {
+   "id": "tt0048424",
+   "type": "movie",
+   "name": "The Night of the Hunter",
+   "releaseInfo": "1955",
+   "description": "A false preacher hunts two children for their father's money. Charles Laughton.",
+   "runtime": "93 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0048424/img",
+   "background": "https://images.metahub.space/background/medium/tt0048424/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0048424/img"
+  },
+  {
+   "id": "tt0053472",
+   "type": "movie",
+   "name": "Breathless",
+   "releaseInfo": "1960",
+   "description": "A small-time thief, an American in Paris and a new way of making films. Jean-Luc Godard.",
+   "runtime": "90 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0053472/img",
+   "background": "https://images.metahub.space/background/medium/tt0053472/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0053472/img"
+  },
+  {
+   "id": "tt0072684",
+   "type": "movie",
+   "name": "Barry Lyndon",
+   "releaseInfo": "1975",
+   "description": "The rise and fall of an Irish chancer in the 18th century, lit by candles. Stanley Kubrick.",
+   "runtime": "188 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0072684/img",
+   "background": "https://images.metahub.space/background/medium/tt0072684/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072684/img"
+  },
+  {
+   "id": "tt0027977",
+   "type": "movie",
+   "name": "Modern Times",
+   "releaseInfo": "1936",
+   "description": "Charlie Chaplin's tramp against the machine age.",
+   "runtime": "87 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
+   "background": "https://images.metahub.space/background/medium/tt0027977/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0027977/img"
+  },
+  {
+   "id": "tt0022100",
+   "type": "movie",
+   "name": "M",
+   "releaseInfo": "1931",
+   "description": "Police and criminals alike hunt a child murderer in Berlin. Fritz Lang.",
+   "runtime": "110 min",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0022100/img",
+   "background": "https://images.metahub.space/background/medium/tt0022100/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0022100/img"
+  },
+  {
+   "id": "tt0058946",
+   "type": "movie",
+   "name": "The Battle of Algiers",
+   "releaseInfo": "1966",
+   "description": "The Algerian uprising against France, filmed as if it were news. Gillo Pontecorvo.",
+   "runtime": "122 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0058946/img",
+   "background": "https://images.metahub.space/background/medium/tt0058946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0058946/img"
+  },
+  {
+   "id": "tt0107822",
+   "type": "movie",
+   "name": "The Piano",
+   "releaseInfo": "1993",
+   "description": "A woman who does not speak, her daughter and her piano arrive in New Zealand. Jane Campion.",
+   "runtime": "120 min",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0107822/img",
+   "background": "https://images.metahub.space/background/medium/tt0107822/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107822/img"
+  },
+  {
+   "id": "tt0049730",
+   "type": "movie",
+   "name": "The Searchers",
+   "releaseInfo": "1956",
+   "description": "A bitter soldier spends years looking for his kidnapped niece. John Ford.",
+   "runtime": "119 min",
+   "genres": [
+    "Adventure",
+    "Western"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0049730/img",
+   "background": "https://images.metahub.space/background/medium/tt0049730/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0049730/img"
+  },
+  {
+   "id": "tt0078788",
+   "type": "movie",
+   "name": "Apocalypse Now",
+   "releaseInfo": "1979",
+   "description": "A captain goes upriver in Vietnam to find a colonel gone mad. Francis Ford Coppola.",
+   "runtime": "147 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+   "background": "https://images.metahub.space/background/medium/tt0078788/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078788/img"
+  },
+  {
+   "id": "tt0046438",
+   "type": "movie",
+   "name": "Tokyo Story",
+   "releaseInfo": "1953",
+   "description": "An elderly couple visit children who are too busy for them. Yasujiro Ozu.",
+   "runtime": "137 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0046438/img",
+   "background": "https://images.metahub.space/background/medium/tt0046438/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0046438/img"
+  },
+  {
+   "id": "tt0048473",
+   "type": "movie",
+   "name": "Pather Panchali",
+   "releaseInfo": "1955",
+   "description": "A boy and his sister grow up poor in a Bengal village. Satyajit Ray.",
+   "runtime": "125 min",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0048473/img",
+   "background": "https://images.metahub.space/background/medium/tt0048473/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0048473/img"
+  },
+  {
+   "id": "tt0053779",
+   "type": "movie",
+   "name": "La Dolce Vita",
+   "releaseInfo": "1960",
+   "description": "A week of Rome's sweet life with a gossip reporter. Federico Fellini.",
+   "runtime": "174 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0053779/img",
+   "background": "https://images.metahub.space/background/medium/tt0053779/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0053779/img"
+  },
+  {
+   "id": "tt0060827",
+   "type": "movie",
+   "name": "Persona",
+   "releaseInfo": "1966",
+   "description": "An actress stops speaking, and her nurse begins to talk. Ingmar Bergman.",
+   "runtime": "85 min",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0060827/img",
+   "background": "https://images.metahub.space/background/medium/tt0060827/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0060827/img"
+  },
+  {
+   "id": "tt0031885",
+   "type": "movie",
+   "name": "The Rules of the Game",
+   "releaseInfo": "1939",
+   "description": "A country-house weekend on the edge of war. Jean Renoir.",
+   "runtime": "110 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0031885/img",
+   "background": "https://images.metahub.space/background/medium/tt0031885/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0031885/img"
+  },
+  {
+   "id": "tt0244316",
+   "type": "movie",
+   "name": "Yi Yi",
+   "releaseInfo": "2000",
+   "description": "A Taipei family, from a wedding to a funeral. Edward Yang.",
+   "runtime": "174 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0244316/img",
+   "background": "https://images.metahub.space/background/medium/tt0244316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0244316/img"
+  },
+  {
+   "id": "tt0100234",
+   "type": "movie",
+   "name": "Close-Up",
+   "releaseInfo": "1990",
+   "description": "A man is tried for pretending to be a film director, and plays himself. Abbas Kiarostami.",
+   "runtime": "98 min",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0100234/img",
+   "background": "https://images.metahub.space/background/medium/tt0100234/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100234/img"
+  },
+  {
+   "id": "tt0018455",
+   "type": "movie",
+   "name": "Sunrise",
+   "releaseInfo": "1927",
+   "description": "A farmer is tempted to be rid of his wife, then falls for her again. F.W. Murnau.",
+   "runtime": "94 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0018455/img",
+   "background": "https://images.metahub.space/background/medium/tt0018455/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0018455/img"
+  },
+  {
+   "id": "tt0033467",
+   "type": "movie",
+   "name": "Citizen Kane",
+   "releaseInfo": "1941",
+   "description": "Reporters try to explain a tycoon's last word. Orson Welles.",
+   "runtime": "119 min",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0033467/img",
+   "background": "https://images.metahub.space/background/medium/tt0033467/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0033467/img"
+  },
+  {
+   "id": "tt0073198",
+   "type": "movie",
+   "name": "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles",
+   "releaseInfo": "1975",
+   "description": "Three days of a widow's housework, and what breaks. Voted the greatest film ever made in 2022. Chantal Akerman.",
+   "runtime": "202 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0073198/img",
+   "background": "https://images.metahub.space/background/medium/tt0073198/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0073198/img"
   }
  ]
 }

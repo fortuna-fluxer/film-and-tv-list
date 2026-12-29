@@ -1,10 +1,31 @@
 {
  "metas": [
   {
+   "id": "tt38504111",
+   "type": "series",
+   "name": "Small Prophets",
+   "releaseInfo": "2026",
+   "description": "A lonely man makes tiny spirits that can tell the future. Mackenzie Crook for the BBC.",
+   "runtime": "29 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt38504111/img",
+   "background": "https://image.tmdb.org/t/p/w1280/x5OnfR9mcpHvtsrXg1ZxB1Vk6lW.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt38504111/img"
+  },
+  {
    "id": "tt31938062",
    "type": "series",
    "name": "The Pitt",
    "releaseInfo": "2025",
+   "description": "A shift in a Pittsburgh emergency room, one hour at a time. Noah Wyle.",
+   "runtime": "48 min",
+   "genres": [
+    "Drama"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
    "background": "https://images.metahub.space/background/medium/tt31938062/img",
    "logo": "https://images.metahub.space/logo/medium/tt31938062/img"
@@ -14,81 +35,185 @@
    "type": "series",
    "name": "Slow Horses",
    "releaseInfo": "2022",
+   "description": "MI5's failures, exiled to Slough House, keep stumbling into real cases. Gary Oldman.",
+   "runtime": "46 min",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
    "background": "https://images.metahub.space/background/medium/tt5875444/img",
    "logo": "https://images.metahub.space/logo/medium/tt5875444/img"
-  },
-  {
-   "id": "tt11280740",
-   "type": "series",
-   "name": "Severance",
-   "releaseInfo": "2022",
-   "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
-   "background": "https://images.metahub.space/background/medium/tt11280740/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11280740/img"
   },
   {
    "id": "tt31806037",
    "type": "series",
    "name": "Adolescence",
    "releaseInfo": "2025",
+   "description": "A 13-year-old is arrested for murder. Four episodes, each filmed in a single take.",
+   "runtime": "57 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
    "background": "https://images.metahub.space/background/medium/tt31806037/img",
    "logo": "https://images.metahub.space/logo/medium/tt31806037/img"
   },
   {
-   "id": "tt22202452",
+   "id": "tt32252887",
    "type": "series",
-   "name": "Pluribus",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/medium/tt22202452/img",
-   "background": "https://images.metahub.space/background/medium/tt22202452/img",
-   "logo": "https://images.metahub.space/logo/medium/tt22202452/img"
+   "name": "Bait",
+   "releaseInfo": "2026",
+   "description": "An actor comes close to playing Bond, and comes apart. Riz Ahmed.",
+   "runtime": "26 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt32252887/img",
+   "background": "https://images.metahub.space/background/medium/tt32252887/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32252887/img"
+  },
+  {
+   "id": "tt27867155",
+   "type": "series",
+   "name": "Mr Bates vs. The Post Office",
+   "releaseInfo": "2024",
+   "description": "Sub-postmasters accused of theft take on the Post Office, and a country listens. Toby Jones.",
+   "runtime": "48 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt27867155/img",
+   "background": "https://images.metahub.space/background/medium/tt27867155/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27867155/img"
+  },
+  {
+   "id": "tt11280740",
+   "type": "series",
+   "name": "Severance",
+   "releaseInfo": "2022",
+   "description": "Office workers whose work selves and home selves share nothing, not even memories.",
+   "runtime": "49 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+   "background": "https://images.metahub.space/background/medium/tt11280740/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11280740/img"
+  },
+  {
+   "id": "tt37022512",
+   "type": "series",
+   "name": "The Other Bennet Sister",
+   "releaseInfo": "2026",
+   "description": "Mary, the overlooked one, gets a story of her own. BBC.",
+   "runtime": "29 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt37022512/img",
+   "background": "https://images.metahub.space/background/medium/tt37022512/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37022512/img"
   },
   {
    "id": "tt9253284",
    "type": "series",
    "name": "Andor",
    "releaseInfo": "2022",
+   "description": "How a thief becomes a rebel: a grown-up political thriller that happens to be Star Wars.",
+   "runtime": "48 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
    "background": "https://images.metahub.space/background/medium/tt9253284/img",
    "logo": "https://images.metahub.space/logo/medium/tt9253284/img"
-  },
-  {
-   "id": "tt23649128",
-   "type": "series",
-   "name": "The Studio",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
-   "background": "https://images.metahub.space/background/medium/tt23649128/img",
-   "logo": "https://images.metahub.space/logo/medium/tt23649128/img"
-  },
-  {
-   "id": "tt28013708",
-   "type": "series",
-   "name": "Task",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/medium/tt28013708/img",
-   "background": "https://images.metahub.space/background/medium/tt28013708/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28013708/img"
-  },
-  {
-   "id": "tt31289994",
-   "type": "series",
-   "name": "The Lowdown",
-   "releaseInfo": "2025",
-   "poster": "https://images.metahub.space/poster/medium/tt31289994/img",
-   "background": "https://images.metahub.space/background/medium/tt31289994/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31289994/img"
   },
   {
    "id": "tt7671070",
    "type": "series",
    "name": "Industry",
    "releaseInfo": "2020",
+   "description": "Young bankers in London, and what the money does to them.",
+   "runtime": "57 min",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
    "poster": "https://images.metahub.space/poster/medium/tt7671070/img",
    "background": "https://images.metahub.space/background/medium/tt7671070/img",
    "logo": "https://images.metahub.space/logo/medium/tt7671070/img"
+  },
+  {
+   "id": "tt22202452",
+   "type": "series",
+   "name": "Pluribus",
+   "releaseInfo": "2025",
+   "description": "Nearly everyone on Earth turns blissfully happy at once. Rhea Seehorn plays one who does not.",
+   "runtime": "49 min",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt22202452/img",
+   "background": "https://images.metahub.space/background/medium/tt22202452/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22202452/img"
+  },
+  {
+   "id": "tt23649128",
+   "type": "series",
+   "name": "The Studio",
+   "releaseInfo": "2025",
+   "description": "Seth Rogen runs a Hollywood studio, loves films and keeps ruining them.",
+   "runtime": "30 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+   "background": "https://images.metahub.space/background/medium/tt23649128/img",
+   "logo": "https://images.metahub.space/logo/medium/tt23649128/img"
+  },
+  {
+   "id": "tt33332385",
+   "type": "series",
+   "name": "Widow's Bay",
+   "releaseInfo": "2026",
+   "description": "A sceptical mayor and the superstitious people of a cursed island. Matthew Rhys.",
+   "runtime": "38 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
+   "background": "https://images.metahub.space/background/medium/tt33332385/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33332385/img"
+  },
+  {
+   "id": "tt14452776",
+   "type": "series",
+   "name": "The Bear",
+   "releaseInfo": "2022",
+   "description": "A gifted chef comes home to run the family's Chicago sandwich shop.",
+   "runtime": "35 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt14452776/img",
+   "background": "https://images.metahub.space/background/medium/tt14452776/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14452776/img"
   }
  ]
 }

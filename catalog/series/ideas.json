@@ -1,0 +1,241 @@
+{
+ "metas": [
+  {
+   "id": "tt0264234",
+   "type": "series",
+   "name": "Civilisation",
+   "releaseInfo": "1969",
+   "description": "Kenneth Clark's personal history of Western art and ideas.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0264234/img",
+   "background": "https://images.metahub.space/background/medium/tt0264234/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0264234/img"
+  },
+  {
+   "id": "tt0795176",
+   "type": "series",
+   "name": "Planet Earth",
+   "releaseInfo": "2006",
+   "description": "The natural world, place by place, told by David Attenborough.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0795176/img",
+   "background": "https://images.metahub.space/background/medium/tt0795176/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0795176/img"
+  },
+  {
+   "id": "tt1302546",
+   "type": "series",
+   "name": "Ways of Seeing",
+   "releaseInfo": "1972",
+   "description": "John Berger on how to look at paintings, and what they want from you.",
+   "runtime": "30 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1302546/img",
+   "background": "https://images.metahub.space/background/medium/tt1302546/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1302546/img"
+  },
+  {
+   "id": "tt6769208",
+   "type": "series",
+   "name": "Blue Planet II",
+   "releaseInfo": "2017",
+   "description": "The oceans again, with creatures and behaviour never filmed before.",
+   "runtime": "58 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6769208/img",
+   "background": "https://images.metahub.space/background/medium/tt6769208/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6769208/img"
+  },
+  {
+   "id": "tt0069733",
+   "type": "series",
+   "name": "The Ascent of Man",
+   "releaseInfo": "1973",
+   "description": "Jacob Bronowski tells the story of science as the story of us.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0069733/img",
+   "background": "https://images.metahub.space/background/medium/tt0069733/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0069733/img"
+  },
+  {
+   "id": "tt5491994",
+   "type": "series",
+   "name": "Planet Earth II",
+   "releaseInfo": "2016",
+   "description": "Ten years on, and closer than ever: islands, mountains, jungles, deserts, cities.",
+   "runtime": "58 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5491994/img",
+   "background": "https://images.metahub.space/background/medium/tt5491994/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5491994/img"
+  },
+  {
+   "id": "tt2044056",
+   "type": "series",
+   "name": "The Story of Film: An Odyssey",
+   "releaseInfo": "2011",
+   "description": "The whole history of cinema, around the world, in 15 parts. Mark Cousins.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/ang1JQNxTXXpVG2sbftbkLys7FG.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/5ZV8kYvo5LfFmTtNGI3wJ2W6lGC.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt2044056/img"
+  },
+  {
+   "id": "tt0081846",
+   "type": "series",
+   "name": "Cosmos",
+   "releaseInfo": "1980",
+   "description": "Carl Sagan's personal voyage through space, time and life.",
+   "runtime": "780 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0081846/img",
+   "background": "https://images.metahub.space/background/medium/tt0081846/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0081846/img"
+  },
+  {
+   "id": "tt0135095",
+   "type": "series",
+   "name": "Life on Earth",
+   "releaseInfo": "1979",
+   "description": "David Attenborough follows evolution from the first cells to us.",
+   "runtime": "702 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0135095/img",
+   "background": "https://images.metahub.space/background/medium/tt0135095/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0135095/img"
+  },
+  {
+   "id": "tt0997198",
+   "type": "series",
+   "name": "The Shock of the New",
+   "releaseInfo": "1980",
+   "description": "Robert Hughes on modern art, and what it promised.",
+   "runtime": "58 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0997198/img",
+   "background": "https://images.metahub.space/background/medium/tt0997198/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0997198/img"
+  },
+  {
+   "id": "tt2092588",
+   "type": "series",
+   "name": "Frozen Planet",
+   "releaseInfo": "2011",
+   "description": "A year at the two ends of the Earth, told by David Attenborough.",
+   "runtime": "333 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/jEGKNLYq6ZxtBmkQz3edaw62xMp.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2092588/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2092588/img"
+  },
+  {
+   "id": "tt0887235",
+   "type": "series",
+   "name": "Power of Art",
+   "releaseInfo": "2006",
+   "description": "Simon Schama on eight artists and the works that nearly broke them.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0887235/img",
+   "background": "https://images.metahub.space/background/medium/tt0887235/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0887235/img"
+  },
+  {
+   "id": "tt0432232",
+   "type": "series",
+   "name": "The Century of the Self",
+   "releaseInfo": "2002",
+   "description": "How Freud's ideas were used to sell to us and to govern us. Adam Curtis.",
+   "runtime": "235 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0432232/img",
+   "background": "https://images.metahub.space/background/medium/tt0432232/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0432232/img"
+  },
+  {
+   "id": "tt0296310",
+   "type": "series",
+   "name": "The Blue Planet",
+   "releaseInfo": "2001",
+   "description": "The oceans from the shore to the deep, told by David Attenborough.",
+   "runtime": "389 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0296310/img",
+   "background": "https://images.metahub.space/background/medium/tt0296310/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0296310/img"
+  },
+  {
+   "id": "tt0078588",
+   "type": "series",
+   "name": "Connections",
+   "releaseInfo": "1978",
+   "description": "How one invention leads to another, by the least likely route. James Burke.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0078588/img",
+   "background": "https://images.metahub.space/background/medium/tt0078588/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078588/img"
+  },
+  {
+   "id": "tt0123360",
+   "type": "series",
+   "name": "The Private Life of Plants",
+   "releaseInfo": "1995",
+   "description": "David Attenborough on how plants travel, fight and flower.",
+   "runtime": "292 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0123360/img",
+   "background": "https://images.metahub.space/background/medium/tt0123360/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0123360/img"
+  }
+ ]
+}

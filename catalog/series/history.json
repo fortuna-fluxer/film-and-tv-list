@@ -1,0 +1,241 @@
+{
+ "metas": [
+  {
+   "id": "tt0273359",
+   "type": "series",
+   "name": "A History of Britain",
+   "releaseInfo": "2000",
+   "description": "Simon Schama tells it from the Stone Age to the 20th century.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/sVp2CXA2p6CFnw5o8J9IcuNj0VH.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/erup8OAw0RvWCtURrlezIIi1Orh.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0273359/img"
+  },
+  {
+   "id": "tt0071075",
+   "type": "series",
+   "name": "The World at War",
+   "releaseInfo": "1973",
+   "description": "The Second World War in 26 episodes, from those who lived it. Narrated by Laurence Olivier.",
+   "runtime": "56 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0071075/img",
+   "background": "https://images.metahub.space/background/medium/tt0071075/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0071075/img"
+  },
+  {
+   "id": "tt4214106",
+   "type": "series",
+   "name": "The Dragon Has Two Tongues: A History of the Welsh",
+   "releaseInfo": "1985",
+   "description": "Two Welsh historians argue their way through Wales's past. Gwyn Alf Williams and Wynford Vaughan-Thomas.",
+   "runtime": "25 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/sRypIKa4uCBHcXFjtRZw2WZSIG1.jpg"
+  },
+  {
+   "id": "tt2322215",
+   "type": "series",
+   "name": "The Story of Wales",
+   "releaseInfo": "2012",
+   "description": "Thirty thousand years of Wales in six parts. Presented by Huw Edwards for BBC Wales.",
+   "runtime": "58 min",
+   "genres": [
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2322215/img",
+   "background": "https://images.metahub.space/background/medium/tt2322215/img"
+  },
+  {
+   "id": "tt27837209",
+   "type": "series",
+   "name": "Once Upon a Time in Northern Ireland",
+   "releaseInfo": "2023",
+   "description": "The Troubles, told by the people who lived through them. BBC.",
+   "runtime": "64 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt27837209/img",
+   "background": "https://images.metahub.space/background/medium/tt27837209/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27837209/img"
+  },
+  {
+   "id": "tt0207907",
+   "type": "series",
+   "name": "The Nazis: A Warning from History",
+   "releaseInfo": "1997",
+   "description": "How they rose and ruled, from those who were there. Laurence Rees for the BBC.",
+   "runtime": "292 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0207907/img",
+   "background": "https://images.metahub.space/background/medium/tt0207907/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0207907/img"
+  },
+  {
+   "id": "tt0098769",
+   "type": "series",
+   "name": "The Civil War",
+   "releaseInfo": "1990",
+   "description": "The American war in letters, photographs and voices. Ken Burns.",
+   "runtime": "680 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0098769/img",
+   "background": "https://images.metahub.space/background/medium/tt0098769/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0098769/img"
+  },
+  {
+   "id": "tt1735365",
+   "type": "series",
+   "name": "Michael Wood's Story of England",
+   "releaseInfo": "2010",
+   "description": "All of English history, seen from one Leicestershire village.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1735365/img",
+   "background": "https://images.metahub.space/background/medium/tt1735365/img"
+  },
+  {
+   "id": "tt0283181",
+   "type": "series",
+   "name": "The Death of Yugoslavia",
+   "releaseInfo": "1995",
+   "description": "How a country came apart, told by the people who did it. BBC.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0283181/img",
+   "background": "https://images.metahub.space/background/medium/tt0283181/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0283181/img"
+  },
+  {
+   "id": "tt22059224",
+   "type": "series",
+   "name": "Russia 1985-1999: TraumaZone",
+   "releaseInfo": "2022",
+   "description": "The Soviet Union falls apart, in unseen BBC footage and no narration. Adam Curtis.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt22059224/img",
+   "background": "https://images.metahub.space/background/medium/tt22059224/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22059224/img"
+  },
+  {
+   "id": "tt0057753",
+   "type": "series",
+   "name": "The Great War",
+   "releaseInfo": "1964",
+   "description": "The First World War in 26 episodes, with the men who fought it. BBC.",
+   "runtime": "40 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/3Nr5unuYg0amkXeRYgX0YoL0oHa.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/d2eByC6jpULzIP026ZJ72gwhnEw.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0057753/img"
+  },
+  {
+   "id": "tt1047142",
+   "type": "series",
+   "name": "Andrew Marr's History of Modern Britain",
+   "releaseInfo": "2007",
+   "description": "From 1945 to the new century: who we became, and how.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1047142/img",
+   "background": "https://images.metahub.space/background/medium/tt1047142/img"
+  },
+  {
+   "id": "tt1877514",
+   "type": "series",
+   "name": "The Vietnam War",
+   "releaseInfo": "2017",
+   "description": "Ken Burns and Lynn Novick on the war, from every side.",
+   "runtime": "68 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1877514/img",
+   "background": "https://images.metahub.space/background/medium/tt1877514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1877514/img"
+  },
+  {
+   "id": "tt7249288",
+   "type": "series",
+   "name": "In Search of the Dark Ages",
+   "releaseInfo": "1979",
+   "description": "Young Michael Wood goes looking for Boadicea, Arthur, Offa and Alfred.",
+   "runtime": "40 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7249288/img"
+  },
+  {
+   "id": "tt0446610",
+   "type": "series",
+   "name": "Auschwitz: The Nazis and the Final Solution",
+   "releaseInfo": "2005",
+   "description": "How it came to be, decision by decision. Laurence Rees for the BBC.",
+   "runtime": "285 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/tLomUa8wQd8IKursGSuGW2n6kt2.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/iOgFfAvA1fqjKZzSTMjR3VN6Zu9.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0446610/img"
+  },
+  {
+   "id": "tt0170896",
+   "type": "series",
+   "name": "Cold War",
+   "releaseInfo": "1998",
+   "description": "Forty-five years of stand-off, told by those who ran it. Narrated by Kenneth Branagh.",
+   "runtime": "1,120 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/14IgYtsAEbzdYwXFiNCItIH0epc.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0170896/img"
+  }
+ ]
+}
