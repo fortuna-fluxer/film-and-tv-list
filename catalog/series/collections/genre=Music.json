@@ -1,0 +1,131 @@
+{
+ "metas": [
+  {
+   "id": "tt0221300",
+   "type": "series",
+   "name": "Jazz",
+   "releaseInfo": "2001",
+   "description": "Ken Burns tells it from New Orleans on.",
+   "runtime": "5 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0221300/img",
+   "background": "https://images.metahub.space/background/medium/tt0221300/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0221300/img"
+  },
+  {
+   "id": "tt2657246",
+   "type": "series",
+   "name": "Howard Goodall's Story of Music",
+   "releaseInfo": "2013",
+   "description": "All of Western music, by someone who can play it.",
+   "genres": [
+    "Documentary",
+    "History",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2657246/img"
+  },
+  {
+   "id": "tt0934149",
+   "type": "series",
+   "name": "How Music Works",
+   "releaseInfo": "2006",
+   "description": "Melody, rhythm, harmony and bass. Howard Goodall.",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0934149/img"
+  },
+  {
+   "id": "tt3384060",
+   "type": "series",
+   "name": "Symphony",
+   "releaseInfo": "2011",
+   "description": "Simon Russell Beale on the biggest form of all.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3384060/img",
+   "background": "https://images.metahub.space/background/medium/tt3384060/img"
+  },
+  {
+   "id": "tt9735318",
+   "type": "series",
+   "name": "The Beatles: Get Back",
+   "releaseInfo": "2021",
+   "description": "Three weeks in a room with them. Peter Jackson.",
+   "runtime": "156 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt9735318/img",
+   "background": "https://images.metahub.space/background/medium/tt9735318/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9735318/img"
+  },
+  {
+   "id": "tt0111893",
+   "type": "series",
+   "name": "The Beatles Anthology",
+   "releaseInfo": "1995",
+   "description": "The story, told by the four of them.",
+   "runtime": "600 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0111893/img",
+   "background": "https://images.metahub.space/background/medium/tt0111893/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0111893/img"
+  },
+  {
+   "id": "tt9708550",
+   "type": "series",
+   "name": "Country Music",
+   "releaseInfo": "2019",
+   "description": "Ken Burns makes a convert of you.",
+   "runtime": "116 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt9708550/img",
+   "background": "https://images.metahub.space/background/medium/tt9708550/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9708550/img"
+  },
+  {
+   "id": "tt3776668",
+   "type": "series",
+   "name": "Young People's Concerts",
+   "releaseInfo": "1958",
+   "description": "Leonard Bernstein explains music to children, and everyone.",
+   "runtime": "60 min",
+   "genres": [
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3776668/img"
+  },
+  {
+   "id": "tt3502172",
+   "type": "series",
+   "name": "Mozart in the Jungle",
+   "releaseInfo": "2014",
+   "description": "An orchestra behaves badly.",
+   "runtime": "28 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3502172/img",
+   "background": "https://images.metahub.space/background/medium/tt3502172/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3502172/img"
+  }
+ ]
+}

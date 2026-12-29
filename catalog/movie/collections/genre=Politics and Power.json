@@ -1,0 +1,251 @@
+{
+ "metas": [
+  {
+   "id": "tt0317910",
+   "type": "movie",
+   "name": "The Fog of War",
+   "releaseInfo": "2003",
+   "description": "Robert McNamara looks back at what he did. Errol Morris.",
+   "runtime": "107 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0317910/img",
+   "background": "https://images.metahub.space/background/medium/tt0317910/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0317910/img"
+  },
+  {
+   "id": "tt0065234",
+   "type": "movie",
+   "name": "Z",
+   "releaseInfo": "1969",
+   "description": "A murder, a cover-up and one stubborn magistrate. Costa-Gavras.",
+   "runtime": "122 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0065234/img",
+   "background": "https://images.metahub.space/background/medium/tt0065234/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0065234/img"
+  },
+  {
+   "id": "tt0405094",
+   "type": "movie",
+   "name": "The Lives of Others",
+   "releaseInfo": "2006",
+   "description": "A Stasi listener begins to care.",
+   "runtime": "137 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0405094/img",
+   "background": "https://images.metahub.space/background/medium/tt0405094/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0405094/img"
+  },
+  {
+   "id": "tt0074119",
+   "type": "movie",
+   "name": "All the President's Men",
+   "releaseInfo": "1976",
+   "description": "Two reporters pull a thread.",
+   "runtime": "138 min",
+   "genres": [
+    "Drama",
+    "History",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0074119/img",
+   "background": "https://images.metahub.space/background/medium/tt0074119/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0074119/img"
+  },
+  {
+   "id": "tt0057012",
+   "type": "movie",
+   "name": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+   "releaseInfo": "1964",
+   "description": "The end of the world as farce.",
+   "runtime": "95 min",
+   "genres": [
+    "Comedy",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0057012/img",
+   "background": "https://images.metahub.space/background/medium/tt0057012/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0057012/img"
+  },
+  {
+   "id": "tt4686844",
+   "type": "movie",
+   "name": "The Death of Stalin",
+   "releaseInfo": "2017",
+   "description": "The scramble for the chair. Armando Iannucci.",
+   "runtime": "107 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4686844/img",
+   "background": "https://images.metahub.space/background/medium/tt4686844/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4686844/img"
+  },
+  {
+   "id": "tt1226774",
+   "type": "movie",
+   "name": "In the Loop",
+   "releaseInfo": "2009",
+   "description": "How to start a war by accident. Armando Iannucci.",
+   "runtime": "106 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1226774/img",
+   "background": "https://images.metahub.space/background/medium/tt1226774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1226774/img"
+  },
+  {
+   "id": "tt1023490",
+   "type": "movie",
+   "name": "Il Divo",
+   "releaseInfo": "2008",
+   "description": "Giulio Andreotti, seven times prime minister. Paolo Sorrentino.",
+   "runtime": "113 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1023490/img",
+   "background": "https://images.metahub.space/background/medium/tt1023490/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1023490/img"
+  },
+  {
+   "id": "tt2059255",
+   "type": "movie",
+   "name": "No",
+   "releaseInfo": "2012",
+   "description": "An advertising man against Pinochet.",
+   "runtime": "118 min",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2059255/img",
+   "background": "https://images.metahub.space/background/medium/tt2059255/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2059255/img"
+  },
+  {
+   "id": "tt0433383",
+   "type": "movie",
+   "name": "Good Night, and Good Luck.",
+   "releaseInfo": "2005",
+   "description": "A newsman against McCarthy.",
+   "runtime": "93 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0433383/img",
+   "background": "https://images.metahub.space/background/medium/tt0433383/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0433383/img"
+  },
+  {
+   "id": "tt4044364",
+   "type": "movie",
+   "name": "Citizenfour",
+   "releaseInfo": "2014",
+   "description": "Edward Snowden, in the hotel room, as it happened.",
+   "runtime": "113 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4044364/img",
+   "background": "https://images.metahub.space/background/medium/tt4044364/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4044364/img"
+  },
+  {
+   "id": "tt10706602",
+   "type": "movie",
+   "name": "Collective",
+   "releaseInfo": "2019",
+   "description": "Romanian reporters uncover a hospital scandal.",
+   "runtime": "109 min",
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt10706602/img",
+   "background": "https://images.metahub.space/background/medium/tt10706602/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10706602/img"
+  },
+  {
+   "id": "tt24082438",
+   "type": "movie",
+   "name": "20 Days in Mariupol",
+   "releaseInfo": "2023",
+   "description": "The siege, from the last reporters inside.",
+   "runtime": "94 min",
+   "genres": [
+    "Documentary",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt24082438/img",
+   "background": "https://images.metahub.space/background/medium/tt24082438/img",
+   "logo": "https://images.metahub.space/logo/medium/tt24082438/img"
+  },
+  {
+   "id": "tt5895028",
+   "type": "movie",
+   "name": "13th",
+   "releaseInfo": "2016",
+   "description": "From slavery to mass prison. Ava DuVernay.",
+   "runtime": "101 min",
+   "genres": [
+    "Documentary",
+    "Crime",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5895028/img",
+   "background": "https://images.metahub.space/background/medium/tt5895028/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5895028/img"
+  },
+  {
+   "id": "tt0443272",
+   "type": "movie",
+   "name": "Lincoln",
+   "releaseInfo": "2012",
+   "description": "How a great law was really passed. Daniel Day-Lewis.",
+   "runtime": "150 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0443272/img",
+   "background": "https://images.metahub.space/background/medium/tt0443272/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0443272/img"
+  },
+  {
+   "id": "tt0108515",
+   "type": "movie",
+   "name": "The War Room",
+   "releaseInfo": "1993",
+   "description": "Inside a winning campaign, 1992.",
+   "runtime": "96 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0108515/img",
+   "background": "https://images.metahub.space/background/medium/tt0108515/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108515/img"
+  }
+ ]
+}

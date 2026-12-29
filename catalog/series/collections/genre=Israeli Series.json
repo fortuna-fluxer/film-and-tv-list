@@ -160,49 +160,6 @@
    "logo": "https://images.metahub.space/logo/medium/tt8220344/img"
   },
   {
-   "id": "tt4177454",
-   "type": "series",
-   "name": "The Jews Are Coming",
-   "releaseInfo": "2014",
-   "description": "Jewish history as sketches. Nobody is spared.",
-   "runtime": "25 min",
-   "genres": [
-    "Comedy",
-    "History"
-   ],
-   "poster": "https://images.metahub.space/poster/medium/tt4177454/img",
-   "background": "https://images.metahub.space/background/medium/tt4177454/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4177454/img"
-  },
-  {
-   "id": "tt8796226",
-   "type": "series",
-   "name": "Checkout",
-   "releaseInfo": "2018",
-   "description": "A supermarket in Yavne and everyone who shops there.",
-   "runtime": "25 min",
-   "genres": [
-    "Comedy"
-   ],
-   "poster": "https://images.metahub.space/poster/medium/tt8796226/img",
-   "background": "https://images.metahub.space/background/medium/tt8796226/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8796226/img"
-  },
-  {
-   "id": "tt1405737",
-   "type": "series",
-   "name": "Traffic Light",
-   "releaseInfo": "2008",
-   "description": "Three friends, three stages of love. Won an International Emmy.",
-   "runtime": "35 min",
-   "genres": [
-    "Comedy"
-   ],
-   "poster": "https://images.metahub.space/poster/medium/tt1405737/img",
-   "background": "https://images.metahub.space/background/medium/tt1405737/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1405737/img"
-  },
-  {
    "id": "tt8190688",
    "type": "series",
    "name": "Valley of Tears",
@@ -232,20 +189,6 @@
    "poster": "https://images.metahub.space/poster/medium/tt4565380/img",
    "background": "https://images.metahub.space/background/medium/tt4565380/img",
    "logo": "https://images.metahub.space/logo/medium/tt4565380/img"
-  },
-  {
-   "id": "tt0133366",
-   "type": "series",
-   "name": "Pillar of Fire",
-   "releaseInfo": "1981",
-   "description": "The history of Zionism, in the voices of those who were there.",
-   "runtime": "55 min",
-   "genres": [
-    "Documentary",
-    "War & Politics"
-   ],
-   "poster": "https://images.metahub.space/poster/medium/tt0133366/img",
-   "background": "https://images.metahub.space/background/medium/tt0133366/img"
   }
  ]
 }

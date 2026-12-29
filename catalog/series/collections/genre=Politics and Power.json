@@ -1,0 +1,187 @@
+{
+ "metas": [
+  {
+   "id": "tt0080306",
+   "type": "series",
+   "name": "Yes Minister",
+   "releaseInfo": "1980",
+   "description": "How government really works.",
+   "runtime": "60 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0080306/img",
+   "background": "https://images.metahub.space/background/medium/tt0080306/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080306/img"
+  },
+  {
+   "id": "tt0086831",
+   "type": "series",
+   "name": "Yes, Prime Minister",
+   "releaseInfo": "1986",
+   "description": "He gets the job. Sir Humphrey keeps the power.",
+   "runtime": "30 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0086831/img",
+   "background": "https://images.metahub.space/background/medium/tt0086831/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086831/img"
+  },
+  {
+   "id": "tt0459159",
+   "type": "series",
+   "name": "The Thick of It",
+   "releaseInfo": "2005",
+   "description": "How government really works now.",
+   "runtime": "29 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0459159/img",
+   "background": "https://images.metahub.space/background/medium/tt0459159/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0459159/img"
+  },
+  {
+   "id": "tt0098825",
+   "type": "series",
+   "name": "House of Cards",
+   "releaseInfo": "1990",
+   "description": "The original. You might very well think that.",
+   "runtime": "226 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0098825/img",
+   "background": "https://image.tmdb.org/t/p/w1280/fn2wQKo2pfavlTGsFSxgimAx24Q.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0098825/img"
+  },
+  {
+   "id": "tt0094576",
+   "type": "series",
+   "name": "A Very British Coup",
+   "releaseInfo": "1988",
+   "description": "A left-wing prime minister, and those who will not have it.",
+   "runtime": "148 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0094576/img",
+   "background": "https://images.metahub.space/background/medium/tt0094576/img"
+  },
+  {
+   "id": "tt1526318",
+   "type": "series",
+   "name": "Borgen",
+   "releaseInfo": "2010",
+   "description": "A woman becomes prime minister of Denmark.",
+   "runtime": "58 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1526318/img",
+   "background": "https://images.metahub.space/background/medium/tt1526318/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1526318/img"
+  },
+  {
+   "id": "tt0430484",
+   "type": "series",
+   "name": "The Power of Nightmares: The Rise of the Politics of Fear",
+   "releaseInfo": "2004",
+   "description": "Fear as a way to govern. Adam Curtis.",
+   "runtime": "157 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0430484/img",
+   "background": "https://images.metahub.space/background/medium/tt0430484/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0430484/img"
+  },
+  {
+   "id": "tt15553252",
+   "type": "series",
+   "name": "Blair & Brown: The New Labour Revolution",
+   "releaseInfo": "2021",
+   "description": "The partnership, told by both.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt15553252/img",
+   "background": "https://images.metahub.space/background/medium/tt15553252/img"
+  },
+  {
+   "id": "tt12747876",
+   "type": "series",
+   "name": "Once Upon a Time in Iraq",
+   "releaseInfo": "2020",
+   "description": "The war, told by Iraqis and those sent there.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt12747876/img",
+   "background": "https://images.metahub.space/background/medium/tt12747876/img"
+  },
+  {
+   "id": "tt6938856",
+   "type": "series",
+   "name": "A Very English Scandal",
+   "releaseInfo": "2018",
+   "description": "Jeremy Thorpe, a dog and a trial. Hugh Grant.",
+   "runtime": "56 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Crime"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6938856/img",
+   "background": "https://images.metahub.space/background/medium/tt6938856/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6938856/img"
+  },
+  {
+   "id": "tt0200276",
+   "type": "series",
+   "name": "The West Wing",
+   "releaseInfo": "1999",
+   "description": "Politics as you wish it were.",
+   "runtime": "1 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0200276/img",
+   "background": "https://images.metahub.space/background/medium/tt0200276/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0200276/img"
+  },
+  {
+   "id": "tt6235122",
+   "type": "series",
+   "name": "Servant of the People",
+   "releaseInfo": "2015",
+   "description": "A teacher becomes president of Ukraine. Then he did.",
+   "runtime": "26 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6235122/img",
+   "background": "https://images.metahub.space/background/medium/tt6235122/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6235122/img"
+  },
+  {
+   "id": "tt0283181",
+   "type": "series",
+   "name": "The Death of Yugoslavia",
+   "releaseInfo": "1995",
+   "description": "How a country was pulled apart, by the people who did it.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0283181/img",
+   "background": "https://images.metahub.space/background/medium/tt0283181/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0283181/img"
+  }
+ ]
+}

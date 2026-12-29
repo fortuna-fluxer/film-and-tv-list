@@ -1,0 +1,179 @@
+{
+ "metas": [
+  {
+   "id": "tt1645089",
+   "type": "movie",
+   "name": "Inside Job",
+   "releaseInfo": "2010",
+   "description": "The 2008 crash, and who walked away. Won the Oscar.",
+   "runtime": "109 min",
+   "genres": [
+    "Documentary",
+    "Crime"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1645089/img",
+   "background": "https://images.metahub.space/background/medium/tt1645089/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1645089/img"
+  },
+  {
+   "id": "tt1016268",
+   "type": "movie",
+   "name": "Enron: The Smartest Guys in the Room",
+   "releaseInfo": "2005",
+   "description": "How a company sold nothing for years.",
+   "runtime": "110 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1016268/img",
+   "background": "https://images.metahub.space/background/medium/tt1016268/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1016268/img"
+  },
+  {
+   "id": "tt1596363",
+   "type": "movie",
+   "name": "The Big Short",
+   "releaseInfo": "2015",
+   "description": "The few who saw it coming.",
+   "runtime": "131 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1596363/img",
+   "background": "https://images.metahub.space/background/medium/tt1596363/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1596363/img"
+  },
+  {
+   "id": "tt1615147",
+   "type": "movie",
+   "name": "Margin Call",
+   "releaseInfo": "2011",
+   "description": "One night in the bank that knew first.",
+   "runtime": "107 min",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1615147/img",
+   "background": "https://images.metahub.space/background/medium/tt1615147/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1615147/img"
+  },
+  {
+   "id": "tt2332801",
+   "type": "movie",
+   "name": "The Spirit of '45",
+   "releaseInfo": "2013",
+   "description": "How Britain built the welfare state. Ken Loach.",
+   "runtime": "94 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2332801/img",
+   "background": "https://images.metahub.space/background/medium/tt2332801/img"
+  },
+  {
+   "id": "tt5723056",
+   "type": "movie",
+   "name": "Capital in the Twenty-First Century",
+   "releaseInfo": "2019",
+   "description": "Thomas Piketty's book, on film.",
+   "runtime": "103 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5723056/img",
+   "background": "https://images.metahub.space/background/medium/tt5723056/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5723056/img"
+  },
+  {
+   "id": "tt6156350",
+   "type": "movie",
+   "name": "HyperNormalisation",
+   "releaseInfo": "2016",
+   "description": "How we came to live in a made-up world. Adam Curtis.",
+   "runtime": "167 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6156350/img",
+   "background": "https://images.metahub.space/background/medium/tt6156350/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6156350/img"
+  },
+  {
+   "id": "tt4393514",
+   "type": "movie",
+   "name": "Bitter Lake",
+   "releaseInfo": "2015",
+   "description": "Oil, money and Afghanistan. Adam Curtis.",
+   "runtime": "135 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4393514/img",
+   "background": "https://images.metahub.space/background/medium/tt4393514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4393514/img"
+  },
+  {
+   "id": "tt3332308",
+   "type": "movie",
+   "name": "Boom Bust Boom",
+   "releaseInfo": "2015",
+   "description": "Why crashes keep coming. Terry Jones, with puppets.",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3332308/img",
+   "background": "https://images.metahub.space/background/medium/tt3332308/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3332308/img"
+  },
+  {
+   "id": "tt1787810",
+   "type": "movie",
+   "name": "The Flaw",
+   "releaseInfo": "2011",
+   "description": "What the economists missed.",
+   "runtime": "78 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1787810/img",
+   "background": "https://images.metahub.space/background/medium/tt1787810/img"
+  },
+  {
+   "id": "tt0379225",
+   "type": "movie",
+   "name": "The Corporation",
+   "releaseInfo": "2003",
+   "description": "If a company were a person, what kind would it be?",
+   "runtime": "145 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0379225/img",
+   "background": "https://images.metahub.space/background/medium/tt0379225/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0379225/img"
+  },
+  {
+   "id": "tt1742683",
+   "type": "movie",
+   "name": "Too Big to Fail",
+   "releaseInfo": "2011",
+   "description": "The weekend they tried to save the banks.",
+   "runtime": "97 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1742683/img",
+   "background": "https://images.metahub.space/background/medium/tt1742683/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1742683/img"
+  }
+ ]
+}

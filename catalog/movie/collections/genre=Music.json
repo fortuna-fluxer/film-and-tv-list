@@ -1,0 +1,281 @@
+{
+ "metas": [
+  {
+   "id": "tt0086879",
+   "type": "movie",
+   "name": "Amadeus",
+   "releaseInfo": "1984",
+   "description": "Mozart, told by the man who envied him.",
+   "runtime": "160 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0086879/img",
+   "background": "https://images.metahub.space/background/medium/tt0086879/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086879/img"
+  },
+  {
+   "id": "tt0108328",
+   "type": "movie",
+   "name": "Thirty Two Short Films About Glenn Gould",
+   "releaseInfo": "1993",
+   "description": "A pianist in pieces.",
+   "runtime": "93 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0108328/img",
+   "background": "https://images.metahub.space/background/medium/tt0108328/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108328/img"
+  },
+  {
+   "id": "tt0103110",
+   "type": "movie",
+   "name": "Tous les Matins du Monde",
+   "releaseInfo": "1991",
+   "description": "A master of the viol and the pupil who used him.",
+   "runtime": "115 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0103110/img",
+   "background": "https://images.metahub.space/background/medium/tt0103110/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103110/img"
+  },
+  {
+   "id": "tt0073822",
+   "type": "movie",
+   "name": "The Magic Flute",
+   "releaseInfo": "1975",
+   "description": "Ingmar Bergman films Mozart like a child at the theatre.",
+   "runtime": "134 min",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0073822/img",
+   "background": "https://images.metahub.space/background/medium/tt0073822/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0073822/img"
+  },
+  {
+   "id": "tt0040725",
+   "type": "movie",
+   "name": "The Red Shoes",
+   "releaseInfo": "1948",
+   "description": "Dance or love. Powell and Pressburger.",
+   "runtime": "133 min",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0040725/img",
+   "background": "https://images.metahub.space/background/medium/tt0040725/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0040725/img"
+  },
+  {
+   "id": "tt1440266",
+   "type": "movie",
+   "name": "Pina",
+   "releaseInfo": "2011",
+   "description": "Pina Bausch's dancers remember her. Wim Wenders.",
+   "runtime": "106 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1440266/img",
+   "background": "https://images.metahub.space/background/medium/tt1440266/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1440266/img"
+  },
+  {
+   "id": "tt14444726",
+   "type": "movie",
+   "name": "Tár",
+   "releaseInfo": "2022",
+   "description": "A great conductor comes apart. Cate Blanchett.",
+   "runtime": "158 min",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt14444726/img",
+   "background": "https://images.metahub.space/background/medium/tt14444726/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14444726/img"
+  },
+  {
+   "id": "tt0051792",
+   "type": "movie",
+   "name": "The Music Room",
+   "releaseInfo": "1958",
+   "description": "A landowner spends his last money on one concert. Satyajit Ray.",
+   "runtime": "100 min",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0051792/img",
+   "background": "https://images.metahub.space/background/medium/tt0051792/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0051792/img"
+  },
+  {
+   "id": "tt0186508",
+   "type": "movie",
+   "name": "Buena Vista Social Club",
+   "releaseInfo": "1999",
+   "description": "Old musicians in Havana find the world listening.",
+   "runtime": "105 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0186508/img",
+   "background": "https://images.metahub.space/background/medium/tt0186508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0186508/img"
+  },
+  {
+   "id": "tt4935462",
+   "type": "movie",
+   "name": "Amazing Grace",
+   "releaseInfo": "2018",
+   "description": "Aretha Franklin in a church, 1972.",
+   "runtime": "87 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4935462/img",
+   "background": "https://images.metahub.space/background/medium/tt4935462/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4935462/img"
+  },
+  {
+   "id": "tt7378922",
+   "type": "movie",
+   "name": "Summer of Soul",
+   "releaseInfo": "2021",
+   "description": "Harlem, 1969, and the festival everyone forgot.",
+   "runtime": "120 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7378922/img",
+   "background": "https://images.metahub.space/background/medium/tt7378922/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7378922/img"
+  },
+  {
+   "id": "tt14452174",
+   "type": "movie",
+   "name": "Soundtrack to a Coup d'Etat",
+   "releaseInfo": "2024",
+   "description": "Jazz, the Cold War and the Congo.",
+   "runtime": "150 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt14452174/img",
+   "background": "https://images.metahub.space/background/medium/tt14452174/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14452174/img"
+  },
+  {
+   "id": "tt6578572",
+   "type": "movie",
+   "name": "Ryuichi Sakamoto: Coda",
+   "releaseInfo": "2017",
+   "description": "A composer listens to the world while ill.",
+   "runtime": "100 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6578572/img",
+   "background": "https://images.metahub.space/background/medium/tt6578572/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6578572/img"
+  },
+  {
+   "id": "tt0077838",
+   "type": "movie",
+   "name": "The Last Waltz",
+   "releaseInfo": "1978",
+   "description": "The Band say goodbye. Martin Scorsese.",
+   "runtime": "117 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0077838/img",
+   "background": "https://images.metahub.space/background/medium/tt0077838/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0077838/img"
+  },
+  {
+   "id": "tt0052942",
+   "type": "movie",
+   "name": "Jazz on a Summer's Day",
+   "releaseInfo": "1959",
+   "description": "Newport, 1958, in colour.",
+   "runtime": "82 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0052942/img",
+   "background": "https://images.metahub.space/background/medium/tt0052942/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0052942/img"
+  },
+  {
+   "id": "tt0061589",
+   "type": "movie",
+   "name": "Dont Look Back",
+   "releaseInfo": "1967",
+   "description": "Bob Dylan in England, 1965.",
+   "runtime": "96 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0061589/img",
+   "background": "https://images.metahub.space/background/medium/tt0061589/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0061589/img"
+  },
+  {
+   "id": "tt2125608",
+   "type": "movie",
+   "name": "Searching for Sugar Man",
+   "releaseInfo": "2012",
+   "description": "A singer who never knew he was famous.",
+   "runtime": "85 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2125608/img",
+   "background": "https://images.metahub.space/background/medium/tt2125608/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2125608/img"
+  },
+  {
+   "id": "tt1308123",
+   "type": "movie",
+   "name": "In Search of Beethoven",
+   "releaseInfo": "2009",
+   "description": "The life through the music, played by the best.",
+   "runtime": "139 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1308123/img"
+  }
+ ]
+}

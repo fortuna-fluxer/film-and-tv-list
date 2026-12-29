@@ -242,19 +242,6 @@
    "logo": "https://images.metahub.space/logo/medium/tt10738906/img"
   },
   {
-   "id": "tt0091521",
-   "type": "movie",
-   "name": "Boy Soldier",
-   "releaseInfo": "1986",
-   "description": "A young Welshman in the army in Northern Ireland.",
-   "runtime": "99 min",
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://images.metahub.space/poster/medium/tt0091521/img",
-   "background": "https://images.metahub.space/background/medium/tt0091521/img"
-  },
-  {
    "id": "tt9883996",
    "type": "movie",
    "name": "Dream Horse",

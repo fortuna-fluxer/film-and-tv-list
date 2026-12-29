@@ -1,0 +1,180 @@
+{
+ "metas": [
+  {
+   "id": "tt0264234",
+   "type": "series",
+   "name": "Civilisation",
+   "releaseInfo": "1969",
+   "description": "Kenneth Clark on what Europe made, and why it matters.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0264234/img",
+   "background": "https://images.metahub.space/background/medium/tt0264234/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0264234/img"
+  },
+  {
+   "id": "tt0997198",
+   "type": "series",
+   "name": "The Shock of the New",
+   "releaseInfo": "1980",
+   "description": "Robert Hughes on modern art, never bettered.",
+   "runtime": "58 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0997198/img",
+   "background": "https://images.metahub.space/background/medium/tt0997198/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0997198/img"
+  },
+  {
+   "id": "tt0887235",
+   "type": "series",
+   "name": "Power of Art",
+   "releaseInfo": "2006",
+   "description": "Simon Schama on eight works and the trouble behind them.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0887235/img",
+   "background": "https://images.metahub.space/background/medium/tt0887235/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0887235/img"
+  },
+  {
+   "id": "tt0118258",
+   "type": "series",
+   "name": "American Visions",
+   "releaseInfo": "1997",
+   "description": "Robert Hughes on America through its art.",
+   "runtime": "55 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0118258/img",
+   "background": "https://images.metahub.space/background/medium/tt0118258/img"
+  },
+  {
+   "id": "tt0496201",
+   "type": "series",
+   "name": "The Impressionists",
+   "releaseInfo": "2006",
+   "description": "Monet remembers his friends.",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0496201/img",
+   "background": "https://images.metahub.space/background/medium/tt0496201/img"
+  },
+  {
+   "id": "tt1288869",
+   "type": "series",
+   "name": "The Genius of Photography",
+   "releaseInfo": "2007",
+   "description": "How the camera learned to see.",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1288869/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1288869/img"
+  },
+  {
+   "id": "tt3112906",
+   "type": "series",
+   "name": "The Art of Russia",
+   "releaseInfo": "2009",
+   "description": "Andrew Graham-Dixon, from icons to oligarchs.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3112906/img",
+   "background": "https://images.metahub.space/background/medium/tt3112906/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3112906/img"
+  },
+  {
+   "id": "tt1672686",
+   "type": "series",
+   "name": "Art of Germany",
+   "releaseInfo": "2010",
+   "description": "Andrew Graham-Dixon on the light and the dark.",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1672686/img",
+   "background": "https://images.metahub.space/background/medium/tt1672686/img"
+  },
+  {
+   "id": "tt1717990",
+   "type": "series",
+   "name": "The Art of Spain",
+   "releaseInfo": "2008",
+   "description": "Andrew Graham-Dixon from the Moors to Picasso.",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1717990/img"
+  },
+  {
+   "id": "tt3565418",
+   "type": "series",
+   "name": "Italy Unpacked",
+   "releaseInfo": "2013",
+   "description": "An art historian and a chef drive around Italy.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3565418/img"
+  },
+  {
+   "id": "tt2576046",
+   "type": "series",
+   "name": "The Dark Ages: An Age of Light",
+   "releaseInfo": "2012",
+   "description": "Waldemar Januszczak on art they told you was not there.",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2576046/img",
+   "background": "https://images.metahub.space/background/medium/tt2576046/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2576046/img"
+  },
+  {
+   "id": "tt6333098",
+   "type": "series",
+   "name": "Abstract: The Art of Design",
+   "releaseInfo": "2017",
+   "description": "One designer an hour, beautifully made.",
+   "runtime": "45 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6333098/img",
+   "background": "https://images.metahub.space/background/medium/tt6333098/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6333098/img"
+  },
+  {
+   "id": "tt2033616",
+   "type": "series",
+   "name": "Fake or Fortune?",
+   "releaseInfo": "2011",
+   "description": "Is it real? The science and the detective work.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2033616/img",
+   "background": "https://images.metahub.space/background/medium/tt2033616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2033616/img"
+  }
+ ]
+}

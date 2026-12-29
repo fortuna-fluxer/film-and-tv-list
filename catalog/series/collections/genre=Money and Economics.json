@@ -1,0 +1,165 @@
+{
+ "metas": [
+  {
+   "id": "tt1358383",
+   "type": "series",
+   "name": "The Ascent of Money",
+   "releaseInfo": "2008",
+   "description": "Niall Ferguson on how money made the world.",
+   "runtime": "120 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1358383/img",
+   "background": "https://images.metahub.space/background/medium/tt1358383/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1358383/img"
+  },
+  {
+   "id": "tt2387452",
+   "type": "series",
+   "name": "Masters of Money",
+   "releaseInfo": "2012",
+   "description": "Keynes, Hayek and Marx, by Stephanie Flanders.",
+   "runtime": "1 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2387452/img",
+   "background": "https://images.metahub.space/background/medium/tt2387452/img"
+  },
+  {
+   "id": "tt0319210",
+   "type": "series",
+   "name": "Commanding Heights: The Battle for the World Economy",
+   "releaseInfo": "2002",
+   "description": "Markets against governments, a century of it.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/4DMuC0gSIoIRr0BIzeAMWdTkcVu.jpg"
+  },
+  {
+   "id": "tt0283201",
+   "type": "series",
+   "name": "The Mayfair Set",
+   "releaseInfo": "1999",
+   "description": "The gamblers who remade British business. Adam Curtis.",
+   "runtime": "57 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0283201/img"
+  },
+  {
+   "id": "tt0437029",
+   "type": "series",
+   "name": "Pandora's Box",
+   "releaseInfo": "1992",
+   "description": "What happens when we run the world by science. Adam Curtis.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0437029/img",
+   "background": "https://images.metahub.space/background/medium/tt0437029/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0437029/img"
+  },
+  {
+   "id": "tt0432232",
+   "type": "series",
+   "name": "The Century of the Self",
+   "releaseInfo": "2002",
+   "description": "How Freud's family taught business to sell. Adam Curtis.",
+   "runtime": "235 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0432232/img",
+   "background": "https://images.metahub.space/background/medium/tt0432232/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0432232/img"
+  },
+  {
+   "id": "tt0979263",
+   "type": "series",
+   "name": "The Trap: What Happened to Our Dream of Freedom",
+   "releaseInfo": "2007",
+   "description": "The simple idea of people that took over politics. Adam Curtis.",
+   "runtime": "180 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0979263/img",
+   "background": "https://images.metahub.space/background/medium/tt0979263/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0979263/img"
+  },
+  {
+   "id": "tt1955162",
+   "type": "series",
+   "name": "All Watched Over by Machines of Loving Grace",
+   "releaseInfo": "2011",
+   "description": "Computers did not free us. Adam Curtis.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1955162/img",
+   "background": "https://images.metahub.space/background/medium/tt1955162/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1955162/img"
+  },
+  {
+   "id": "tt13973190",
+   "type": "series",
+   "name": "Can't Get You Out of My Head",
+   "releaseInfo": "2021",
+   "description": "An emotional history of now. Adam Curtis.",
+   "runtime": "80 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt13973190/img",
+   "background": "https://images.metahub.space/background/medium/tt13973190/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13973190/img"
+  },
+  {
+   "id": "tt0852785",
+   "type": "series",
+   "name": "Free to Choose",
+   "releaseInfo": "1980",
+   "description": "Milton Friedman makes his case, and is argued with.",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0852785/img"
+  },
+  {
+   "id": "tt0075641",
+   "type": "series",
+   "name": "The Age of Uncertainty",
+   "releaseInfo": "1977",
+   "description": "J. K. Galbraith on the ideas behind the economy.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0075641/img",
+   "background": "https://images.metahub.space/background/medium/tt0075641/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0075641/img"
+  },
+  {
+   "id": "tt4375684",
+   "type": "series",
+   "name": "The Super-Rich and Us",
+   "releaseInfo": "2015",
+   "description": "What the very rich do to a country. Jacques Peretti.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4375684/img",
+   "background": "https://images.metahub.space/background/medium/tt4375684/img"
+  }
+ ]
+}

@@ -1,6 +1,35 @@
 {
  "metas": [
   {
+   "id": "tt2322215",
+   "type": "series",
+   "name": "The Story of Wales",
+   "releaseInfo": "2012",
+   "description": "Thirty thousand years in six hours, across the whole country.",
+   "runtime": "58 min",
+   "genres": [
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2322215/img",
+   "background": "https://images.metahub.space/background/medium/tt2322215/img"
+  },
+  {
+   "id": "tt23152082",
+   "type": "series",
+   "name": "Steeltown Murders",
+   "releaseInfo": "2023",
+   "description": "Port Talbot, 1973 and 2002, and one case.",
+   "runtime": "58 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt23152082/img",
+   "background": "https://images.metahub.space/background/medium/tt23152082/img",
+   "logo": "https://images.metahub.space/logo/medium/tt23152082/img"
+  },
+  {
    "id": "tt2575968",
    "type": "series",
    "name": "Hinterland",

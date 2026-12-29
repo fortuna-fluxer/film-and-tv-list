@@ -1,0 +1,272 @@
+{
+ "metas": [
+  {
+   "id": "tt0049531",
+   "type": "movie",
+   "name": "The Mystery of Picasso",
+   "releaseInfo": "1956",
+   "description": "Watch him paint, and change his mind.",
+   "runtime": "78 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0049531/img",
+   "background": "https://images.metahub.space/background/medium/tt0049531/img"
+  },
+  {
+   "id": "tt0318034",
+   "type": "movie",
+   "name": "Russian Ark",
+   "releaseInfo": "2002",
+   "description": "Three centuries of the Hermitage in one unbroken shot.",
+   "runtime": "99 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0318034/img",
+   "background": "https://images.metahub.space/background/medium/tt0318034/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0318034/img"
+  },
+  {
+   "id": "tt0074462",
+   "type": "movie",
+   "name": "Edvard Munch",
+   "releaseInfo": "1974",
+   "description": "The painter and his city. Peter Watkins.",
+   "runtime": "174 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0074462/img",
+   "background": "https://images.metahub.space/background/medium/tt0074462/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0074462/img"
+  },
+  {
+   "id": "tt0101428",
+   "type": "movie",
+   "name": "La Belle Noiseuse",
+   "releaseInfo": "1991",
+   "description": "Four hours of a painter and a model, and never dull.",
+   "runtime": "238 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0101428/img",
+   "background": "https://images.metahub.space/background/medium/tt0101428/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0101428/img"
+  },
+  {
+   "id": "tt0103190",
+   "type": "movie",
+   "name": "Van Gogh",
+   "releaseInfo": "1991",
+   "description": "The last weeks, without the legend. Maurice Pialat.",
+   "runtime": "158 min",
+   "genres": [
+    "Adventure",
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0103190/img",
+   "background": "https://images.metahub.space/background/medium/tt0103190/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103190/img"
+  },
+  {
+   "id": "tt3262342",
+   "type": "movie",
+   "name": "Loving Vincent",
+   "releaseInfo": "2017",
+   "description": "Every frame an oil painting.",
+   "runtime": "95 min",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3262342/img",
+   "background": "https://images.metahub.space/background/medium/tt3262342/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3262342/img"
+  },
+  {
+   "id": "tt3720794",
+   "type": "movie",
+   "name": "National Gallery",
+   "releaseInfo": "2014",
+   "description": "Behind the scenes in Trafalgar Square. Frederick Wiseman.",
+   "runtime": "174 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3720794/img",
+   "background": "https://images.metahub.space/background/medium/tt3720794/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3720794/img"
+  },
+  {
+   "id": "tt3089388",
+   "type": "movie",
+   "name": "Tim's Vermeer",
+   "releaseInfo": "2013",
+   "description": "An inventor tries to paint a Vermeer.",
+   "runtime": "80 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3089388/img",
+   "background": "https://images.metahub.space/background/medium/tt3089388/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3089388/img"
+  },
+  {
+   "id": "tt0307385",
+   "type": "movie",
+   "name": "Rivers and Tides",
+   "releaseInfo": "2001",
+   "description": "Andy Goldsworthy makes art that melts.",
+   "runtime": "90 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0307385/img",
+   "background": "https://images.metahub.space/background/medium/tt0307385/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0307385/img"
+  },
+  {
+   "id": "tt1982113",
+   "type": "movie",
+   "name": "Gerhard Richter Painting",
+   "releaseInfo": "2011",
+   "description": "The painter in his studio.",
+   "runtime": "97 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1982113/img",
+   "background": "https://images.metahub.space/background/medium/tt1982113/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1982113/img"
+  },
+  {
+   "id": "tt27502250",
+   "type": "movie",
+   "name": "Anselm",
+   "releaseInfo": "2023",
+   "description": "Anselm Kiefer at vast scale. Wim Wenders.",
+   "runtime": "93 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt27502250/img",
+   "background": "https://images.metahub.space/background/medium/tt27502250/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27502250/img"
+  },
+  {
+   "id": "tt0373175",
+   "type": "movie",
+   "name": "My Architect",
+   "releaseInfo": "2003",
+   "description": "A son looks for his father, Louis Kahn, in his buildings.",
+   "runtime": "116 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0373175/img",
+   "background": "https://images.metahub.space/background/medium/tt0373175/img"
+  },
+  {
+   "id": "tt5990474",
+   "type": "movie",
+   "name": "Columbus",
+   "releaseInfo": "2017",
+   "description": "Two strangers, and the modern buildings of a small town.",
+   "runtime": "104 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5990474/img",
+   "background": "https://images.metahub.space/background/medium/tt5990474/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5990474/img"
+  },
+  {
+   "id": "tt8999762",
+   "type": "movie",
+   "name": "The Brutalist",
+   "releaseInfo": "2024",
+   "description": "An architect, a patron and America. Adrien Brody.",
+   "runtime": "215 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt8999762/img",
+   "background": "https://images.metahub.space/background/medium/tt8999762/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8999762/img"
+  },
+  {
+   "id": "tt0847817",
+   "type": "movie",
+   "name": "Helvetica",
+   "releaseInfo": "2007",
+   "description": "A film about a typeface, and somehow about everything.",
+   "runtime": "80 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0847817/img",
+   "background": "https://images.metahub.space/background/medium/tt0847817/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0847817/img"
+  },
+  {
+   "id": "tt3674140",
+   "type": "movie",
+   "name": "The Salt of the Earth",
+   "releaseInfo": "2014",
+   "description": "Sebastião Salgado and his photographs. Wim Wenders.",
+   "runtime": "110 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3674140/img",
+   "background": "https://images.metahub.space/background/medium/tt3674140/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3674140/img"
+  },
+  {
+   "id": "tt21374850",
+   "type": "movie",
+   "name": "All the Beauty and the Bloodshed",
+   "releaseInfo": "2022",
+   "description": "Nan Goldin takes on the Sacklers. Won Venice.",
+   "runtime": "122 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt21374850/img",
+   "background": "https://images.metahub.space/background/medium/tt21374850/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21374850/img"
+  },
+  {
+   "id": "tt1587707",
+   "type": "movie",
+   "name": "Exit Through the Gift Shop",
+   "releaseInfo": "2010",
+   "description": "Banksy films the man who was filming him.",
+   "runtime": "86 min",
+   "genres": [
+    "Documentary",
+    "Comedy",
+    "Crime"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1587707/img",
+   "background": "https://images.metahub.space/background/medium/tt1587707/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1587707/img"
+  }
+ ]
+}

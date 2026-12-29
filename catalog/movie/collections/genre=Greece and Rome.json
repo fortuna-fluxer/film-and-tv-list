@@ -1,0 +1,228 @@
+{
+ "metas": [
+  {
+   "id": "tt0054331",
+   "type": "movie",
+   "name": "Spartacus",
+   "releaseInfo": "1960",
+   "description": "The slave revolt that shook Rome. Stanley Kubrick.",
+   "runtime": "197 min",
+   "genres": [
+    "Adventure",
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0054331/img",
+   "background": "https://images.metahub.space/background/medium/tt0054331/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0054331/img"
+  },
+  {
+   "id": "tt0045943",
+   "type": "movie",
+   "name": "Julius Caesar",
+   "releaseInfo": "1953",
+   "description": "Brando, Gielgud and Mason speak Shakespeare as politics.",
+   "runtime": "121 min",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0045943/img",
+   "background": "https://images.metahub.space/background/medium/tt0045943/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0045943/img"
+  },
+  {
+   "id": "tt0076208",
+   "type": "movie",
+   "name": "Iphigenia",
+   "releaseInfo": "1977",
+   "description": "A king must kill his daughter for a fair wind. Michael Cacoyannis.",
+   "runtime": "127 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0076208/img",
+   "background": "https://images.metahub.space/background/medium/tt0076208/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0076208/img"
+  },
+  {
+   "id": "tt0055950",
+   "type": "movie",
+   "name": "Electra",
+   "releaseInfo": "1962",
+   "description": "Euripides in the open air. Irene Papas.",
+   "runtime": "110 min",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0055950/img",
+   "background": "https://images.metahub.space/background/medium/tt0055950/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0055950/img"
+  },
+  {
+   "id": "tt0067881",
+   "type": "movie",
+   "name": "The Trojan Women",
+   "releaseInfo": "1971",
+   "description": "What happens to the women when the city falls. Katharine Hepburn.",
+   "runtime": "105 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0067881/img",
+   "background": "https://images.metahub.space/background/medium/tt0067881/img"
+  },
+  {
+   "id": "tt0066065",
+   "type": "movie",
+   "name": "Medea",
+   "releaseInfo": "1969",
+   "description": "Maria Callas, without singing. Pier Paolo Pasolini.",
+   "runtime": "118 min",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0066065/img",
+   "background": "https://images.metahub.space/background/medium/tt0066065/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0066065/img"
+  },
+  {
+   "id": "tt0061613",
+   "type": "movie",
+   "name": "Oedipus Rex",
+   "releaseInfo": "1967",
+   "description": "Sophocles in the desert. Pier Paolo Pasolini.",
+   "runtime": "105 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0061613/img",
+   "background": "https://images.metahub.space/background/medium/tt0061613/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0061613/img"
+  },
+  {
+   "id": "tt0064940",
+   "type": "movie",
+   "name": "Fellini Satyricon",
+   "releaseInfo": "1969",
+   "description": "Nero's Rome as a fever dream.",
+   "runtime": "129 min",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0064940/img",
+   "background": "https://images.metahub.space/background/medium/tt0064940/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0064940/img"
+  },
+  {
+   "id": "tt1186830",
+   "type": "movie",
+   "name": "Agora",
+   "releaseInfo": "2009",
+   "description": "Hypatia and the last days of learning in Alexandria.",
+   "runtime": "127 min",
+   "genres": [
+    "Adventure",
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1186830/img",
+   "background": "https://images.metahub.space/background/medium/tt1186830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1186830/img"
+  },
+  {
+   "id": "tt0172495",
+   "type": "movie",
+   "name": "Gladiator",
+   "releaseInfo": "2000",
+   "description": "A general, an emperor and the arena.",
+   "runtime": "155 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0172495/img",
+   "background": "https://images.metahub.space/background/medium/tt0172495/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0172495/img"
+  },
+  {
+   "id": "tt1372686",
+   "type": "movie",
+   "name": "Coriolanus",
+   "releaseInfo": "2011",
+   "description": "Ralph Fiennes brings Shakespeare's soldier into modern war.",
+   "runtime": "123 min",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1372686/img",
+   "background": "https://images.metahub.space/background/medium/tt1372686/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1372686/img"
+  },
+  {
+   "id": "tt2177511",
+   "type": "movie",
+   "name": "Caesar Must Die",
+   "releaseInfo": "2012",
+   "description": "Prisoners in Rome stage Julius Caesar. Won Berlin.",
+   "runtime": "76 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2177511/img",
+   "background": "https://images.metahub.space/background/medium/tt2177511/img"
+  },
+  {
+   "id": "tt19861162",
+   "type": "movie",
+   "name": "The Return",
+   "releaseInfo": "2024",
+   "description": "Odysseus comes home and nobody knows him. Fiennes and Binoche.",
+   "runtime": "116 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt19861162/img",
+   "background": "https://images.metahub.space/background/medium/tt19861162/img",
+   "logo": "https://images.metahub.space/logo/medium/tt19861162/img"
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "releaseInfo": "2026",
+   "description": "Homer on the largest screen there is. Christopher Nolan.",
+   "runtime": "173 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+   "background": "https://images.metahub.space/background/medium/tt33764258/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33764258/img"
+  },
+  {
+   "id": "tt0079470",
+   "type": "movie",
+   "name": "Monty Python's Life of Brian",
+   "releaseInfo": "1979",
+   "description": "What have the Romans ever done for us?",
+   "runtime": "94 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0079470/img",
+   "background": "https://images.metahub.space/background/medium/tt0079470/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0079470/img"
+  }
+ ]
+}

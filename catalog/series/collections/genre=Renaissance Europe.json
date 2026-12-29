@@ -1,0 +1,166 @@
+{
+ "metas": [
+  {
+   "id": "tt0264234",
+   "type": "series",
+   "name": "Civilisation",
+   "releaseInfo": "1969",
+   "description": "Kenneth Clark on what Europe made, and why it matters.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0264234/img",
+   "background": "https://images.metahub.space/background/medium/tt0264234/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0264234/img"
+  },
+  {
+   "id": "tt0392433",
+   "type": "series",
+   "name": "Medici: Godfathers of the Renaissance",
+   "releaseInfo": "2004",
+   "description": "The bankers who paid for it all.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0392433/img"
+  },
+  {
+   "id": "tt0068854",
+   "type": "series",
+   "name": "The Life of Leonardo da Vinci",
+   "releaseInfo": "1971",
+   "description": "The great Italian life of Leonardo, in five parts.",
+   "runtime": "300 min",
+   "genres": [
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0068854/img",
+   "background": "https://images.metahub.space/background/medium/tt0068854/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0068854/img"
+  },
+  {
+   "id": "tt31259169",
+   "type": "series",
+   "name": "Leonardo da Vinci",
+   "releaseInfo": "2024",
+   "description": "Ken Burns looks through the notebooks.",
+   "runtime": "111 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt31259169/img",
+   "background": "https://images.metahub.space/background/medium/tt31259169/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31259169/img"
+  },
+  {
+   "id": "tt34806879",
+   "type": "series",
+   "name": "Renaissance: The Blood and the Beauty",
+   "releaseInfo": "2024",
+   "description": "Michelangelo, Leonardo and Raphael as rivals. Charles Dance.",
+   "runtime": "59 min",
+   "genres": [
+    "Drama",
+    "Documentary",
+    "War & Politics"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt34806879/img",
+   "background": "https://images.metahub.space/background/medium/tt34806879/img"
+  },
+  {
+   "id": "tt5548612",
+   "type": "series",
+   "name": "The Renaissance Unchained",
+   "releaseInfo": "2016",
+   "description": "Waldemar Januszczak says it began in the north.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5548612/img"
+  },
+  {
+   "id": "tt0432242",
+   "type": "series",
+   "name": "Francesco's Venice",
+   "releaseInfo": "2004",
+   "description": "The city told by one of its oldest families.",
+   "runtime": "240 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0432242/img",
+   "background": "https://images.metahub.space/background/medium/tt0432242/img"
+  },
+  {
+   "id": "tt5057130",
+   "type": "series",
+   "name": "Medici",
+   "releaseInfo": "2016",
+   "description": "Cosimo and Lorenzo, as handsome drama.",
+   "runtime": "55 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5057130/img",
+   "background": "https://images.metahub.space/background/medium/tt5057130/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5057130/img"
+  },
+  {
+   "id": "tt1582457",
+   "type": "series",
+   "name": "The Borgias",
+   "releaseInfo": "2011",
+   "description": "A Spanish family buys the papacy. Jeremy Irons.",
+   "runtime": "3 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1582457/img",
+   "background": "https://images.metahub.space/background/medium/tt1582457/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1582457/img"
+  },
+  {
+   "id": "tt2011533",
+   "type": "series",
+   "name": "Isabel",
+   "releaseInfo": "2012",
+   "description": "Isabella of Castile, from girl to queen of Spain.",
+   "runtime": "74 min",
+   "genres": [
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2011533/img",
+   "background": "https://images.metahub.space/background/medium/tt2011533/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2011533/img"
+  },
+  {
+   "id": "tt3556920",
+   "type": "series",
+   "name": "Wolf Hall",
+   "releaseInfo": "2015",
+   "description": "Thomas Cromwell in the court of Henry VIII. Mark Rylance.",
+   "runtime": "59 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/dGuiMtUQBGxM3ZWosphO2MdYw8o.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3556920/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3556920/img"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "metas": [
+  {
+   "id": "tt1043128",
+   "type": "series",
+   "name": "The Great Philosophers",
+   "releaseInfo": "1987",
+   "description": "Bryan Magee talks with the best about the greatest. BBC.",
+   "runtime": "45 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1043128/img"
+  },
+  {
+   "id": "tt4919360",
+   "type": "series",
+   "name": "Genius of the Ancient World",
+   "releaseInfo": "2015",
+   "description": "Buddha, Socrates and Confucius. Bettany Hughes.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4919360/img",
+   "background": "https://images.metahub.space/background/medium/tt4919360/img"
+  },
+  {
+   "id": "tt5840122",
+   "type": "series",
+   "name": "Genius of the Modern World",
+   "releaseInfo": "2016",
+   "description": "Marx, Nietzsche and Freud. Bettany Hughes.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5840122/img",
+   "background": "https://images.metahub.space/background/medium/tt5840122/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5840122/img"
+  },
+  {
+   "id": "tt0371472",
+   "type": "series",
+   "name": "Philosophy: A Guide to Happiness",
+   "releaseInfo": "2000",
+   "description": "Six philosophers put to use. Alain de Botton.",
+   "runtime": "24 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0371472/img",
+   "background": "https://images.metahub.space/background/medium/tt0371472/img"
+  },
+  {
+   "id": "tt0296362",
+   "type": "series",
+   "name": "Joseph Campbell and the Power of Myth",
+   "releaseInfo": "1988",
+   "description": "Why we tell the same stories. With Bill Moyers.",
+   "runtime": "360 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/xRGMy08E90e4WjZRLizNtevda42.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0296362/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0296362/img"
+  },
+  {
+   "id": "tt3174914",
+   "type": "series",
+   "name": "The Story of the Jews",
+   "releaseInfo": "2013",
+   "description": "Simon Schama's most personal series.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3174914/img",
+   "background": "https://images.metahub.space/background/medium/tt3174914/img"
+  },
+  {
+   "id": "tt1924506",
+   "type": "series",
+   "name": "A History of Christianity",
+   "releaseInfo": "2009",
+   "description": "Diarmaid MacCulloch goes much further than Rome.",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1924506/img",
+   "background": "https://images.metahub.space/background/medium/tt1924506/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1924506/img"
+  },
+  {
+   "id": "tt0432232",
+   "type": "series",
+   "name": "The Century of the Self",
+   "releaseInfo": "2002",
+   "description": "How Freud's family taught business to sell. Adam Curtis.",
+   "runtime": "235 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0432232/img",
+   "background": "https://images.metahub.space/background/medium/tt0432232/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0432232/img"
+  },
+  {
+   "id": "tt0092337",
+   "type": "series",
+   "name": "Dekalog",
+   "releaseInfo": "1989",
+   "description": "Ten hours, ten commandments, one block of flats. Kieślowski.",
+   "runtime": "572 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0092337/img",
+   "background": "https://images.metahub.space/background/medium/tt0092337/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092337/img"
+  },
+  {
+   "id": "tt4955642",
+   "type": "series",
+   "name": "The Good Place",
+   "releaseInfo": "2016",
+   "description": "Moral philosophy as a very good joke.",
+   "runtime": "26 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4955642/img",
+   "background": "https://images.metahub.space/background/medium/tt4955642/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4955642/img"
+  },
+  {
+   "id": "tt8134186",
+   "type": "series",
+   "name": "Devs",
+   "releaseInfo": "2020",
+   "description": "Is any of it a choice? Alex Garland.",
+   "runtime": "51 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt8134186/img",
+   "background": "https://images.metahub.space/background/medium/tt8134186/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8134186/img"
+  }
+ ]
+}

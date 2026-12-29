@@ -1,0 +1,181 @@
+{
+ "metas": [
+  {
+   "id": "tt2069311",
+   "type": "series",
+   "name": "Fry's Planet Word",
+   "releaseInfo": "2011",
+   "description": "Stephen Fry on language.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2069311/img",
+   "background": "https://images.metahub.space/background/medium/tt2069311/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2069311/img"
+  },
+  {
+   "id": "tt0398492",
+   "type": "series",
+   "name": "In Search of Shakespeare",
+   "releaseInfo": "2003",
+   "description": "Michael Wood looks for the man.",
+   "runtime": "240 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0398492/img"
+  },
+  {
+   "id": "tt2262456",
+   "type": "series",
+   "name": "The Hollow Crown",
+   "releaseInfo": "2012",
+   "description": "Shakespeare's kings, from Richard II on.",
+   "runtime": "129 min",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2262456/img",
+   "background": "https://images.metahub.space/background/medium/tt2262456/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2262456/img"
+  },
+  {
+   "id": "tt13129360",
+   "type": "series",
+   "name": "Hemingway",
+   "releaseInfo": "2021",
+   "description": "The writer and the myth. Ken Burns.",
+   "runtime": "110 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt13129360/img",
+   "background": "https://images.metahub.space/background/medium/tt13129360/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13129360/img"
+  },
+  {
+   "id": "tt7278862",
+   "type": "series",
+   "name": "My Brilliant Friend",
+   "releaseInfo": "2018",
+   "description": "Elena Ferrante's Naples.",
+   "runtime": "56 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7278862/img",
+   "background": "https://images.metahub.space/background/medium/tt7278862/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7278862/img"
+  },
+  {
+   "id": "tt3910804",
+   "type": "series",
+   "name": "War & Peace",
+   "releaseInfo": "2016",
+   "description": "Tolstoy in six hours. BBC.",
+   "runtime": "63 min",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3910804/img",
+   "background": "https://images.metahub.space/background/medium/tt3910804/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3910804/img"
+  },
+  {
+   "id": "tt0442632",
+   "type": "series",
+   "name": "Bleak House",
+   "releaseInfo": "2005",
+   "description": "Dickens at full speed. Gillian Anderson.",
+   "runtime": "510 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0442632/img",
+   "background": "https://images.metahub.space/background/medium/tt0442632/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0442632/img"
+  },
+  {
+   "id": "tt0108858",
+   "type": "series",
+   "name": "Middlemarch",
+   "releaseInfo": "1994",
+   "description": "George Eliot's whole town.",
+   "runtime": "60 min",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0108858/img",
+   "background": "https://images.metahub.space/background/medium/tt0108858/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108858/img"
+  },
+  {
+   "id": "tt0083390",
+   "type": "series",
+   "name": "Brideshead Revisited",
+   "releaseInfo": "1981",
+   "description": "Evelyn Waugh's lost world. Jeremy Irons.",
+   "runtime": "659 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/cDhHCybl0hGQKifwJ4HwkJAKzpj.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0083390/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0083390/img"
+  },
+  {
+   "id": "tt0086667",
+   "type": "series",
+   "name": "The Barchester Chronicles",
+   "releaseInfo": "1982",
+   "description": "Church politics, with Alan Rickman as Mr Slope.",
+   "runtime": "385 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0086667/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086667/img"
+  },
+  {
+   "id": "tt1956017",
+   "type": "series",
+   "name": "Parade's End",
+   "releaseInfo": "2012",
+   "description": "Ford Madox Ford by Tom Stoppard. Benedict Cumberbatch.",
+   "runtime": "287 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1956017/img",
+   "background": "https://images.metahub.space/background/medium/tt1956017/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1956017/img"
+  },
+  {
+   "id": "tt0092462",
+   "type": "series",
+   "name": "Talking Heads",
+   "releaseInfo": "1987",
+   "description": "Alan Bennett. One person, one chair.",
+   "runtime": "30 min",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0092462/img",
+   "background": "https://images.metahub.space/background/medium/tt0092462/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092462/img"
+  }
+ ]
+}

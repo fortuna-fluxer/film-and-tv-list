@@ -1,0 +1,270 @@
+{
+ "metas": [
+  {
+   "id": "tt0081846",
+   "type": "series",
+   "name": "Cosmos",
+   "releaseInfo": "1980",
+   "description": "Carl Sagan's tour of everything.",
+   "runtime": "780 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0081846/img",
+   "background": "https://images.metahub.space/background/medium/tt0081846/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0081846/img"
+  },
+  {
+   "id": "tt0069733",
+   "type": "series",
+   "name": "The Ascent of Man",
+   "releaseInfo": "1973",
+   "description": "Jacob Bronowski on how we came to know things.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0069733/img",
+   "background": "https://images.metahub.space/background/medium/tt0069733/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0069733/img"
+  },
+  {
+   "id": "tt1926910",
+   "type": "series",
+   "name": "The Story of Maths",
+   "releaseInfo": "2008",
+   "description": "Marcus du Sautoy, from Babylon to now.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1926910/img",
+   "background": "https://images.metahub.space/background/medium/tt1926910/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1926910/img"
+  },
+  {
+   "id": "tt0078588",
+   "type": "series",
+   "name": "Connections",
+   "releaseInfo": "1978",
+   "description": "How one invention leads to the most unlikely next one. James Burke.",
+   "runtime": "50 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0078588/img",
+   "background": "https://images.metahub.space/background/medium/tt0078588/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078588/img"
+  },
+  {
+   "id": "tt0199208",
+   "type": "series",
+   "name": "The Day the Universe Changed",
+   "releaseInfo": "1985",
+   "description": "James Burke on ideas that changed what people saw.",
+   "runtime": "52 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0199208/img",
+   "background": "https://images.metahub.space/background/medium/tt0199208/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0199208/img"
+  },
+  {
+   "id": "tt1173021",
+   "type": "series",
+   "name": "Atom",
+   "releaseInfo": "2007",
+   "description": "Jim Al-Khalili on the strangest discovery of all.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1173021/img",
+   "background": "https://images.metahub.space/background/medium/tt1173021/img"
+  },
+  {
+   "id": "tt1588194",
+   "type": "series",
+   "name": "Chemistry: A Volatile History",
+   "releaseInfo": "2010",
+   "description": "From alchemists to the elements. Jim Al-Khalili.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1588194/img",
+   "background": "https://images.metahub.space/background/medium/tt1588194/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1588194/img"
+  },
+  {
+   "id": "tt2083695",
+   "type": "series",
+   "name": "Shock and Awe: The Story of Electricity",
+   "releaseInfo": "2011",
+   "description": "Sparks, showmen and geniuses. Jim Al-Khalili.",
+   "runtime": "55 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2083695/img",
+   "background": "https://images.metahub.space/background/medium/tt2083695/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2083695/img"
+  },
+  {
+   "id": "tt1647292",
+   "type": "series",
+   "name": "The Story of Science",
+   "releaseInfo": "2010",
+   "description": "Six old questions and how we answered them. Michael Mosley.",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1647292/img",
+   "background": "https://images.metahub.space/background/medium/tt1647292/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1647292/img"
+  },
+  {
+   "id": "tt4636870",
+   "type": "series",
+   "name": "The Secrets of Quantum Physics",
+   "releaseInfo": "2014",
+   "description": "Einstein's nightmare, explained calmly.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4636870/img",
+   "background": "https://images.metahub.space/background/medium/tt4636870/img"
+  },
+  {
+   "id": "tt2510620",
+   "type": "series",
+   "name": "Order and Disorder",
+   "releaseInfo": "2012",
+   "description": "Energy and information. Jim Al-Khalili.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2510620/img"
+  },
+  {
+   "id": "tt2071460",
+   "type": "series",
+   "name": "Everything and Nothing",
+   "releaseInfo": "2011",
+   "description": "The largest thing there is, and the emptiest.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2071460/img",
+   "background": "https://images.metahub.space/background/medium/tt2071460/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2071460/img"
+  },
+  {
+   "id": "tt2060305",
+   "type": "series",
+   "name": "The Code",
+   "releaseInfo": "2011",
+   "description": "The numbers underneath the world. Marcus du Sautoy.",
+   "runtime": "58 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2060305/img",
+   "background": "https://images.metahub.space/background/medium/tt2060305/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2060305/img"
+  },
+  {
+   "id": "tt9108770",
+   "type": "series",
+   "name": "Magic Numbers: Hannah Fry's Mysterious World of Maths",
+   "releaseInfo": "2018",
+   "description": "Is maths invented or found?",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt9108770/img",
+   "background": "https://images.metahub.space/background/medium/tt9108770/img"
+  },
+  {
+   "id": "tt1611787",
+   "type": "series",
+   "name": "Wonders of the Solar System",
+   "releaseInfo": "2010",
+   "description": "Brian Cox, at his first and best.",
+   "runtime": "2 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1611787/img",
+   "background": "https://images.metahub.space/background/medium/tt1611787/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1611787/img"
+  },
+  {
+   "id": "tt1854226",
+   "type": "series",
+   "name": "Wonders of the Universe",
+   "releaseInfo": "2011",
+   "description": "Time, stardust, gravity and light. Brian Cox.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1854226/img",
+   "background": "https://images.metahub.space/background/medium/tt1854226/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1854226/img"
+  },
+  {
+   "id": "tt10394800",
+   "type": "series",
+   "name": "The Planets",
+   "releaseInfo": "2019",
+   "description": "Eight worlds and their lives. Brian Cox.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt10394800/img",
+   "background": "https://images.metahub.space/background/medium/tt10394800/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10394800/img"
+  },
+  {
+   "id": "tt1673443",
+   "type": "series",
+   "name": "Genius of Britain",
+   "releaseInfo": "2010",
+   "description": "The scientists who changed the world, chosen by scientists.",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1673443/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1673443/img"
+  },
+  {
+   "id": "tt0377171",
+   "type": "series",
+   "name": "The Elegant Universe",
+   "releaseInfo": "2003",
+   "description": "String theory made clear. Brian Greene.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0377171/img",
+   "background": "https://images.metahub.space/background/medium/tt0377171/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0377171/img"
+  }
+ ]
+}

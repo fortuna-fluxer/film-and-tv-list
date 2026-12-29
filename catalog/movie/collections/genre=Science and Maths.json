@@ -1,0 +1,239 @@
+{
+ "metas": [
+  {
+   "id": "tt0103882",
+   "type": "movie",
+   "name": "A Brief History of Time",
+   "releaseInfo": "1991",
+   "description": "Stephen Hawking's life and mind. Errol Morris.",
+   "runtime": "80 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0103882/img",
+   "background": "https://images.metahub.space/background/medium/tt0103882/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103882/img"
+  },
+  {
+   "id": "tt0080594",
+   "type": "movie",
+   "name": "The Day After Trinity",
+   "releaseInfo": "1980",
+   "description": "Oppenheimer and the bomb, from those who built it.",
+   "runtime": "89 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0080594/img",
+   "background": "https://images.metahub.space/background/medium/tt0080594/img"
+  },
+  {
+   "id": "tt1385956",
+   "type": "movie",
+   "name": "Particle Fever",
+   "releaseInfo": "2013",
+   "description": "The hunt for the Higgs, from inside CERN.",
+   "runtime": "99 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1385956/img",
+   "background": "https://images.metahub.space/background/medium/tt1385956/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1385956/img"
+  },
+  {
+   "id": "tt8760684",
+   "type": "movie",
+   "name": "Apollo 11",
+   "releaseInfo": "2019",
+   "description": "The mission in its own footage, and nothing else.",
+   "runtime": "93 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt8760684/img",
+   "background": "https://images.metahub.space/background/medium/tt8760684/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8760684/img"
+  },
+  {
+   "id": "tt0097372",
+   "type": "movie",
+   "name": "For All Mankind",
+   "releaseInfo": "1989",
+   "description": "The Moon flights as one journey. Music by Brian Eno.",
+   "runtime": "80 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0097372/img",
+   "background": "https://images.metahub.space/background/medium/tt0097372/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0097372/img"
+  },
+  {
+   "id": "tt6223974",
+   "type": "movie",
+   "name": "The Farthest",
+   "releaseInfo": "2017",
+   "description": "The Voyagers and the people who still listen for them.",
+   "runtime": "121 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6223974/img",
+   "background": "https://images.metahub.space/background/medium/tt6223974/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6223974/img"
+  },
+  {
+   "id": "tt15398776",
+   "type": "movie",
+   "name": "Oppenheimer",
+   "releaseInfo": "2023",
+   "description": "The physicist, the bomb and the hearing.",
+   "runtime": "181 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt15398776/img",
+   "background": "https://images.metahub.space/background/medium/tt15398776/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15398776/img"
+  },
+  {
+   "id": "tt1674741",
+   "type": "movie",
+   "name": "The Secret Life of Chaos",
+   "releaseInfo": "2010",
+   "description": "How order makes itself. Jim Al-Khalili.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1674741/img",
+   "background": "https://images.metahub.space/background/medium/tt1674741/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1674741/img"
+  },
+  {
+   "id": "tt0125425",
+   "type": "movie",
+   "name": "N Is a Number: A Portrait of Paul Erdős",
+   "releaseInfo": "1993",
+   "description": "The mathematician who lived out of a suitcase.",
+   "runtime": "57 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0125425/img",
+   "background": "https://images.metahub.space/background/medium/tt0125425/img"
+  },
+  {
+   "id": "tt6700846",
+   "type": "movie",
+   "name": "AlphaGo",
+   "releaseInfo": "2017",
+   "description": "A machine takes on a master.",
+   "runtime": "90 min",
+   "genres": [
+    "Documentary",
+    "Sport"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6700846/img",
+   "background": "https://images.metahub.space/background/medium/tt6700846/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6700846/img"
+  },
+  {
+   "id": "tt16227014",
+   "type": "movie",
+   "name": "Fire of Love",
+   "releaseInfo": "2022",
+   "description": "Two volcanologists in love with volcanoes.",
+   "runtime": "94 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt16227014/img",
+   "background": "https://images.metahub.space/background/medium/tt16227014/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16227014/img"
+  },
+  {
+   "id": "tt1556190",
+   "type": "movie",
+   "name": "Nostalgia for the Light",
+   "releaseInfo": "2010",
+   "description": "Astronomers and mourners in the same Chilean desert.",
+   "runtime": "93 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1556190/img",
+   "background": "https://images.metahub.space/background/medium/tt1556190/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1556190/img"
+  },
+  {
+   "id": "tt1664894",
+   "type": "movie",
+   "name": "Cave of Forgotten Dreams",
+   "releaseInfo": "2010",
+   "description": "The oldest pictures we have. Werner Herzog.",
+   "runtime": "90 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1664894/img",
+   "background": "https://images.metahub.space/background/medium/tt1664894/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1664894/img"
+  },
+  {
+   "id": "tt1194612",
+   "type": "movie",
+   "name": "Into Eternity",
+   "releaseInfo": "2010",
+   "description": "How do you warn people 100,000 years from now?",
+   "runtime": "75 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1194612/img",
+   "background": "https://images.metahub.space/background/medium/tt1194612/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1194612/img"
+  },
+  {
+   "id": "tt0787524",
+   "type": "movie",
+   "name": "The Man Who Knew Infinity",
+   "releaseInfo": "2015",
+   "description": "Ramanujan at Cambridge.",
+   "runtime": "108 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0787524/img",
+   "background": "https://images.metahub.space/background/medium/tt0787524/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0787524/img"
+  },
+  {
+   "id": "tt0395571",
+   "type": "movie",
+   "name": "Hawking",
+   "releaseInfo": "2004",
+   "description": "The young Hawking. Benedict Cumberbatch.",
+   "runtime": "90 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0395571/img",
+   "background": "https://images.metahub.space/background/medium/tt0395571/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0395571/img"
+  }
+ ]
+}

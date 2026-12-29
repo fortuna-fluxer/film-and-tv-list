@@ -1,0 +1,188 @@
+{
+ "metas": [
+  {
+   "id": "tt0074006",
+   "type": "series",
+   "name": "I, Claudius",
+   "releaseInfo": "1976",
+   "description": "Rome's first family and its poisons. Derek Jacobi.",
+   "runtime": "56 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0074006/img",
+   "background": "https://images.metahub.space/background/medium/tt0074006/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0074006/img"
+  },
+  {
+   "id": "tt0384766",
+   "type": "series",
+   "name": "Rome",
+   "releaseInfo": "2005",
+   "description": "Caesar to Augustus, from the palace and from the street.",
+   "runtime": "52 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "background": "https://images.metahub.space/background/medium/tt0384766/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0384766/img"
+  },
+  {
+   "id": "tt7683300",
+   "type": "series",
+   "name": "Mary Beard's Ultimate Rome: Empire Without Limit",
+   "releaseInfo": "2016",
+   "description": "How Rome grew, and what it did to everyone else.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7683300/img",
+   "background": "https://images.metahub.space/background/medium/tt7683300/img"
+  },
+  {
+   "id": "tt2656614",
+   "type": "series",
+   "name": "Meet the Romans with Mary Beard",
+   "releaseInfo": "2012",
+   "description": "Ordinary Romans, read from their gravestones.",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2656614/img",
+   "background": "https://images.metahub.space/background/medium/tt2656614/img"
+  },
+  {
+   "id": "tt0272979",
+   "type": "series",
+   "name": "In the Footsteps of Alexander the Great",
+   "releaseInfo": "1998",
+   "description": "Michael Wood walks it, Greece to India.",
+   "runtime": "240 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0272979/img",
+   "background": "https://images.metahub.space/background/medium/tt0272979/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0272979/img"
+  },
+  {
+   "id": "tt0239018",
+   "type": "series",
+   "name": "The Greeks: Crucible of Civilization",
+   "releaseInfo": "2000",
+   "description": "Athens in three lives. Liam Neeson narrates.",
+   "runtime": "150 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0239018/img",
+   "background": "https://images.metahub.space/background/medium/tt0239018/img"
+  },
+  {
+   "id": "tt3172134",
+   "type": "series",
+   "name": "Ancient Greece: The Greatest Show on Earth",
+   "releaseInfo": "2013",
+   "description": "How theatre and democracy grew up together.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/nlyWBnw5ulK8IQWbdjsIw0Pnlpd.jpg"
+  },
+  {
+   "id": "tt6431092",
+   "type": "series",
+   "name": "Who Were the Greeks?",
+   "releaseInfo": "2013",
+   "description": "Michael Scott on what they were really like.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6431092/img",
+   "background": "https://images.metahub.space/background/medium/tt6431092/img"
+  },
+  {
+   "id": "tt4593432",
+   "type": "series",
+   "name": "Treasures of Ancient Greece",
+   "releaseInfo": "2015",
+   "description": "Alastair Sooke on the art, and what we made of it.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4593432/img",
+   "background": "https://images.metahub.space/background/medium/tt4593432/img"
+  },
+  {
+   "id": "tt2600514",
+   "type": "series",
+   "name": "Treasures of Ancient Rome",
+   "releaseInfo": "2012",
+   "description": "Alastair Sooke says Roman art was more than copying.",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2600514/img",
+   "background": "https://images.metahub.space/background/medium/tt2600514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2600514/img"
+  },
+  {
+   "id": "tt0864944",
+   "type": "series",
+   "name": "Ancient Rome: The Rise and Fall of an Empire",
+   "releaseInfo": "2006",
+   "description": "Six turning points, from Gracchus to Alaric. BBC.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0864944/img",
+   "background": "https://images.metahub.space/background/medium/tt0864944/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0864944/img"
+  },
+  {
+   "id": "tt30272530",
+   "type": "series",
+   "name": "Julius Caesar: The Making of a Dictator",
+   "releaseInfo": "2023",
+   "description": "How a republic was talked out of itself.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt30272530/img",
+   "background": "https://images.metahub.space/background/medium/tt30272530/img",
+   "logo": "https://images.metahub.space/logo/medium/tt30272530/img"
+  },
+  {
+   "id": "tt31925059",
+   "type": "series",
+   "name": "Pompeii: The New Dig",
+   "releaseInfo": "2024",
+   "description": "A whole block of the city comes out of the ash.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt31925059/img",
+   "background": "https://images.metahub.space/background/medium/tt31925059/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31925059/img"
+  }
+ ]
+}

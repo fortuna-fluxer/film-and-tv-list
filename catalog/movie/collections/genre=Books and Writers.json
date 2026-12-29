@@ -1,0 +1,276 @@
+{
+ "metas": [
+  {
+   "id": "tt0810784",
+   "type": "movie",
+   "name": "Bright Star",
+   "releaseInfo": "2009",
+   "description": "John Keats and Fanny Brawne. Jane Campion.",
+   "runtime": "119 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0810784/img",
+   "background": "https://images.metahub.space/background/medium/tt0810784/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0810784/img"
+  },
+  {
+   "id": "tt0099040",
+   "type": "movie",
+   "name": "An Angel at My Table",
+   "releaseInfo": "1990",
+   "description": "Janet Frame, from poverty to the page. Jane Campion.",
+   "runtime": "158 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0099040/img",
+   "background": "https://images.metahub.space/background/medium/tt0099040/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099040/img"
+  },
+  {
+   "id": "tt0092843",
+   "type": "movie",
+   "name": "The Dead",
+   "releaseInfo": "1987",
+   "description": "James Joyce's party in Dublin. John Huston's last film.",
+   "runtime": "83 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0092843/img",
+   "background": "https://images.metahub.space/background/medium/tt0092843/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092843/img"
+  },
+  {
+   "id": "tt0107756",
+   "type": "movie",
+   "name": "Orlando",
+   "releaseInfo": "1992",
+   "description": "Virginia Woolf across four centuries. Tilda Swinton.",
+   "runtime": "94 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Fantasy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0107756/img",
+   "background": "https://images.metahub.space/background/medium/tt0107756/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107756/img"
+  },
+  {
+   "id": "tt0108101",
+   "type": "movie",
+   "name": "Shadowlands",
+   "releaseInfo": "1993",
+   "description": "C. S. Lewis falls in love, late. Anthony Hopkins.",
+   "runtime": "131 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0108101/img",
+   "background": "https://images.metahub.space/background/medium/tt0108101/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108101/img"
+  },
+  {
+   "id": "tt5247022",
+   "type": "movie",
+   "name": "Paterson",
+   "releaseInfo": "2016",
+   "description": "A bus driver writes poems. Jim Jarmusch.",
+   "runtime": "118 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5247022/img",
+   "background": "https://images.metahub.space/background/medium/tt5247022/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5247022/img"
+  },
+  {
+   "id": "tt0379725",
+   "type": "movie",
+   "name": "Capote",
+   "releaseInfo": "2005",
+   "description": "What it cost to write In Cold Blood.",
+   "runtime": "114 min",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0379725/img",
+   "background": "https://images.metahub.space/background/medium/tt0379725/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0379725/img"
+  },
+  {
+   "id": "tt0274558",
+   "type": "movie",
+   "name": "The Hours",
+   "releaseInfo": "2002",
+   "description": "Three women and Mrs Dalloway.",
+   "runtime": "114 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0274558/img",
+   "background": "https://images.metahub.space/background/medium/tt0274558/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0274558/img"
+  },
+  {
+   "id": "tt0120514",
+   "type": "movie",
+   "name": "Wilde",
+   "releaseInfo": "1997",
+   "description": "Stephen Fry as Oscar.",
+   "runtime": "118 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0120514/img",
+   "background": "https://images.metahub.space/background/medium/tt0120514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120514/img"
+  },
+  {
+   "id": "tt2392830",
+   "type": "movie",
+   "name": "A Quiet Passion",
+   "releaseInfo": "2016",
+   "description": "Emily Dickinson at home. Terence Davies.",
+   "runtime": "125 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2392830/img",
+   "background": "https://images.metahub.space/background/medium/tt2392830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2392830/img"
+  },
+  {
+   "id": "tt6852178",
+   "type": "movie",
+   "name": "Benediction",
+   "releaseInfo": "2021",
+   "description": "Siegfried Sassoon after the war. Terence Davies.",
+   "runtime": "137 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6852178/img",
+   "background": "https://images.metahub.space/background/medium/tt6852178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6852178/img"
+  },
+  {
+   "id": "tt0110877",
+   "type": "movie",
+   "name": "The Postman",
+   "releaseInfo": "1994",
+   "description": "Pablo Neruda teaches his postman about metaphors.",
+   "runtime": "114 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0110877/img",
+   "background": "https://images.metahub.space/background/medium/tt0110877/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0110877/img"
+  },
+  {
+   "id": "tt0268126",
+   "type": "movie",
+   "name": "Adaptation.",
+   "releaseInfo": "2002",
+   "description": "A writer writes himself into the book he cannot adapt.",
+   "runtime": "115 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0268126/img",
+   "background": "https://images.metahub.space/background/medium/tt0268126/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0268126/img"
+  },
+  {
+   "id": "tt5804038",
+   "type": "movie",
+   "name": "I Am Not Your Negro",
+   "releaseInfo": "2016",
+   "description": "James Baldwin's unfinished book, spoken.",
+   "runtime": "93 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5804038/img",
+   "background": "https://images.metahub.space/background/medium/tt5804038/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5804038/img"
+  },
+  {
+   "id": "tt3518012",
+   "type": "movie",
+   "name": "Best of Enemies",
+   "releaseInfo": "2015",
+   "description": "Gore Vidal against William F. Buckley, live, 1968.",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3518012/img",
+   "background": "https://images.metahub.space/background/medium/tt3518012/img"
+  },
+  {
+   "id": "tt7253506",
+   "type": "movie",
+   "name": "Joan Didion: The Center Will Not Hold",
+   "releaseInfo": "2017",
+   "description": "The essayist, filmed by her nephew.",
+   "runtime": "92 min",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7253506/img",
+   "background": "https://images.metahub.space/background/medium/tt7253506/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7253506/img"
+  },
+  {
+   "id": "tt14071694",
+   "type": "movie",
+   "name": "Turn Every Page: The Adventures of Robert Caro and Robert Gottlieb",
+   "releaseInfo": "2022",
+   "description": "A biographer and his editor, fifty years on.",
+   "runtime": "112 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt14071694/img",
+   "background": "https://images.metahub.space/background/medium/tt14071694/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14071694/img"
+  },
+  {
+   "id": "tt26242614",
+   "type": "movie",
+   "name": "Umberto Eco: A Library of the World",
+   "releaseInfo": "2022",
+   "description": "Thirty thousand books and the man who read them.",
+   "runtime": "81 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt26242614/img",
+   "background": "https://images.metahub.space/background/medium/tt26242614/img"
+  }
+ ]
+}

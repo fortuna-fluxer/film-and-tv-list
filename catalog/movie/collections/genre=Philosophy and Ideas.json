@@ -1,0 +1,273 @@
+{
+ "metas": [
+  {
+   "id": "tt0082783",
+   "type": "movie",
+   "name": "My Dinner with Andre",
+   "releaseInfo": "1981",
+   "description": "Two friends talk over dinner. That is the film, and it is gripping.",
+   "runtime": "112 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0082783/img",
+   "background": "https://images.metahub.space/background/medium/tt0082783/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0082783/img"
+  },
+  {
+   "id": "tt0050976",
+   "type": "movie",
+   "name": "The Seventh Seal",
+   "releaseInfo": "1957",
+   "description": "A knight plays chess with Death. Ingmar Bergman.",
+   "runtime": "96 min",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0050976/img",
+   "background": "https://images.metahub.space/background/medium/tt0050976/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0050976/img"
+  },
+  {
+   "id": "tt0108583",
+   "type": "movie",
+   "name": "Wittgenstein",
+   "releaseInfo": "1993",
+   "description": "A life in ideas, on a black stage. Derek Jarman.",
+   "runtime": "72 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0108583/img",
+   "background": "https://images.metahub.space/background/medium/tt0108583/img"
+  },
+  {
+   "id": "tt1674773",
+   "type": "movie",
+   "name": "Hannah Arendt",
+   "releaseInfo": "2012",
+   "description": "The Eichmann trial and the storm over what she wrote.",
+   "runtime": "113 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1674773/img",
+   "background": "https://images.metahub.space/background/medium/tt1674773/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1674773/img"
+  },
+  {
+   "id": "tt1279083",
+   "type": "movie",
+   "name": "Examined Life",
+   "releaseInfo": "2008",
+   "description": "Philosophers go for a walk and think aloud.",
+   "runtime": "87 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1279083/img",
+   "background": "https://images.metahub.space/background/medium/tt1279083/img"
+  },
+  {
+   "id": "tt0243017",
+   "type": "movie",
+   "name": "Waking Life",
+   "releaseInfo": "2001",
+   "description": "One long dream, full of conversations. Richard Linklater.",
+   "runtime": "101 min",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Fantasy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0243017/img",
+   "background": "https://images.metahub.space/background/medium/tt0243017/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0243017/img"
+  },
+  {
+   "id": "tt0044741",
+   "type": "movie",
+   "name": "Ikiru",
+   "releaseInfo": "1952",
+   "description": "A dying clerk asks what his life was for. Akira Kurosawa.",
+   "runtime": "143 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0044741/img",
+   "background": "https://images.metahub.space/background/medium/tt0044741/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0044741/img"
+  },
+  {
+   "id": "tt0079944",
+   "type": "movie",
+   "name": "Stalker",
+   "releaseInfo": "1979",
+   "description": "Three men go to the room that grants wishes. Andrei Tarkovsky.",
+   "runtime": "162 min",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "background": "https://images.metahub.space/background/medium/tt0079944/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0079944/img"
+  },
+  {
+   "id": "tt0069293",
+   "type": "movie",
+   "name": "Solaris",
+   "releaseInfo": "1972",
+   "description": "A planet that sends back your regrets. Andrei Tarkovsky.",
+   "runtime": "167 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0069293/img",
+   "background": "https://images.metahub.space/background/medium/tt0069293/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0069293/img"
+  },
+  {
+   "id": "tt0050083",
+   "type": "movie",
+   "name": "12 Angry Men",
+   "releaseInfo": "1957",
+   "description": "One juror is not sure.",
+   "runtime": "97 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0050083/img",
+   "background": "https://images.metahub.space/background/medium/tt0050083/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0050083/img"
+  },
+  {
+   "id": "tt0053946",
+   "type": "movie",
+   "name": "Inherit the Wind",
+   "releaseInfo": "1960",
+   "description": "Darwin on trial in a small town. Spencer Tracy.",
+   "runtime": "128 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0053946/img",
+   "background": "https://images.metahub.space/background/medium/tt0053946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0053946/img"
+  },
+  {
+   "id": "tt5827916",
+   "type": "movie",
+   "name": "A Hidden Life",
+   "releaseInfo": "2019",
+   "description": "An Austrian farmer refuses to swear to Hitler. Terrence Malick.",
+   "runtime": "173 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5827916/img",
+   "background": "https://images.metahub.space/background/medium/tt5827916/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5827916/img"
+  },
+  {
+   "id": "tt1588337",
+   "type": "movie",
+   "name": "Of Gods and Men",
+   "releaseInfo": "2010",
+   "description": "Monks in Algeria decide whether to stay.",
+   "runtime": "120 min",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1588337/img",
+   "background": "https://images.metahub.space/background/medium/tt1588337/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1588337/img"
+  },
+  {
+   "id": "tt0478160",
+   "type": "movie",
+   "name": "Into Great Silence",
+   "releaseInfo": "2005",
+   "description": "Life in a monastery in the Alps, almost without words.",
+   "runtime": "162 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0478160/img",
+   "background": "https://images.metahub.space/background/medium/tt0478160/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0478160/img"
+  },
+  {
+   "id": "tt0072962",
+   "type": "movie",
+   "name": "F for Fake",
+   "releaseInfo": "1973",
+   "description": "Orson Welles on forgers, tricks and truth.",
+   "runtime": "89 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0072962/img",
+   "background": "https://images.metahub.space/background/medium/tt0072962/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072962/img"
+  },
+  {
+   "id": "tt0828154",
+   "type": "movie",
+   "name": "The Pervert's Guide to Cinema",
+   "releaseInfo": "2006",
+   "description": "Slavoj Žižek climbs inside the films he explains.",
+   "runtime": "151 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0828154/img",
+   "background": "https://images.metahub.space/background/medium/tt0828154/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0828154/img"
+  },
+  {
+   "id": "tt0104810",
+   "type": "movie",
+   "name": "Manufacturing Consent: Noam Chomsky and the Media",
+   "releaseInfo": "1992",
+   "description": "How opinion is made.",
+   "runtime": "167 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0104810/img",
+   "background": "https://images.metahub.space/background/medium/tt0104810/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0104810/img"
+  },
+  {
+   "id": "tt0085809",
+   "type": "movie",
+   "name": "Koyaanisqatsi",
+   "releaseInfo": "1982",
+   "description": "The modern world, faster and slower. Music by Philip Glass.",
+   "runtime": "86 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0085809/img",
+   "background": "https://images.metahub.space/background/medium/tt0085809/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0085809/img"
+  }
+ ]
+}

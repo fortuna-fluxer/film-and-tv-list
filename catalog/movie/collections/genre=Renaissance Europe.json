@@ -1,0 +1,209 @@
+{
+ "metas": [
+  {
+   "id": "tt0084589",
+   "type": "movie",
+   "name": "The Return of Martin Guerre",
+   "releaseInfo": "1982",
+   "description": "A husband comes back after years away. Is it him?",
+   "runtime": "107 min",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0084589/img",
+   "background": "https://images.metahub.space/background/medium/tt0084589/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0084589/img"
+  },
+  {
+   "id": "tt0110963",
+   "type": "movie",
+   "name": "La Reine Margot",
+   "releaseInfo": "1994",
+   "description": "A royal wedding and the St Bartholomew's Day massacre. Isabelle Adjani.",
+   "runtime": "138 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0110963/img",
+   "background": "https://images.metahub.space/background/medium/tt0110963/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0110963/img"
+  },
+  {
+   "id": "tt0091605",
+   "type": "movie",
+   "name": "The Name of the Rose",
+   "releaseInfo": "1986",
+   "description": "Murder in a monastery library. Sean Connery.",
+   "runtime": "130 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0091605/img",
+   "background": "https://images.metahub.space/background/medium/tt0091605/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091605/img"
+  },
+  {
+   "id": "tt0060107",
+   "type": "movie",
+   "name": "Andrei Rublev",
+   "releaseInfo": "1966",
+   "description": "An icon painter in a brutal century. Andrei Tarkovsky.",
+   "runtime": "183 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0060107/img",
+   "background": "https://images.metahub.space/background/medium/tt0060107/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0060107/img"
+  },
+  {
+   "id": "tt0245276",
+   "type": "movie",
+   "name": "The Profession of Arms",
+   "releaseInfo": "2001",
+   "description": "The last days of Giovanni de' Medici, killed by the new cannon. Ermanno Olmi.",
+   "runtime": "105 min",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0245276/img",
+   "background": "https://images.metahub.space/background/medium/tt0245276/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0245276/img"
+  },
+  {
+   "id": "tt0090798",
+   "type": "movie",
+   "name": "Caravaggio",
+   "releaseInfo": "1986",
+   "description": "The painter's life as he might have lit it. Derek Jarman.",
+   "runtime": "93 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0090798/img",
+   "background": "https://images.metahub.space/background/medium/tt0090798/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090798/img"
+  },
+  {
+   "id": "tt0065622",
+   "type": "movie",
+   "name": "The Decameron",
+   "releaseInfo": "1971",
+   "description": "Boccaccio, bawdy and sunlit. Pier Paolo Pasolini.",
+   "runtime": "111 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0065622/img",
+   "background": "https://images.metahub.space/background/medium/tt0065622/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0065622/img"
+  },
+  {
+   "id": "tt1324055",
+   "type": "movie",
+   "name": "The Mill and the Cross",
+   "releaseInfo": "2011",
+   "description": "Step inside a painting by Bruegel.",
+   "runtime": "96 min",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1324055/img",
+   "background": "https://images.metahub.space/background/medium/tt1324055/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1324055/img"
+  },
+  {
+   "id": "tt0058886",
+   "type": "movie",
+   "name": "The Agony and the Ecstasy",
+   "releaseInfo": "1965",
+   "description": "Michelangelo, the Pope and a ceiling.",
+   "runtime": "138 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0058886/img",
+   "background": "https://images.metahub.space/background/medium/tt0058886/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0058886/img"
+  },
+  {
+   "id": "tt0073029",
+   "type": "movie",
+   "name": "Galileo",
+   "releaseInfo": "1975",
+   "description": "Brecht's play on truth and nerve. Topol.",
+   "runtime": "145 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0073029/img",
+   "background": "https://images.metahub.space/background/medium/tt0073029/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0073029/img"
+  },
+  {
+   "id": "tt0335119",
+   "type": "movie",
+   "name": "Girl with a Pearl Earring",
+   "releaseInfo": "2003",
+   "description": "Vermeer's house, and the girl who cleans it.",
+   "runtime": "101 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0335119/img",
+   "background": "https://images.metahub.space/background/medium/tt0335119/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0335119/img"
+  },
+  {
+   "id": "tt0379889",
+   "type": "movie",
+   "name": "The Merchant of Venice",
+   "releaseInfo": "2004",
+   "description": "Al Pacino as Shylock, in Venice itself.",
+   "runtime": "132 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0379889/img",
+   "background": "https://images.metahub.space/background/medium/tt0379889/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0379889/img"
+  },
+  {
+   "id": "tt0138097",
+   "type": "movie",
+   "name": "Shakespeare in Love",
+   "releaseInfo": "1998",
+   "description": "How Romeo and Juliet might have been written.",
+   "runtime": "124 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0138097/img",
+   "background": "https://images.metahub.space/background/medium/tt0138097/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0138097/img"
+  }
+ ]
+}

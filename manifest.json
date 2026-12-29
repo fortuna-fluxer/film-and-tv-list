@@ -60,7 +60,17 @@
      "options": [
       "Wales",
       "British History",
+      "Greece and Rome",
+      "Renaissance Europe",
       "Second World War",
+      "Philosophy and Ideas",
+      "Science and Maths",
+      "Money and Economics",
+      "Politics and Power",
+      "Books and Writers",
+      "Art and Architecture",
+      "Music",
+      "Cult Classics",
       "Israeli Films"
      ],
      "optionsLimit": 1
@@ -69,7 +79,17 @@
    "genres": [
     "Wales",
     "British History",
+    "Greece and Rome",
+    "Renaissance Europe",
     "Second World War",
+    "Philosophy and Ideas",
+    "Science and Maths",
+    "Money and Economics",
+    "Politics and Power",
+    "Books and Writers",
+    "Art and Architecture",
+    "Music",
+    "Cult Classics",
     "Israeli Films"
    ],
    "extraSupported": [
@@ -88,22 +108,40 @@
      "name": "genre",
      "isRequired": true,
      "options": [
-      "Welsh History",
-      "Welsh Drama",
+      "Wales",
       "British History",
       "European History",
+      "Greece and Rome",
+      "Renaissance Europe",
       "Second World War",
+      "Philosophy and Ideas",
+      "Science and Maths",
+      "Money and Economics",
+      "Politics and Power",
+      "Books and Writers",
+      "Art and Architecture",
+      "Music",
+      "Cult Classics",
       "Israeli Series"
      ],
      "optionsLimit": 1
     }
    ],
    "genres": [
-    "Welsh History",
-    "Welsh Drama",
+    "Wales",
     "British History",
     "European History",
+    "Greece and Rome",
+    "Renaissance Europe",
     "Second World War",
+    "Philosophy and Ideas",
+    "Science and Maths",
+    "Money and Economics",
+    "Politics and Power",
+    "Books and Writers",
+    "Art and Architecture",
+    "Music",
+    "Cult Classics",
     "Israeli Series"
    ],
    "extraSupported": [
