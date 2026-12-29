@@ -1,0 +1,112 @@
+{
+ "metas": [
+  {
+   "id": "tt0053291",
+   "type": "movie",
+   "name": "Some Like It Hot",
+   "releaseInfo": "1959",
+   "poster": "https://images.metahub.space/poster/medium/tt0053291/img",
+   "background": "https://images.metahub.space/background/medium/tt0053291/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0053291/img"
+  },
+  {
+   "id": "tt0041959",
+   "type": "movie",
+   "name": "The Third Man",
+   "releaseInfo": "1949",
+   "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
+   "background": "https://images.metahub.space/background/medium/tt0041959/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0041959/img"
+  },
+  {
+   "id": "tt0245429",
+   "type": "movie",
+   "name": "Spirited Away",
+   "releaseInfo": "2001",
+   "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+   "background": "https://images.metahub.space/background/medium/tt0245429/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0245429/img"
+  },
+  {
+   "id": "tt6751668",
+   "type": "movie",
+   "name": "Parasite",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/medium/tt6751668/img",
+   "background": "https://images.metahub.space/background/medium/tt6751668/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6751668/img"
+  },
+  {
+   "id": "tt0038733",
+   "type": "movie",
+   "name": "A Matter of Life and Death",
+   "releaseInfo": "1946",
+   "poster": "https://images.metahub.space/poster/medium/tt0038733/img",
+   "background": "https://images.metahub.space/background/medium/tt0038733/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0038733/img"
+  },
+  {
+   "id": "tt0118694",
+   "type": "movie",
+   "name": "In the Mood for Love",
+   "releaseInfo": "2000",
+   "poster": "https://images.metahub.space/poster/medium/tt0118694/img",
+   "background": "https://images.metahub.space/background/medium/tt0118694/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0118694/img"
+  },
+  {
+   "id": "tt0047478",
+   "type": "movie",
+   "name": "Seven Samurai",
+   "releaseInfo": "1954",
+   "poster": "https://images.metahub.space/poster/medium/tt0047478/img",
+   "background": "https://images.metahub.space/background/medium/tt0047478/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0047478/img"
+  },
+  {
+   "id": "tt0097216",
+   "type": "movie",
+   "name": "Do the Right Thing",
+   "releaseInfo": "1989",
+   "poster": "https://images.metahub.space/poster/medium/tt0097216/img",
+   "background": "https://images.metahub.space/background/medium/tt0097216/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0097216/img"
+  },
+  {
+   "id": "tt0040522",
+   "type": "movie",
+   "name": "Bicycle Thieves",
+   "releaseInfo": "1948",
+   "poster": "https://images.metahub.space/poster/medium/tt0040522/img",
+   "background": "https://images.metahub.space/background/medium/tt0040522/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0040522/img"
+  },
+  {
+   "id": "tt8613070",
+   "type": "movie",
+   "name": "Portrait of a Lady on Fire",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/medium/tt8613070/img",
+   "background": "https://images.metahub.space/background/medium/tt8613070/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8613070/img"
+  },
+  {
+   "id": "tt0040725",
+   "type": "movie",
+   "name": "The Red Shoes",
+   "releaseInfo": "1948",
+   "poster": "https://images.metahub.space/poster/medium/tt0040725/img",
+   "background": "https://images.metahub.space/background/medium/tt0040725/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0040725/img"
+  },
+  {
+   "id": "tt0166924",
+   "type": "movie",
+   "name": "Mulholland Drive",
+   "releaseInfo": "2001",
+   "poster": "https://images.metahub.space/poster/medium/tt0166924/img",
+   "background": "https://images.metahub.space/background/medium/tt0166924/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0166924/img"
+  }
+ ]
+}

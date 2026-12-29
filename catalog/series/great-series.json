@@ -1,0 +1,112 @@
+{
+ "metas": [
+  {
+   "id": "tt5687612",
+   "type": "series",
+   "name": "Fleabag",
+   "releaseInfo": "2016",
+   "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
+   "background": "https://images.metahub.space/background/medium/tt5687612/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5687612/img"
+  },
+  {
+   "id": "tt0306414",
+   "type": "series",
+   "name": "The Wire",
+   "releaseInfo": "2002",
+   "poster": "https://images.metahub.space/poster/medium/tt0306414/img",
+   "background": "https://images.metahub.space/background/medium/tt0306414/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0306414/img"
+  },
+  {
+   "id": "tt0080297",
+   "type": "series",
+   "name": "Tinker Tailor Soldier Spy",
+   "releaseInfo": "1979",
+   "poster": "https://images.metahub.space/poster/medium/tt0080297/img",
+   "background": "https://images.metahub.space/background/medium/tt0080297/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080297/img"
+  },
+  {
+   "id": "tt0804503",
+   "type": "series",
+   "name": "Mad Men",
+   "releaseInfo": "2007",
+   "poster": "https://images.metahub.space/poster/medium/tt0804503/img",
+   "background": "https://images.metahub.space/background/medium/tt0804503/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0804503/img"
+  },
+  {
+   "id": "tt0074006",
+   "type": "series",
+   "name": "I, Claudius",
+   "releaseInfo": "1976",
+   "poster": "https://images.metahub.space/poster/medium/tt0074006/img",
+   "background": "https://images.metahub.space/background/medium/tt0074006/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0074006/img"
+  },
+  {
+   "id": "tt0141842",
+   "type": "series",
+   "name": "The Sopranos",
+   "releaseInfo": "1999",
+   "poster": "https://images.metahub.space/poster/medium/tt0141842/img",
+   "background": "https://images.metahub.space/background/medium/tt0141842/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0141842/img"
+  },
+  {
+   "id": "tt3556920",
+   "type": "series",
+   "name": "Wolf Hall",
+   "releaseInfo": "2015",
+   "poster": "https://image.tmdb.org/t/p/w500/dGuiMtUQBGxM3ZWosphO2MdYw8o.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3556920/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3556920/img"
+  },
+  {
+   "id": "tt0098936",
+   "type": "series",
+   "name": "Twin Peaks",
+   "releaseInfo": "1990",
+   "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
+   "background": "https://images.metahub.space/background/medium/tt0098936/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0098936/img"
+  },
+  {
+   "id": "tt0090424",
+   "type": "series",
+   "name": "Edge of Darkness",
+   "releaseInfo": "1985",
+   "poster": "https://images.metahub.space/poster/medium/tt0090424/img",
+   "background": "https://images.metahub.space/background/medium/tt0090424/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090424/img"
+  },
+  {
+   "id": "tt7366338",
+   "type": "series",
+   "name": "Chernobyl",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/medium/tt7366338/img",
+   "background": "https://images.metahub.space/background/medium/tt7366338/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7366338/img"
+  },
+  {
+   "id": "tt0112130",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "releaseInfo": "1995",
+   "poster": "https://images.metahub.space/poster/medium/tt0112130/img",
+   "background": "https://images.metahub.space/background/medium/tt0112130/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112130/img"
+  },
+  {
+   "id": "tt7660850",
+   "type": "series",
+   "name": "Succession",
+   "releaseInfo": "2018",
+   "poster": "https://images.metahub.space/poster/medium/tt7660850/img",
+   "background": "https://images.metahub.space/background/medium/tt7660850/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7660850/img"
+  }
+ ]
+}

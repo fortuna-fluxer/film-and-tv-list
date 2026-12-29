@@ -1,0 +1,43 @@
+{
+ "id": "graphite.film-and-tv-list",
+ "version": "1.0.0",
+ "name": "Our Film and TV List",
+ "description": "Recent picks, the greats and documentaries, chosen by hand for two people.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "recent-films",
+   "name": "Recent Picks"
+  },
+  {
+   "type": "series",
+   "id": "recent-series",
+   "name": "Recent Picks"
+  },
+  {
+   "type": "movie",
+   "id": "great-films",
+   "name": "The Greats"
+  },
+  {
+   "type": "series",
+   "id": "great-series",
+   "name": "The Greats"
+  },
+  {
+   "type": "series",
+   "id": "documentaries",
+   "name": "Documentaries"
+  }
+ ]
+}
