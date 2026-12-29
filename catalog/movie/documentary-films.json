@@ -49,6 +49,19 @@
    "logo": "https://images.metahub.space/logo/medium/tt2375605/img"
   },
   {
+   "id": "tt49656931",
+   "type": "movie",
+   "name": "Aberfan: The Village That Fought Back",
+   "releaseInfo": "2026",
+   "description": "After the disaster of 1966, a grieving Welsh village takes on the government. BBC.",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt49656931/img",
+   "background": "https://images.metahub.space/background/medium/tt49656931/img"
+  },
+  {
    "id": "tt0427312",
    "type": "movie",
    "name": "Grizzly Man",
