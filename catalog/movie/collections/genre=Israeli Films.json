@@ -1,0 +1,360 @@
+{
+ "metas": [
+  {
+   "id": "tt1185616",
+   "type": "movie",
+   "name": "Waltz with Bashir",
+   "releaseInfo": "2008",
+   "description": "A soldier's missing memories of Lebanon, drawn. Ari Folman.",
+   "runtime": "90 min",
+   "genres": [
+    "Documentary",
+    "Animation",
+    "Biography"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1185616/img",
+   "background": "https://images.metahub.space/background/medium/tt1185616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1185616/img"
+  },
+  {
+   "id": "tt1445520",
+   "type": "movie",
+   "name": "Footnote",
+   "releaseInfo": "2011",
+   "description": "Father and son, rival Talmud scholars, one prize. Joseph Cedar.",
+   "runtime": "102 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1445520/img",
+   "background": "https://images.metahub.space/background/medium/tt1445520/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1445520/img"
+  },
+  {
+   "id": "tt3062880",
+   "type": "movie",
+   "name": "Gett: The Trial of Viviane Amsalem",
+   "releaseInfo": "2014",
+   "description": "Five years asking a rabbinical court for a divorce. Ronit Elkabetz.",
+   "runtime": "115 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3062880/img",
+   "background": "https://images.metahub.space/background/medium/tt3062880/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3062880/img"
+  },
+  {
+   "id": "tt1032856",
+   "type": "movie",
+   "name": "The Band's Visit",
+   "releaseInfo": "2007",
+   "description": "An Egyptian police band gets off at the wrong desert town.",
+   "runtime": "83 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1032856/img",
+   "background": "https://images.metahub.space/background/medium/tt1032856/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1032856/img"
+  },
+  {
+   "id": "tt0287471",
+   "type": "movie",
+   "name": "Late Marriage",
+   "releaseInfo": "2001",
+   "description": "A Georgian family will have its son married. Dover Kosashvili.",
+   "runtime": "102 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0287471/img",
+   "background": "https://images.metahub.space/background/medium/tt0287471/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0287471/img"
+  },
+  {
+   "id": "tt7016254",
+   "type": "movie",
+   "name": "Synonyms",
+   "releaseInfo": "2019",
+   "description": "A young man in Paris tries to stop being Israeli. Won Berlin.",
+   "runtime": "123 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7016254/img",
+   "background": "https://images.metahub.space/background/medium/tt7016254/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7016254/img"
+  },
+  {
+   "id": "tt6896536",
+   "type": "movie",
+   "name": "Foxtrot",
+   "releaseInfo": "2017",
+   "description": "A knock at the door, and a lonely checkpoint. Samuel Maoz.",
+   "runtime": "113 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6896536/img",
+   "background": "https://images.metahub.space/background/medium/tt6896536/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6896536/img"
+  },
+  {
+   "id": "tt1483831",
+   "type": "movie",
+   "name": "Lebanon",
+   "releaseInfo": "2009",
+   "description": "The first day of the 1982 war, from inside a tank. Won Venice.",
+   "runtime": "93 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1483831/img",
+   "background": "https://images.metahub.space/background/medium/tt1483831/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1483831/img"
+  },
+  {
+   "id": "tt0090677",
+   "type": "movie",
+   "name": "Avanti Popolo",
+   "releaseInfo": "1986",
+   "description": "Two Egyptian soldiers try to walk home across the Sinai.",
+   "runtime": "84 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0090677/img",
+   "background": "https://images.metahub.space/background/medium/tt0090677/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090677/img"
+  },
+  {
+   "id": "tt1077262",
+   "type": "movie",
+   "name": "Ajami",
+   "releaseInfo": "2009",
+   "description": "One Jaffa street, five stories. Made by a Palestinian and a Jewish Israeli.",
+   "runtime": "120 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1077262/img",
+   "background": "https://images.metahub.space/background/medium/tt1077262/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1077262/img"
+  },
+  {
+   "id": "tt3576084",
+   "type": "movie",
+   "name": "Zero Motivation",
+   "releaseInfo": "2014",
+   "description": "Bored conscripts and a staple gun. Very dark, very funny.",
+   "runtime": "97 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3576084/img",
+   "background": "https://images.metahub.space/background/medium/tt3576084/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3576084/img"
+  },
+  {
+   "id": "tt0058541",
+   "type": "movie",
+   "name": "Sallah",
+   "releaseInfo": "1964",
+   "description": "A new immigrant outwits everyone. Topol, and the great early comedy.",
+   "runtime": "112 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0058541/img",
+   "background": "https://images.metahub.space/background/medium/tt0058541/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0058541/img"
+  },
+  {
+   "id": "tt2309788",
+   "type": "movie",
+   "name": "The Gatekeepers",
+   "releaseInfo": "2012",
+   "description": "Six former heads of the Shin Bet talk.",
+   "runtime": "101 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2309788/img",
+   "background": "https://images.metahub.space/background/medium/tt2309788/img"
+  },
+  {
+   "id": "tt0388311",
+   "type": "movie",
+   "name": "Or (My Treasure)",
+   "releaseInfo": "2004",
+   "description": "A daughter tries to get her mother off the street.",
+   "runtime": "97 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0388311/img",
+   "background": "https://images.metahub.space/background/medium/tt0388311/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0388311/img"
+  },
+  {
+   "id": "tt5974388",
+   "type": "movie",
+   "name": "In Between",
+   "releaseInfo": "2016",
+   "description": "Three Palestinian women share a flat in Tel Aviv.",
+   "runtime": "103 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5974388/img",
+   "background": "https://images.metahub.space/background/medium/tt5974388/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5974388/img"
+  },
+  {
+   "id": "tt3709678",
+   "type": "movie",
+   "name": "The Kindergarten Teacher",
+   "releaseInfo": "2014",
+   "description": "A teacher decides a small boy is a great poet. Nadav Lapid.",
+   "runtime": "120 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3709678/img",
+   "background": "https://images.metahub.space/background/medium/tt3709678/img"
+  },
+  {
+   "id": "tt2219514",
+   "type": "movie",
+   "name": "Fill the Void",
+   "releaseInfo": "2012",
+   "description": "A Hasidic family, a death and a proposal. Rama Burshtein.",
+   "runtime": "90 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2219514/img",
+   "background": "https://images.metahub.space/background/medium/tt2219514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2219514/img"
+  },
+  {
+   "id": "tt0758732",
+   "type": "movie",
+   "name": "Beaufort",
+   "releaseInfo": "2007",
+   "description": "The last soldiers in a hilltop fort in Lebanon.",
+   "runtime": "131 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0758732/img",
+   "background": "https://images.metahub.space/background/medium/tt0758732/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0758732/img"
+  },
+  {
+   "id": "tt0317842",
+   "type": "movie",
+   "name": "Broken Wings",
+   "releaseInfo": "2002",
+   "description": "A Haifa family after the father's death.",
+   "runtime": "87 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0317842/img",
+   "background": "https://images.metahub.space/background/medium/tt0317842/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0317842/img"
+  },
+  {
+   "id": "tt12494638",
+   "type": "movie",
+   "name": "Ahed's Knee",
+   "releaseInfo": "2021",
+   "description": "A film-maker in the desert, furious. Nadav Lapid.",
+   "runtime": "109 min",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt12494638/img",
+   "background": "https://images.metahub.space/background/medium/tt12494638/img"
+  },
+  {
+   "id": "tt0066374",
+   "type": "movie",
+   "name": "The Policeman",
+   "releaseInfo": "1971",
+   "description": "A constable too gentle for the job. Shaike Ophir.",
+   "runtime": "87 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0066374/img",
+   "background": "https://images.metahub.space/background/medium/tt0066374/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0066374/img"
+  },
+  {
+   "id": "tt0087699",
+   "type": "movie",
+   "name": "Beyond the Walls",
+   "releaseInfo": "1984",
+   "description": "Jewish and Arab prisoners against the same warden.",
+   "runtime": "103 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0087699/img",
+   "background": "https://images.metahub.space/background/medium/tt0087699/img"
+  },
+  {
+   "id": "tt0092678",
+   "type": "movie",
+   "name": "Late Summer Blues",
+   "releaseInfo": "1987",
+   "description": "School is over and the army is waiting, 1970.",
+   "runtime": "101 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0092678/img",
+   "background": "https://images.metahub.space/background/medium/tt0092678/img"
+  },
+  {
+   "id": "tt5791098",
+   "type": "movie",
+   "name": "Tel Aviv on Fire",
+   "releaseInfo": "2018",
+   "description": "A soap opera has to please both sides of the checkpoint.",
+   "runtime": "100 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5791098/img",
+   "background": "https://images.metahub.space/background/medium/tt5791098/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5791098/img"
+  }
+ ]
+}

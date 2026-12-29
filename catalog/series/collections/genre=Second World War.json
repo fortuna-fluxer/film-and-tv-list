@@ -1,0 +1,271 @@
+{
+ "metas": [
+  {
+   "id": "tt0071075",
+   "type": "series",
+   "name": "The World at War",
+   "releaseInfo": "1973",
+   "description": "Still the one to beat. Laurence Olivier narrates.",
+   "runtime": "56 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0071075/img",
+   "background": "https://images.metahub.space/background/medium/tt0071075/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0071075/img"
+  },
+  {
+   "id": "tt0207907",
+   "type": "series",
+   "name": "The Nazis: A Warning from History",
+   "releaseInfo": "1997",
+   "description": "How it happened, from those who took part. Laurence Rees.",
+   "runtime": "292 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0207907/img",
+   "background": "https://images.metahub.space/background/medium/tt0207907/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0207907/img"
+  },
+  {
+   "id": "tt0446610",
+   "type": "series",
+   "name": "Auschwitz: The Nazis and the Final Solution",
+   "releaseInfo": "2005",
+   "description": "How the camp came to be. Laurence Rees.",
+   "runtime": "285 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/tLomUa8wQd8IKursGSuGW2n6kt2.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/iOgFfAvA1fqjKZzSTMjR3VN6Zu9.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0446610/img"
+  },
+  {
+   "id": "tt0185906",
+   "type": "series",
+   "name": "Band of Brothers",
+   "releaseInfo": "2001",
+   "description": "Easy Company, from training to the Eagle's Nest.",
+   "runtime": "63 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0185906/img",
+   "background": "https://images.metahub.space/background/medium/tt0185906/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0185906/img"
+  },
+  {
+   "id": "tt1329986",
+   "type": "series",
+   "name": "World War Two: Behind Closed Doors",
+   "releaseInfo": "2008",
+   "description": "The deals the Allies did not talk about.",
+   "runtime": "300 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1329986/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1329986/img"
+  },
+  {
+   "id": "tt10911538",
+   "type": "series",
+   "name": "Rise of the Nazis",
+   "releaseInfo": "2019",
+   "description": "How a democracy was taken apart in four years.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt10911538/img",
+   "background": "https://images.metahub.space/background/medium/tt10911538/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10911538/img"
+  },
+  {
+   "id": "tt0996994",
+   "type": "series",
+   "name": "The War",
+   "releaseInfo": "2007",
+   "description": "Four American towns. Ken Burns.",
+   "runtime": "124 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0996994/img",
+   "background": "https://images.metahub.space/background/medium/tt0996994/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0996994/img"
+  },
+  {
+   "id": "tt20863280",
+   "type": "series",
+   "name": "The U.S. and the Holocaust",
+   "releaseInfo": "2022",
+   "description": "What America knew and did. Ken Burns.",
+   "runtime": "132 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt20863280/img",
+   "background": "https://images.metahub.space/background/medium/tt20863280/img",
+   "logo": "https://images.metahub.space/logo/medium/tt20863280/img"
+  },
+  {
+   "id": "tt1508238",
+   "type": "series",
+   "name": "Apocalypse: The Second World War",
+   "releaseInfo": "2009",
+   "description": "Restored colour film from every front.",
+   "runtime": "1 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/vhcqMr8UEYNlt1yzWqLndYWEgeo.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/qLpFwOWA59lRlXjY8TRGZ1kn8NR.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt1508238/img"
+  },
+  {
+   "id": "tt1883092",
+   "type": "series",
+   "name": "Generation War",
+   "releaseInfo": "2013",
+   "description": "Five friends in Berlin, 1941. German, and argued over.",
+   "runtime": "270 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1883092/img",
+   "background": "https://images.metahub.space/background/medium/tt1883092/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1883092/img"
+  },
+  {
+   "id": "tt0081834",
+   "type": "series",
+   "name": "Das Boot",
+   "releaseInfo": "1985",
+   "description": "The long version of the film, in episodes.",
+   "runtime": "293 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/xOSxfNlPbcpM7arZ7yMGICtGFM7.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/tRI6Csmw4rKzMYDrfUx5xtyBSVE.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0081834/img"
+  },
+  {
+   "id": "tt1288631",
+   "type": "series",
+   "name": "A French Village",
+   "releaseInfo": "2009",
+   "description": "Occupation, collaboration and resistance in one small town.",
+   "runtime": "55 min",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1288631/img",
+   "background": "https://images.metahub.space/background/medium/tt1288631/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1288631/img"
+  },
+  {
+   "id": "tt0310455",
+   "type": "series",
+   "name": "Foyle's War",
+   "releaseInfo": "2002",
+   "description": "A detective on the home front, in Hastings.",
+   "runtime": "118 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0310455/img",
+   "background": "https://images.metahub.space/background/medium/tt0310455/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0310455/img"
+  },
+  {
+   "id": "tt0078593",
+   "type": "series",
+   "name": "Danger UXB",
+   "releaseInfo": "1979",
+   "description": "The men who defused the bombs in the Blitz.",
+   "runtime": "60 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0078593/img",
+   "background": "https://images.metahub.space/background/medium/tt0078593/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078593/img"
+  },
+  {
+   "id": "tt0081944",
+   "type": "series",
+   "name": "Tenko",
+   "releaseInfo": "1981",
+   "description": "Women in a Japanese prison camp.",
+   "runtime": "50 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0081944/img",
+   "background": "https://images.metahub.space/background/medium/tt0081944/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0081944/img"
+  },
+  {
+   "id": "tt0068059",
+   "type": "series",
+   "name": "Colditz",
+   "releaseInfo": "1972",
+   "description": "The castle, and the ways out of it.",
+   "runtime": "50 min",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0068059/img",
+   "background": "https://images.metahub.space/background/medium/tt0068059/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0068059/img"
+  },
+  {
+   "id": "tt0374463",
+   "type": "series",
+   "name": "The Pacific",
+   "releaseInfo": "2010",
+   "description": "The Marines from Guadalcanal to Okinawa.",
+   "runtime": "530 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
+   "background": "https://images.metahub.space/background/medium/tt0374463/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0374463/img"
+  }
+ ]
+}

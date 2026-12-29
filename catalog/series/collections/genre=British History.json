@@ -1,0 +1,277 @@
+{
+ "metas": [
+  {
+   "id": "tt0273359",
+   "type": "series",
+   "name": "A History of Britain",
+   "releaseInfo": "2000",
+   "description": "Simon Schama tells it from the Stone Age to the 20th century.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/sVp2CXA2p6CFnw5o8J9IcuNj0VH.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/erup8OAw0RvWCtURrlezIIi1Orh.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt0273359/img"
+  },
+  {
+   "id": "tt1735365",
+   "type": "series",
+   "name": "Michael Wood's Story of England",
+   "releaseInfo": "2010",
+   "description": "All of English history through one Leicestershire village.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1735365/img",
+   "background": "https://images.metahub.space/background/medium/tt1735365/img"
+  },
+  {
+   "id": "tt7249288",
+   "type": "series",
+   "name": "In Search of the Dark Ages",
+   "releaseInfo": "1979",
+   "description": "Michael Wood goes looking for Boudicca, Arthur and Alfred.",
+   "runtime": "40 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7249288/img"
+  },
+  {
+   "id": "tt0431550",
+   "type": "series",
+   "name": "Monarchy",
+   "releaseInfo": "2004",
+   "description": "David Starkey on the crown, from the Saxons on.",
+   "runtime": "50S min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0431550/img",
+   "background": "https://images.metahub.space/background/medium/tt0431550/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0431550/img"
+  },
+  {
+   "id": "tt1663967",
+   "type": "series",
+   "name": "The Normans",
+   "releaseInfo": "2010",
+   "description": "Robert Bartlett on the people who remade Britain.",
+   "runtime": "58 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1663967/img"
+  },
+  {
+   "id": "tt0066652",
+   "type": "series",
+   "name": "Elizabeth R",
+   "releaseInfo": "1971",
+   "description": "Glenda Jackson as the queen, from danger to old age.",
+   "runtime": "85 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0066652/img",
+   "background": "https://images.metahub.space/background/medium/tt0066652/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0066652/img"
+  },
+  {
+   "id": "tt0066714",
+   "type": "series",
+   "name": "The Six Wives of Henry VIII",
+   "releaseInfo": "1970",
+   "description": "One play for each queen. Keith Michell.",
+   "runtime": "540 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0066714/img",
+   "background": "https://images.metahub.space/background/medium/tt0066714/img"
+  },
+  {
+   "id": "tt3556920",
+   "type": "series",
+   "name": "Wolf Hall",
+   "releaseInfo": "2015",
+   "description": "Thomas Cromwell in the court of Henry VIII. Mark Rylance.",
+   "runtime": "59 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w500/dGuiMtUQBGxM3ZWosphO2MdYw8o.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3556920/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3556920/img"
+  },
+  {
+   "id": "tt2262456",
+   "type": "series",
+   "name": "The Hollow Crown",
+   "releaseInfo": "2012",
+   "description": "Shakespeare's kings, from Richard II on.",
+   "runtime": "129 min",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2262456/img",
+   "background": "https://images.metahub.space/background/medium/tt2262456/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2262456/img"
+  },
+  {
+   "id": "tt6277336",
+   "type": "series",
+   "name": "Black and British: A Forgotten History",
+   "releaseInfo": "2016",
+   "description": "David Olusoga finds the long history that was left out.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt6277336/img"
+  },
+  {
+   "id": "tt7829950",
+   "type": "series",
+   "name": "A House Through Time",
+   "releaseInfo": "2018",
+   "description": "One house, everyone who ever lived in it.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary",
+    "Biography",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7829950/img",
+   "background": "https://images.metahub.space/background/medium/tt7829950/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7829950/img"
+  },
+  {
+   "id": "tt1401070",
+   "type": "series",
+   "name": "The Victorians",
+   "releaseInfo": "2009",
+   "description": "Jeremy Paxman reads the age through its paintings.",
+   "runtime": "59 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1401070/img",
+   "background": "https://images.metahub.space/background/medium/tt1401070/img"
+  },
+  {
+   "id": "tt1632699",
+   "type": "series",
+   "name": "Andrew Marr's The Making of Modern Britain",
+   "releaseInfo": "2009",
+   "description": "From the death of Victoria to the end of the war.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1632699/img"
+  },
+  {
+   "id": "tt1047142",
+   "type": "series",
+   "name": "Andrew Marr's History of Modern Britain",
+   "releaseInfo": "2007",
+   "description": "From 1945 to Blair.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1047142/img",
+   "background": "https://images.metahub.space/background/medium/tt1047142/img"
+  },
+  {
+   "id": "tt2178394",
+   "type": "series",
+   "name": "The Secret History of Our Streets",
+   "releaseInfo": "2012",
+   "description": "London since 1886, one street at a time.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2178394/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2178394/img"
+  },
+  {
+   "id": "tt10384024",
+   "type": "series",
+   "name": "Thatcher: A Very British Revolution",
+   "releaseInfo": "2019",
+   "description": "Told by those who were in the room.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt10384024/img",
+   "background": "https://images.metahub.space/background/medium/tt10384024/img"
+  },
+  {
+   "id": "tt15046042",
+   "type": "series",
+   "name": "Uprising",
+   "releaseInfo": "2021",
+   "description": "1981: the New Cross fire and Brixton. Steve McQueen and James Rogan.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt15046042/img",
+   "background": "https://images.metahub.space/background/medium/tt15046042/img"
+  },
+  {
+   "id": "tt27837209",
+   "type": "series",
+   "name": "Once Upon a Time in Northern Ireland",
+   "releaseInfo": "2023",
+   "description": "The Troubles, told by people who lived them.",
+   "runtime": "64 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt27837209/img",
+   "background": "https://images.metahub.space/background/medium/tt27837209/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27837209/img"
+  },
+  {
+   "id": "tt4786824",
+   "type": "series",
+   "name": "The Crown",
+   "releaseInfo": "2016",
+   "description": "Elizabeth II, a decade at a time.",
+   "runtime": "55 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+   "background": "https://images.metahub.space/background/medium/tt4786824/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4786824/img"
+  }
+ ]
+}

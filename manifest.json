@@ -1,6 +1,6 @@
 {
  "id": "graphite.film-and-tv-list",
- "version": "1.1.0",
+ "version": "1.2.0",
  "name": "Our Film and TV List",
  "description": "Recent picks, the greats, history, art, nature and ideas, chosen by hand for two people.",
  "resources": [
@@ -48,6 +48,70 @@
    "type": "movie",
    "id": "documentary-films",
    "name": "Documentaries"
+  },
+  {
+   "type": "movie",
+   "id": "collections",
+   "name": "Collections",
+   "extra": [
+    {
+     "name": "genre",
+     "isRequired": true,
+     "options": [
+      "Wales",
+      "British History",
+      "Second World War",
+      "Israeli Films"
+     ],
+     "optionsLimit": 1
+    }
+   ],
+   "genres": [
+    "Wales",
+    "British History",
+    "Second World War",
+    "Israeli Films"
+   ],
+   "extraSupported": [
+    "genre"
+   ],
+   "extraRequired": [
+    "genre"
+   ]
+  },
+  {
+   "type": "series",
+   "id": "collections",
+   "name": "Collections",
+   "extra": [
+    {
+     "name": "genre",
+     "isRequired": true,
+     "options": [
+      "Welsh History",
+      "Welsh Drama",
+      "British History",
+      "European History",
+      "Second World War",
+      "Israeli Series"
+     ],
+     "optionsLimit": 1
+    }
+   ],
+   "genres": [
+    "Welsh History",
+    "Welsh Drama",
+    "British History",
+    "European History",
+    "Second World War",
+    "Israeli Series"
+   ],
+   "extraSupported": [
+    "genre"
+   ],
+   "extraRequired": [
+    "genre"
+   ]
   }
  ]
 }

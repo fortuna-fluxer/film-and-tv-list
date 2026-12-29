@@ -1,0 +1,344 @@
+{
+ "metas": [
+  {
+   "id": "tt0060665",
+   "type": "movie",
+   "name": "A Man for All Seasons",
+   "releaseInfo": "1966",
+   "description": "Thomas More refuses to bend to Henry VIII. Paul Scofield.",
+   "runtime": "120 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0060665/img",
+   "background": "https://images.metahub.space/background/medium/tt0060665/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0060665/img"
+  },
+  {
+   "id": "tt0063227",
+   "type": "movie",
+   "name": "The Lion in Winter",
+   "releaseInfo": "1968",
+   "description": "Henry II, Eleanor of Aquitaine and their sons spend Christmas at war with each other.",
+   "runtime": "134 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0063227/img",
+   "background": "https://images.metahub.space/background/medium/tt0063227/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0063227/img"
+  },
+  {
+   "id": "tt0057982",
+   "type": "movie",
+   "name": "Culloden",
+   "releaseInfo": "1964",
+   "description": "The battle of 1746, filmed as if a news crew were there. Peter Watkins for the BBC.",
+   "runtime": "69 min",
+   "poster": "https://image.tmdb.org/t/p/w500/hptZ0wiHRbQqODlfrOcnWAQpA6v.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/4RZijMThT2PwZogE4pN4Lj96fDX.jpg"
+  },
+  {
+   "id": "tt0073911",
+   "type": "movie",
+   "name": "Winstanley",
+   "releaseInfo": "1975",
+   "description": "The Diggers try to farm common land after the Civil War.",
+   "runtime": "95 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0073911/img",
+   "background": "https://images.metahub.space/background/medium/tt0073911/img"
+  },
+  {
+   "id": "tt5083738",
+   "type": "movie",
+   "name": "The Favourite",
+   "releaseInfo": "2018",
+   "description": "Two cousins compete for the ear of Queen Anne. Olivia Colman.",
+   "runtime": "120 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5083738/img",
+   "background": "https://images.metahub.space/background/medium/tt5083738/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5083738/img"
+  },
+  {
+   "id": "tt0072684",
+   "type": "movie",
+   "name": "Barry Lyndon",
+   "releaseInfo": "1975",
+   "description": "An Irish chancer rises and falls in Georgian society. Stanley Kubrick.",
+   "runtime": "188 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0072684/img",
+   "background": "https://images.metahub.space/background/medium/tt0072684/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072684/img"
+  },
+  {
+   "id": "tt0110428",
+   "type": "movie",
+   "name": "The Madness of King George",
+   "releaseInfo": "1994",
+   "description": "George III loses his reason and nearly his crown. Nigel Hawthorne.",
+   "runtime": "107 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0110428/img",
+   "background": "https://images.metahub.space/background/medium/tt0110428/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0110428/img"
+  },
+  {
+   "id": "tt4614612",
+   "type": "movie",
+   "name": "Peterloo",
+   "releaseInfo": "2018",
+   "description": "The road to the massacre of 1819. Mike Leigh.",
+   "runtime": "155 min",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt4614612/img",
+   "background": "https://images.metahub.space/background/medium/tt4614612/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4614612/img"
+  },
+  {
+   "id": "tt2473794",
+   "type": "movie",
+   "name": "Mr. Turner",
+   "releaseInfo": "2014",
+   "description": "The last 25 years of the painter. Timothy Spall.",
+   "runtime": "150 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2473794/img",
+   "background": "https://images.metahub.space/background/medium/tt2473794/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2473794/img"
+  },
+  {
+   "id": "tt0151568",
+   "type": "movie",
+   "name": "Topsy-Turvy",
+   "releaseInfo": "1999",
+   "description": "Gilbert and Sullivan make The Mikado. Mike Leigh.",
+   "runtime": "160 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0151568/img",
+   "background": "https://images.metahub.space/background/medium/tt0151568/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0151568/img"
+  },
+  {
+   "id": "tt0058777",
+   "type": "movie",
+   "name": "Zulu",
+   "releaseInfo": "1964",
+   "description": "A Welsh border regiment holds Rorke's Drift, 1879.",
+   "runtime": "138 min",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0058777/img",
+   "background": "https://images.metahub.space/background/medium/tt0058777/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0058777/img"
+  },
+  {
+   "id": "tt0056172",
+   "type": "movie",
+   "name": "Lawrence of Arabia",
+   "releaseInfo": "1962",
+   "description": "A British officer and the Arab Revolt. David Lean.",
+   "runtime": "228 min",
+   "genres": [
+    "Adventure",
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0056172/img",
+   "background": "https://images.metahub.space/background/medium/tt0056172/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0056172/img"
+  },
+  {
+   "id": "tt0083987",
+   "type": "movie",
+   "name": "Gandhi",
+   "releaseInfo": "1982",
+   "description": "The man who led India out of the Empire. Ben Kingsley.",
+   "runtime": "192 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0083987/img",
+   "background": "https://images.metahub.space/background/medium/tt0083987/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0083987/img"
+  },
+  {
+   "id": "tt0460989",
+   "type": "movie",
+   "name": "The Wind That Shakes the Barley",
+   "releaseInfo": "2006",
+   "description": "Two brothers in Ireland's war of independence and civil war. Ken Loach.",
+   "runtime": "127 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0460989/img",
+   "background": "https://images.metahub.space/background/medium/tt0460989/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0460989/img"
+  },
+  {
+   "id": "tt3661210",
+   "type": "movie",
+   "name": "The Dig",
+   "releaseInfo": "2021",
+   "description": "The eve of war, and a ship burial at Sutton Hoo.",
+   "runtime": "112 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3661210/img",
+   "background": "https://images.metahub.space/background/medium/tt3661210/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3661210/img"
+  },
+  {
+   "id": "tt0107943",
+   "type": "movie",
+   "name": "The Remains of the Day",
+   "releaseInfo": "1993",
+   "description": "A butler, a great house and the politics he chose not to see.",
+   "runtime": "134 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0107943/img",
+   "background": "https://images.metahub.space/background/medium/tt0107943/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107943/img"
+  },
+  {
+   "id": "tt1504320",
+   "type": "movie",
+   "name": "The King's Speech",
+   "releaseInfo": "2010",
+   "description": "George VI and his speech therapist.",
+   "runtime": "118 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1504320/img",
+   "background": "https://images.metahub.space/background/medium/tt1504320/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1504320/img"
+  },
+  {
+   "id": "tt0383694",
+   "type": "movie",
+   "name": "Vera Drake",
+   "releaseInfo": "2004",
+   "description": "A kind woman breaks the law in 1950s London. Mike Leigh.",
+   "runtime": "125 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0383694/img",
+   "background": "https://images.metahub.space/background/medium/tt0383694/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0383694/img"
+  },
+  {
+   "id": "tt0107207",
+   "type": "movie",
+   "name": "In the Name of the Father",
+   "releaseInfo": "1993",
+   "description": "The Guildford Four and the fight to clear them.",
+   "runtime": "133 min",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0107207/img",
+   "background": "https://images.metahub.space/background/medium/tt0107207/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107207/img"
+  },
+  {
+   "id": "tt0280491",
+   "type": "movie",
+   "name": "Bloody Sunday",
+   "releaseInfo": "2002",
+   "description": "Derry, 30 January 1972, hour by hour. Paul Greengrass.",
+   "runtime": "107 min",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0280491/img",
+   "background": "https://images.metahub.space/background/medium/tt0280491/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0280491/img"
+  },
+  {
+   "id": "tt0986233",
+   "type": "movie",
+   "name": "Hunger",
+   "releaseInfo": "2008",
+   "description": "Bobby Sands and the Maze hunger strike. Steve McQueen.",
+   "runtime": "96 min",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0986233/img",
+   "background": "https://images.metahub.space/background/medium/tt0986233/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0986233/img"
+  },
+  {
+   "id": "tt0436697",
+   "type": "movie",
+   "name": "The Queen",
+   "releaseInfo": "2006",
+   "description": "The Palace and Downing Street in the week after Diana's death.",
+   "runtime": "103 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0436697/img",
+   "background": "https://images.metahub.space/background/medium/tt0436697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0436697/img"
+  }
+ ]
+}

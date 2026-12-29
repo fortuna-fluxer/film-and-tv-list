@@ -1,0 +1,441 @@
+{
+ "metas": [
+  {
+   "id": "tt0091251",
+   "type": "movie",
+   "name": "Come and See",
+   "releaseInfo": "1985",
+   "description": "A boy joins the partisans in Belarus. As close as film has come to the thing itself.",
+   "runtime": "142 min",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
+   "background": "https://images.metahub.space/background/medium/tt0091251/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091251/img"
+  },
+  {
+   "id": "tt0064040",
+   "type": "movie",
+   "name": "Army of Shadows",
+   "releaseInfo": "1969",
+   "description": "The French Resistance, without glamour. Jean-Pierre Melville.",
+   "runtime": "145 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0064040/img",
+   "background": "https://images.metahub.space/background/medium/tt0064040/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0064040/img"
+  },
+  {
+   "id": "tt0036112",
+   "type": "movie",
+   "name": "The Life and Death of Colonel Blimp",
+   "releaseInfo": "1943",
+   "description": "Forty years of one British officer. Powell and Pressburger.",
+   "runtime": "163 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0036112/img",
+   "background": "https://images.metahub.space/background/medium/tt0036112/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0036112/img"
+  },
+  {
+   "id": "tt7160372",
+   "type": "movie",
+   "name": "The Zone of Interest",
+   "releaseInfo": "2023",
+   "description": "The commandant's family beside the wall at Auschwitz.",
+   "runtime": "105 min",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt7160372/img",
+   "background": "https://images.metahub.space/background/medium/tt7160372/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7160372/img"
+  },
+  {
+   "id": "tt0038890",
+   "type": "movie",
+   "name": "Rome, Open City",
+   "releaseInfo": "1945",
+   "description": "Made in Rome months after the Germans left. Roberto Rossellini.",
+   "runtime": "104 min",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0038890/img",
+   "background": "https://images.metahub.space/background/medium/tt0038890/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0038890/img"
+  },
+  {
+   "id": "tt0050634",
+   "type": "movie",
+   "name": "The Cranes Are Flying",
+   "releaseInfo": "1957",
+   "description": "Love and loss on the Soviet home front. Won Cannes.",
+   "runtime": "97 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0050634/img",
+   "background": "https://images.metahub.space/background/medium/tt0050634/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0050634/img"
+  },
+  {
+   "id": "tt0056111",
+   "type": "movie",
+   "name": "Ivan's Childhood",
+   "releaseInfo": "1962",
+   "description": "A boy scout behind the German lines. Tarkovsky's first film.",
+   "runtime": "95 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0056111/img",
+   "background": "https://images.metahub.space/background/medium/tt0056111/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0056111/img"
+  },
+  {
+   "id": "tt0052080",
+   "type": "movie",
+   "name": "Ashes and Diamonds",
+   "releaseInfo": "1958",
+   "description": "Poland, the last day of the war and the first of the next one. Andrzej Wajda.",
+   "runtime": "103 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0052080/img",
+   "background": "https://images.metahub.space/background/medium/tt0052080/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0052080/img"
+  },
+  {
+   "id": "tt0253474",
+   "type": "movie",
+   "name": "The Pianist",
+   "releaseInfo": "2002",
+   "description": "Władysław Szpilman survives the Warsaw ghetto.",
+   "runtime": "150 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0253474/img",
+   "background": "https://images.metahub.space/background/medium/tt0253474/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0253474/img"
+  },
+  {
+   "id": "tt0108052",
+   "type": "movie",
+   "name": "Schindler's List",
+   "releaseInfo": "1993",
+   "description": "The factory owner who saved more than a thousand people.",
+   "runtime": "195 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0108052/img",
+   "background": "https://images.metahub.space/background/medium/tt0108052/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108052/img"
+  },
+  {
+   "id": "tt3808342",
+   "type": "movie",
+   "name": "Son of Saul",
+   "releaseInfo": "2015",
+   "description": "Two days inside the Sonderkommando.",
+   "runtime": "107 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3808342/img",
+   "background": "https://images.metahub.space/background/medium/tt3808342/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3808342/img"
+  },
+  {
+   "id": "tt0066904",
+   "type": "movie",
+   "name": "The Sorrow and the Pity",
+   "releaseInfo": "1969",
+   "description": "What a French town really did under occupation. Marcel Ophuls.",
+   "runtime": "250 min",
+   "genres": [
+    "Documentary",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0066904/img",
+   "background": "https://images.metahub.space/background/medium/tt0066904/img"
+  },
+  {
+   "id": "tt0082096",
+   "type": "movie",
+   "name": "Das Boot",
+   "releaseInfo": "1981",
+   "description": "Life and fear in a U-boat.",
+   "runtime": "150 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0082096/img",
+   "background": "https://images.metahub.space/background/medium/tt0082096/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0082096/img"
+  },
+  {
+   "id": "tt0363163",
+   "type": "movie",
+   "name": "Downfall",
+   "releaseInfo": "2004",
+   "description": "Hitler's last days in the bunker.",
+   "runtime": "155 min",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0363163/img",
+   "background": "https://images.metahub.space/background/medium/tt0363163/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0363163/img"
+  },
+  {
+   "id": "tt5013056",
+   "type": "movie",
+   "name": "Dunkirk",
+   "releaseInfo": "2017",
+   "description": "Land, sea and air, on three clocks. Christopher Nolan.",
+   "runtime": "107 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5013056/img",
+   "background": "https://images.metahub.space/background/medium/tt5013056/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5013056/img"
+  },
+  {
+   "id": "tt0120863",
+   "type": "movie",
+   "name": "The Thin Red Line",
+   "releaseInfo": "1998",
+   "description": "Guadalcanal as a meditation. Terrence Malick.",
+   "runtime": "171 min",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0120863/img",
+   "background": "https://images.metahub.space/background/medium/tt0120863/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120863/img"
+  },
+  {
+   "id": "tt0120815",
+   "type": "movie",
+   "name": "Saving Private Ryan",
+   "releaseInfo": "1998",
+   "description": "Omaha Beach and after.",
+   "runtime": "169 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0120815/img",
+   "background": "https://images.metahub.space/background/medium/tt0120815/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120815/img"
+  },
+  {
+   "id": "tt0050212",
+   "type": "movie",
+   "name": "The Bridge on the River Kwai",
+   "releaseInfo": "1957",
+   "description": "Pride and obsession in a prison camp. David Lean.",
+   "runtime": "162 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0050212/img",
+   "background": "https://images.metahub.space/background/medium/tt0050212/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0050212/img"
+  },
+  {
+   "id": "tt0035429",
+   "type": "movie",
+   "name": "Went the Day Well?",
+   "releaseInfo": "1942",
+   "description": "An English village finds the soldiers in it are not British.",
+   "runtime": "92 min",
+   "genres": [
+    "Thriller",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0035429/img",
+   "background": "https://images.metahub.space/background/medium/tt0035429/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0035429/img"
+  },
+  {
+   "id": "tt0035881",
+   "type": "movie",
+   "name": "Fires Were Started",
+   "releaseInfo": "1943",
+   "description": "One night with the London fire service. Humphrey Jennings.",
+   "runtime": "70 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0035881/img",
+   "background": "https://images.metahub.space/background/medium/tt0035881/img"
+  },
+  {
+   "id": "tt0045659",
+   "type": "movie",
+   "name": "The Cruel Sea",
+   "releaseInfo": "1953",
+   "description": "A corvette and its crew in the Atlantic.",
+   "runtime": "126 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0045659/img",
+   "background": "https://images.metahub.space/background/medium/tt0045659/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0045659/img"
+  },
+  {
+   "id": "tt0053935",
+   "type": "movie",
+   "name": "Ice Cold in Alex",
+   "releaseInfo": "1958",
+   "description": "An ambulance crosses the desert. The beer is waiting.",
+   "runtime": "125 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0053935/img",
+   "background": "https://images.metahub.space/background/medium/tt0053935/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0053935/img"
+  },
+  {
+   "id": "tt0093209",
+   "type": "movie",
+   "name": "Hope and Glory",
+   "releaseInfo": "1987",
+   "description": "The Blitz as a boy's adventure. John Boorman.",
+   "runtime": "113 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0093209/img",
+   "background": "https://images.metahub.space/background/medium/tt0093209/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0093209/img"
+  },
+  {
+   "id": "tt0092593",
+   "type": "movie",
+   "name": "Au Revoir les Enfants",
+   "releaseInfo": "1987",
+   "description": "Two schoolboys and a secret in occupied France. Louis Malle.",
+   "runtime": "105 min",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0092593/img",
+   "background": "https://images.metahub.space/background/medium/tt0092593/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092593/img"
+  },
+  {
+   "id": "tt0095327",
+   "type": "movie",
+   "name": "Grave of the Fireflies",
+   "releaseInfo": "1988",
+   "description": "A brother and sister in the last months of the war in Japan.",
+   "runtime": "89 min",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "background": "https://images.metahub.space/background/medium/tt0095327/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095327/img"
+  },
+  {
+   "id": "tt0034583",
+   "type": "movie",
+   "name": "Casablanca",
+   "releaseInfo": "1942",
+   "description": "Everybody comes to Rick's.",
+   "runtime": "102 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0034583/img",
+   "background": "https://images.metahub.space/background/medium/tt0034583/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0034583/img"
+  },
+  {
+   "id": "tt0036868",
+   "type": "movie",
+   "name": "The Best Years of Our Lives",
+   "releaseInfo": "1946",
+   "description": "Three men come home.",
+   "runtime": "171 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0036868/img",
+   "background": "https://images.metahub.space/background/medium/tt0036868/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0036868/img"
+  },
+  {
+   "id": "tt2764784",
+   "type": "movie",
+   "name": "Phoenix",
+   "releaseInfo": "2014",
+   "description": "A survivor returns to Berlin with a new face. Christian Petzold.",
+   "runtime": "98 min",
+   "genres": [
+    "Drama",
+    "History",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2764784/img",
+   "background": "https://images.metahub.space/background/medium/tt2764784/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2764784/img"
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "metas": [
+  {
+   "id": "tt0104403",
+   "type": "movie",
+   "name": "Hedd Wyn",
+   "releaseInfo": "1992",
+   "description": "The farmer poet killed at Passchendaele. The first Welsh-language film up for an Oscar.",
+   "runtime": "123 min",
+   "genres": [
+    "War",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0104403/img",
+   "background": "https://images.metahub.space/background/medium/tt0104403/img"
+  },
+  {
+   "id": "tt3169706",
+   "type": "movie",
+   "name": "Pride",
+   "releaseInfo": "2014",
+   "description": "London activists and a mining village in the Dulais valley, 1984.",
+   "runtime": "120 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt3169706/img",
+   "background": "https://images.metahub.space/background/medium/tt3169706/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3169706/img"
+  },
+  {
+   "id": "tt0139612",
+   "type": "movie",
+   "name": "The Silent Village",
+   "releaseInfo": "1943",
+   "description": "A Welsh mining village acts out the fate of Lidice. Humphrey Jennings.",
+   "runtime": "36 min",
+   "genres": [
+    "Documentary",
+    "Drama",
+    "History"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0139612/img"
+  },
+  {
+   "id": "tt0033729",
+   "type": "movie",
+   "name": "How Green Was My Valley",
+   "releaseInfo": "1941",
+   "description": "A mining family remembered. John Ford, in California.",
+   "runtime": "118 min",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0033729/img",
+   "background": "https://images.metahub.space/background/medium/tt0033729/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0033729/img"
+  },
+  {
+   "id": "tt0031828",
+   "type": "movie",
+   "name": "The Proud Valley",
+   "releaseInfo": "1940",
+   "description": "Paul Robeson joins the miners and the choir.",
+   "runtime": "76 min",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0031828/img",
+   "background": "https://images.metahub.space/background/medium/tt0031828/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0031828/img"
+  },
+  {
+   "id": "tt0053361",
+   "type": "movie",
+   "name": "Tiger Bay",
+   "releaseInfo": "1959",
+   "description": "A child, a sailor and a murder in the Cardiff docks. Hayley Mills's first film.",
+   "runtime": "105 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0053361/img",
+   "background": "https://images.metahub.space/background/medium/tt0053361/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0053361/img"
+  },
+  {
+   "id": "tt49656931",
+   "type": "movie",
+   "name": "Aberfan: The Village That Fought Back",
+   "releaseInfo": "2026",
+   "description": "After the disaster of 1966, a grieving Welsh village takes on the government. BBC.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt49656931/img",
+   "background": "https://images.metahub.space/background/medium/tt49656931/img"
+  },
+  {
+   "id": "tt6183908",
+   "type": "movie",
+   "name": "Aberfan: The Fight for Justice",
+   "releaseInfo": "2016",
+   "description": "How the bereaved families were treated, and what they did about it.",
+   "runtime": "60 min",
+   "poster": "https://images.metahub.space/poster/medium/tt6183908/img",
+   "background": "https://images.metahub.space/background/medium/tt6183908/img"
+  },
+  {
+   "id": "tt6035766",
+   "type": "movie",
+   "name": "Aberfan: The Green Hollow",
+   "releaseInfo": "2016",
+   "description": "The disaster of 1966 in the village's own words, made into a film poem by Owen Sheers. BBC.",
+   "runtime": "60 min",
+   "genres": [
+    "Documentary"
+   ],
+   "poster": "https://m.media-amazon.com/images/M/MV5BOTA0Yzg5ZDUtZjcxMy00OGFhLTkyMzEtYmRjNzAzZmE4Y2UzXkEyXkFqcGc@._V1_QL75_UY750_CR90,0,500,750_.jpg",
+   "background": "https://m.media-amazon.com/images/M/MV5BOTA0Yzg5ZDUtZjcxMy00OGFhLTkyMzEtYmRjNzAzZmE4Y2UzXkEyXkFqcGc@._V1_QL75_UX1280_.jpg"
+  },
+  {
+   "id": "tt0181830",
+   "type": "movie",
+   "name": "Solomon and Gaenor",
+   "releaseInfo": "1999",
+   "description": "A Jewish pedlar and a chapel girl, the valleys, 1911. Up for an Oscar.",
+   "runtime": "105 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0181830/img",
+   "background": "https://images.metahub.space/background/medium/tt0181830/img"
+  },
+  {
+   "id": "tt1440292",
+   "type": "movie",
+   "name": "Submarine",
+   "releaseInfo": "2010",
+   "description": "A Swansea schoolboy tries to manage his parents' marriage. Richard Ayoade.",
+   "runtime": "97 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt1440292/img",
+   "background": "https://images.metahub.space/background/medium/tt1440292/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1440292/img"
+  },
+  {
+   "id": "tt0070854",
+   "type": "movie",
+   "name": "Under Milk Wood",
+   "releaseInfo": "1972",
+   "description": "Dylan Thomas's town for a night and a day. Richard Burton.",
+   "runtime": "88 min",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0070854/img",
+   "background": "https://images.metahub.space/background/medium/tt0070854/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0070854/img"
+  },
+  {
+   "id": "tt0093674",
+   "type": "movie",
+   "name": "On the Black Hill",
+   "releaseInfo": "1987",
+   "description": "Twin brothers, one farm, eighty years on the border.",
+   "runtime": "117 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0093674/img",
+   "background": "https://images.metahub.space/background/medium/tt0093674/img"
+  },
+  {
+   "id": "tt0056308",
+   "type": "movie",
+   "name": "Only Two Can Play",
+   "releaseInfo": "1962",
+   "description": "Peter Sellers as a Welsh librarian with a wandering eye.",
+   "runtime": "106 min",
+   "genres": [
+    "Comedy"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0056308/img",
+   "background": "https://images.metahub.space/background/medium/tt0056308/img"
+  },
+  {
+   "id": "tt5171016",
+   "type": "movie",
+   "name": "Mr. Burton",
+   "releaseInfo": "2025",
+   "description": "The Port Talbot teacher who made Richard Burton.",
+   "runtime": "124 min",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt5171016/img",
+   "background": "https://images.metahub.space/background/medium/tt5171016/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5171016/img"
+  },
+  {
+   "id": "tt2870668",
+   "type": "movie",
+   "name": "A Poet in New York",
+   "releaseInfo": "2014",
+   "description": "Dylan Thomas's last days. Tom Hollander.",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt2870668/img",
+   "background": "https://images.metahub.space/background/medium/tt2870668/img"
+  },
+  {
+   "id": "tt10738906",
+   "type": "movie",
+   "name": "The Feast",
+   "releaseInfo": "2021",
+   "description": "A dinner party on dug-up land. Welsh-language horror.",
+   "runtime": "93 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt10738906/img",
+   "background": "https://images.metahub.space/background/medium/tt10738906/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10738906/img"
+  },
+  {
+   "id": "tt0091521",
+   "type": "movie",
+   "name": "Boy Soldier",
+   "releaseInfo": "1986",
+   "description": "A young Welshman in the army in Northern Ireland.",
+   "runtime": "99 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt0091521/img",
+   "background": "https://images.metahub.space/background/medium/tt0091521/img"
+  },
+  {
+   "id": "tt9883996",
+   "type": "movie",
+   "name": "Dream Horse",
+   "releaseInfo": "2020",
+   "description": "A village syndicate breeds a racehorse. True, and warm.",
+   "runtime": "113 min",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt9883996/img",
+   "background": "https://images.metahub.space/background/medium/tt9883996/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9883996/img"
+  },
+  {
+   "id": "tt26930838",
+   "type": "movie",
+   "name": "Men Up",
+   "releaseInfo": "2023",
+   "description": "Swansea, 1994, and the first trials of Viagra. Funny and kind.",
+   "runtime": "87 min",
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://images.metahub.space/poster/medium/tt26930838/img",
+   "background": "https://images.metahub.space/background/medium/tt26930838/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26930838/img"
+  }
+ ]
+}
